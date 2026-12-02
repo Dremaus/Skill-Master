@@ -104,7 +104,71 @@
       "sparse": [
         "skills/**"
       ]
+    },
+    "graphify": {
+      "repo": "https://github.com/Graphify-Labs/graphify.git",
+      "ref": "v8",
+      "commit": "9d5aaf128f36a4b58fdff617434b3fb114dbbd19",
+      "syncedAt": "2026-12-02T16:28:39.823Z",
+      "license": "Apache-2.0",
+      "sparse": [
+        "skills/graphify/**"
+      ]
+    },
+    "plannotator": {
+      "repo": "https://github.com/backnotprop/plannotator.git",
+      "ref": "main",
+      "commit": "18ee56208faf7b08ca543c6effe14e0ca56515e7",
+      "syncedAt": "2026-12-02T16:34:46.778Z",
+      "license": "Apache-2.0",
+      "sparse": [
+        ".agents/skills/**",
+        "apps/kiro-cli/skills/**",
+        "apps/qwen-code/skills/**",
+        "apps/skills/**",
+        "apps/vibe/skills/**"
+      ]
+    },
+    "effective-html": {
+      "repo": "https://github.com/plannotator/effective-html.git",
+      "ref": "main",
+      "commit": "5ce160a3e76dc1c0f9301f8a1903704ec607636a",
+      "syncedAt": "2026-12-02T16:28:46.266Z",
+      "license": "MIT",
+      "sparse": [
+        "skills/**"
+      ]
+    },
+    "write-better": {
+      "repo": "https://github.com/plannotator/write-better.git",
+      "ref": "main",
+      "commit": "8f0ed399053508e3f4abda0a58b91c5393f9c871",
+      "syncedAt": "2026-12-02T16:28:49.090Z",
+      "license": "MIT",
+      "sparse": [
+        "skills/**"
+      ]
+    },
+    "itcan-do": {
+      "repo": "https://github.com/Aaryan-Kapoor/it.git",
+      "ref": "master",
+      "commit": "3f243321f71c656dae1b51f97c556bbfb8eeeb18",
+      "syncedAt": "2026-12-02T16:29:31.655Z",
+      "license": "NOASSERTION",
+      "sparse": [
+        "addons/skill/**"
+      ]
+    },
+    "home-assistant": {
+      "repo": "https://github.com/home-assistant/core.git",
+      "ref": "dev",
+      "commit": "28e0e716b78f7bd0b7fca3287955630a0714c74f",
+      "syncedAt": "2026-12-02T16:29:38.666Z",
+      "license": "Apache-2.0",
+      "sparse": [
+        ".claude/skills/**"
+      ]
     }
   },
-  "generatedAt": "2026-12-02T14:11:15.535Z"
+  "generatedAt": "2026-12-02T16:34:46.780Z"
 }

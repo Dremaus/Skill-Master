@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 — 2026-12-02
+
+- Added screenshot-discovered sources: Graphify (1), Plannotator (16), Effective HTML (8), Write Better (2), It (1) and Home Assistant Core (9).
+- Catalog is now 1,973 unique skills from 21 active sources.
+- Documented the screenshot tools that do not ship a `SKILL.md`: Harness², FyroDB, Ghost Downloader 3 and Lighthouse-MD.
+
 ## 1.0.0 — 2026-12-02
 
 - Initial Skill Master release.

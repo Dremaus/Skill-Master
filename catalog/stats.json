@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-02T14:16:17.255Z",
+  "generatedAt": "2026-12-02T16:34:53.887Z",
   "catalogVersion": 1,
-  "totalSkills": 1936,
-  "totalSources": 15,
-  "activeSources": 15,
+  "totalSkills": 1973,
+  "totalSources": 21,
+  "activeSources": 21,
   "vendoredSkills": 337,
-  "remoteSkills": 1599,
-  "totalBytes": 190601760,
-  "withScripts": 405,
-  "withReferences": 820,
-  "duplicateSkills": 154,
+  "remoteSkills": 1636,
+  "totalBytes": 191348831,
+  "withScripts": 411,
+  "withReferences": 826,
+  "duplicateSkills": 162,
   "bySource": [
     {
       "id": "openai",
@@ -75,6 +75,20 @@
       "vendored": false
     },
     {
+      "id": "plannotator",
+      "name": "Plannotator",
+      "count": 16,
+      "license": "Apache-2.0",
+      "vendored": false
+    },
+    {
+      "id": "home-assistant",
+      "name": "Home Assistant Core Skills",
+      "count": 9,
+      "license": "Apache-2.0",
+      "vendored": false
+    },
+    {
       "id": "vercel",
       "name": "Vercel Agent Skills",
       "count": 9,
@@ -89,11 +103,25 @@
       "vendored": false
     },
     {
+      "id": "effective-html",
+      "name": "Plannotator Effective HTML",
+      "count": 8,
+      "license": "MIT",
+      "vendored": false
+    },
+    {
       "id": "rea",
       "name": "REA - Reverse Engineer Anything",
       "count": 6,
       "license": "MIT",
       "vendored": true
+    },
+    {
+      "id": "write-better",
+      "name": "Plannotator Write Better",
+      "count": 2,
+      "license": "MIT",
+      "vendored": false
     },
     {
       "id": "anatomy",
@@ -108,6 +136,20 @@
       "count": 1,
       "license": "MIT",
       "vendored": true
+    },
+    {
+      "id": "graphify",
+      "name": "Graphify",
+      "count": 1,
+      "license": "Apache-2.0",
+      "vendored": false
+    },
+    {
+      "id": "itcan-do",
+      "name": "It — agent as an app",
+      "count": 1,
+      "license": "NOASSERTION",
+      "vendored": false
     },
     {
       "id": "unslop",
@@ -139,7 +181,7 @@
     },
     {
       "tag": "data",
-      "count": 350
+      "count": 353
     },
     {
       "tag": "ecc",
@@ -151,7 +193,11 @@
     },
     {
       "tag": "orchestration",
-      "count": 254
+      "count": 255
+    },
+    {
+      "tag": "llm",
+      "count": 253
     },
     {
       "tag": "knowledge-work",
@@ -162,12 +208,8 @@
       "count": 250
     },
     {
-      "tag": "llm",
-      "count": 249
-    },
-    {
       "tag": "research",
-      "count": 223
+      "count": 224
     },
     {
       "tag": "microsoft",
@@ -175,42 +217,42 @@
     },
     {
       "tag": "writing",
-      "count": 190
+      "count": 196
     },
     {
       "tag": "design",
-      "count": 183
+      "count": 193
     },
     {
       "tag": "gpu",
       "count": 182
     },
     {
+      "tag": "testing",
+      "count": 153
+    },
+    {
       "tag": "devops",
       "count": 149
     },
     {
-      "tag": "testing",
-      "count": 149
-    },
-    {
       "tag": "sales",
-      "count": 147
+      "count": 148
     },
     {
       "tag": "security",
-      "count": 144
+      "count": 146
     },
     {
       "tag": "performance",
       "count": 108
     },
     {
-      "tag": "docker",
-      "count": 98
+      "tag": "python",
+      "count": 99
     },
     {
-      "tag": "python",
+      "tag": "docker",
       "count": 98
     },
     {
@@ -223,11 +265,11 @@
     },
     {
       "tag": "architecture",
-      "count": 70
+      "count": 72
     },
     {
       "tag": "product",
-      "count": 68
+      "count": 69
     },
     {
       "tag": "mobile",
@@ -235,7 +277,7 @@
     },
     {
       "tag": "browser",
-      "count": 60
+      "count": 64
     },
     {
       "tag": "react",
@@ -294,15 +336,15 @@
       "count": 20
     },
     {
+      "tag": "pptx",
+      "count": 20
+    },
+    {
       "tag": "anthropic",
       "count": 19
     },
     {
       "tag": "huggingface",
-      "count": 19
-    },
-    {
-      "tag": "pptx",
       "count": 19
     },
     {
@@ -314,16 +356,16 @@
       "count": 18
     },
     {
-      "tag": "rust",
-      "count": 15
+      "tag": "planning",
+      "count": 16
     },
     {
-      "tag": "pdf",
-      "count": 13
+      "tag": "plannotator",
+      "count": 16
     },
     {
-      "tag": "vercel",
-      "count": 9
+      "tag": "review",
+      "count": 16
     }
   ],
   "missingSources": [],

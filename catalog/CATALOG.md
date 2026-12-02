@@ -1,8 +1,8 @@
 # Skill Master Catalog
 
-Generated: 2026-12-02T14:16:17.255Z
+Generated: 2026-12-02T16:34:53.887Z
 
-**1936 skills** from **15 active sources**. 337 are vendored in this repository; 1599 are fetched from pinned upstream commits.
+**1973 skills** from **21 active sources**. 337 are vendored in this repository; 1636 are fetched from pinned upstream commits.
 
 Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 
@@ -19,11 +19,17 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | AWS CLI Agent Orchestrator | 20 | Apache-2.0 | pinned fetch | [aws-cao](https://github.com/awslabs/cli-agent-orchestrator) |
 | Anthropic Skills | 19 | NOASSERTION | pinned fetch | [anthropic-skills](https://github.com/anthropics/skills) |
 | Hugging Face Skills | 19 | Apache-2.0 | pinned fetch | [huggingface](https://github.com/huggingface/skills) |
+| Plannotator | 16 | Apache-2.0 | pinned fetch | [plannotator](https://github.com/backnotprop/plannotator) |
+| Home Assistant Core Skills | 9 | Apache-2.0 | pinned fetch | [home-assistant](https://github.com/home-assistant/core) |
 | Vercel Agent Skills | 9 | NOASSERTION | pinned fetch | [vercel](https://github.com/vercel-labs/agent-skills) |
 | Chrome DevTools MCP Skills | 8 | Apache-2.0 | pinned fetch | [chrome-devtools](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
+| Plannotator Effective HTML | 8 | MIT | pinned fetch | [effective-html](https://github.com/plannotator/effective-html) |
 | REA - Reverse Engineer Anything | 6 | MIT | vendored | [rea](https://github.com/morluto/rea) |
+| Plannotator Write Better | 2 | MIT | pinned fetch | [write-better](https://github.com/plannotator/write-better) |
 | Anatomy | 1 | MIT | vendored | [anatomy](https://github.com/wheresryan22/anatomy) |
 | book-to-skill | 1 | MIT | vendored | [book-to-skill](https://github.com/virgiliojr94/book-to-skill) |
+| Graphify | 1 | Apache-2.0 | pinned fetch | [graphify](https://github.com/Graphify-Labs/graphify) |
+| It — agent as an app | 1 | NOASSERTION | pinned fetch | [itcan-do](https://github.com/Aaryan-Kapoor/it) |
 | unslop-anything | 1 | MIT | vendored | [unslop](https://github.com/erkamyaman/unslop-anything) |
 | Scraping APIs for Developers | 0 | NOASSERTION | pinned fetch | [scraping-apis](https://github.com/cporter202/scraping-apis-for-dev) |
 
@@ -39,7 +45,6 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `openai/adobe/adobe-design-from-template` | adobe-design-from-template | Create any visual design using Adobe Express templates — flyers, posters, social media posts (Instagram, Facebook, LinkedIn), business cards, invitat… | design, official, openai, pptx |
 | `openai/adobe/adobe-edit-quick-cut` | adobe-edit-quick-cut | Create a punchy sizzle reel from a video using Adobe Quick Cut. Use this skill whenever a user wants to cut, trim, or shorten a video into highlights… | design, official, openai |
 | `openai/adobe/adobe-retouch-portraits` | adobe-retouch-portraits | Bulk-retouch a folder of portrait photos using Adobe tools — designed for wedding photographers and event photographers who need fast, walk-away batc… | official, openai |
-| `openai/agents/plugin-creator` | plugin-creator | Create and scaffold plugin directories for Codex with a required `.codex-plugin/plugin.json`, optional plugin folders/files, and baseline placeholder… | llm, official, openai, testing |
 | `openai/airtable/airtable-cli` | airtable-cli | Lists bases, reads and writes records, manages tables and fields, filters and searches data in Airtable via the `airtable-mcp` CLI. Use when the task… | data, mcp, official, openai |
 | `openai/airtable/airtable-filters` | airtable-filters | Use this skill when the user wants to find, filter, or narrow down Airtable records by field values, even when they don't explicitly say "filter." | official, openai |
 | `openai/airtable/airtable-overview` | airtable-overview | Explains what Airtable is and how data is structured — bases, tables, fields, records, views, automations, and interfaces. Use when you need context … | data, ml, official, openai |
@@ -306,6 +311,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `openai/openai-developers/chatgpt-app-submission` | chatgpt-app-submission | Inspect a ChatGPT Apps MCP server codebase and generate chatgpt-app-submission.json with app info suggestions, tool hint justifications, test cases, … | mcp, official, openai, testing |
 | `openai/openai-developers/openai-api-troubleshooting` | openai-api-troubleshooting | Use when an OpenAI API request fails and Codex needs to classify the likely cause, explain the next step, and route to the right follow-up. Covers co… | ml, official, openai, writing |
 | `openai/openai-developers/openai-platform-api-key` | openai-platform-api-key | Use when Codex is asked to build, run, test, debug, or configure an OpenAI-backed or provider-unspecified AI app, UI, script, CLI, generator, or tool… | llm, ml, official, openai, testing |
+| `openai/plugin-creator` | plugin-creator | Create and scaffold plugin directories for Codex with a required `.codex-plugin/plugin.json`, optional plugin folders/files, and baseline placeholder… | llm, official, openai, testing |
 | `openai/plugin-eval/evaluate-plugin` | evaluate-plugin | Evaluate a local Codex plugin in engineer-friendly language. Use when the user says "evaluate this plugin", "audit this plugin", "why did this score … | official, openai, security |
 | `openai/plugin-eval/evaluate-skill` | evaluate-skill | Evaluate a local Codex skill in engineer-friendly terms. Use when the user says "evaluate this skill", "give me an analysis of the game dev skill", "… | official, openai, research, security |
 | `openai/plugin-eval/improve-skill` | improve-skill | Turn plugin-eval findings into a concrete rewrite brief for a Codex skill. Use when the user already evaluated a skill and now wants Codex to improve… | official, openai |
@@ -2000,6 +2006,45 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `huggingface/transformers-js` | transformers-js | Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScript. Supports NLP (text classification, translation… | huggingface, ml, typescript |
 | `huggingface/trl-training` | trl-training | Post-train LLMs with TRL (Transformers Reinforcement Learning) — SFT, DPO, GRPO, KTO, and reward-model training. Use when writing or debugging traini… | huggingface, ml, python, writing |
 
+## Plannotator (16)
+
+> Skills for visual plan review, annotation, code review and feedback loops with Plannotator across Claude Code, Codex, OpenCode and other agents.
+
+| ID | Name | Description | Tags |
+|---|---|---|---|
+| `plannotator/claude/plannotator-annotate` | plannotator-annotate | Open Plannotator's annotation UI for a markdown file, HTML file, URL, or folder and then respond to the returned annotations. | planning, plannotator, review, ui |
+| `plannotator/claude/plannotator-inbox` | plannotator-inbox | Open the Plannotator Inbox in the browser (starting it if needed), say its address, and learn how to use the Inbox for the rest of the session. | browser, planning, plannotator, review, ui |
+| `plannotator/core/diagram` | diagram | Design, create, or revise structured diagrams (.diagram.json) rendered to SVG with @plannotator/diagrams—choosing layouts, visual hierarchy, embedded… | design, planning, plannotator, review, ui |
+| `plannotator/core/plannotator` | plannotator | Reference for using Plannotator (its `plannotator` tool when you have one, otherwise the CLI): plan review, code review, annotating files, URLs, fold… | planning, plannotator, review, ui |
+| `plannotator/core/plannotator-inbox` | plannotator-inbox | Open the Plannotator Inbox in the browser (starting it if needed), tell the person its address, and learn how to use the Inbox for the rest of the se… | browser, planning, plannotator, review, ui |
+| `plannotator/extra/plannotator-compound` | plannotator-compound | Analyze a user's Plannotator plan archive to extract denial patterns, feedback taxonomy, evolution over time, and actionable prompt improvements — th… | data, llm, planning, plannotator, review, ui |
+| `plannotator/extra/plannotator-setup-goal` | plannotator-setup-goal | Turn an idea or objective into a goal package for /goal. Interviews the user, builds a reviewed fact sheet via Plannotator, then explores the codebas… | planning, plannotator, review, ui |
+| `plannotator/extra/plannotator-visual-explainer` | plannotator-visual-explainer | Generate self-contained HTML visualizations with Plannotator theming. Use for implementation plans, PR explainers, architecture diagrams, data tables… | architecture, data, design, planning, plannotator, review |
+| `plannotator/kiro-cli/plannotator-annotate` | plannotator-annotate | Open Plannotator's annotation UI for a file, folder, or URL, then address the returned annotations. | planning, plannotator, review, ui |
+| `plannotator/kiro-cli/plannotator-review` | plannotator-review | Open Plannotator's browser-based code review UI and address the returned feedback. | browser, planning, plannotator, review, ui |
+| `plannotator/qwen-code/plannotator-annotate` | plannotator-annotate | Open Plannotator's annotation UI for a markdown file, plain-text config file (.yaml, .json, .toml, .ini, .csv, .log, …), HTML file, URL, or folder an… | planning, plannotator, review, ui |
+| `plannotator/qwen-code/plannotator-last` | plannotator-last | Open Plannotator on the latest rendered assistant message and use the returned annotations to revise that message or continue. | planning, plannotator, review, ui |
+| `plannotator/qwen-code/plannotator-review` | plannotator-review | Open Plannotator's browser-based code review UI for the current worktree, another directory, or a pull request URL, then act on the feedback that com… | browser, planning, plannotator, review, ui |
+| `plannotator/release` | release-plannotator | Prepare and execute a Plannotator release — draft release notes with full contributor credit, bump versions across all package files, build in depend… | data, llm, planning, plannotator, review, sales |
+| `plannotator/review-renovate` | review-renovate | Review Renovate bot PRs that update GitHub Actions dependencies. Verifies supply chain integrity by checking pinned commit SHAs against upstream tagg… | llm, orchestration, planning, plannotator, review, ui |
+| `plannotator/update-deps` | update-deps | Audit and update npm/Bun dependencies with supply chain integrity checks — verifies maintainers, publish age, tarball diffs, and provenance before bu… | llm, planning, plannotator, review, security, ui |
+
+## Home Assistant Core Skills (9)
+
+> Official Home Assistant repository skills for integration knowledge, custom integration sources, dependency bumps, deprecations, PR review and merge-queue work.
+
+| ID | Name | Description | Tags |
+|---|---|---|---|
+| `home-assistant/bump-dependency` | bump-dependency | Bumps a Python package dependency across Home Assistant Core integrations, regenerates core requirement files, runs verification tests and prek lint,… | automation, home-assistant, iot, python, smart-home, testing |
+| `home-assistant/custom-integration-sources` | custom-integration-sources | Use a local copy of the latest code of every HACS default custom integration to measure how a core change (deprecation, removal, rename, signature ch… | automation, home-assistant, iot, smart-home |
+| `home-assistant/ha-deprecation-cleanup` | ha-deprecation-cleanup | Finds Home Assistant deprecations whose breaks_in_ha_version has been reached on dev and prepares one cleanup branch per deprecation, with the deprec… | automation, home-assistant, iot, smart-home, testing |
+| `home-assistant/ha-integration-knowledge` | ha-integration-knowledge | Everything you need to know to build, test and review Home Assistant Integrations. If you're looking at an integration, you must use this as your pri… | automation, home-assistant, iot, smart-home, testing |
+| `home-assistant/ha-merge-queue` | ha-merge-queue | Finds open Home Assistant pull requests that are genuinely ready to merge, checking CI, the merge-gate statuses, code-owner approval, merge conflicts… | automation, home-assistant, iot, smart-home |
+| `home-assistant/ha-pr-comment-audit` | ha-pr-comment-audit | Audits the review comment threads on a Home Assistant GitHub pull request, flagging unaddressed comments, requests for clarification, and threads who… | automation, home-assistant, iot, security, smart-home |
+| `home-assistant/ha-pr-reviewer` | ha-pr-reviewer | Reviews Home Assistant GitHub pull requests and provides feedback comments. This is the top skill to use for reviewing Pull Requests from GitHub. | automation, home-assistant, iot, smart-home |
+| `home-assistant/ha-quality-scale-verify` | ha-quality-scale-verify | Verifies that a Home Assistant integration follows a specific quality scale rule, checking whether it implements the required patterns, configuration… | automation, home-assistant, iot, smart-home |
+| `home-assistant/ha-review` | ha-review | Reviews Home Assistant code changes and provides constructive feedback. Should be used when a review is requested to provide a consistent review beha… | automation, home-assistant, iot, smart-home |
+
 ## Vercel Agent Skills (9)
 
 > React, Next.js, React Native, composition, view transitions, deployment and web design skills from Vercel.
@@ -2031,6 +2076,21 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `chrome-devtools/memory-leak-debugging` | memory-leak-debugging | Diagnoses and resolves memory leaks in JavaScript/Node.js applications. Use when a user reports high memory usage, OOM errors, or wants to capture, c… | browser, chrome-devtools, mcp |
 | `chrome-devtools/troubleshooting` | troubleshooting | Uses Chrome DevTools MCP and documentation to troubleshoot connection and target issues. Trigger this skill when list_pages, new_page, or navigate_pa… | browser, chrome-devtools, mcp, writing |
 
+## Plannotator Effective HTML (8)
+
+> Agent skills for useful HTML artifacts: wireframes, interactive prototypes, plans, diagrams, one-pagers and design direction.
+
+| ID | Name | Description | Tags |
+|---|---|---|---|
+| `effective-html/big-pics-little-words` | big-pics-little-words | Explain the current subject in HTML with large visuals and minimal text while preserving key details. | design, html, prototype, wireframe |
+| `effective-html/design-artifact` | design-artifact | Design principles and creative direction for building HTML artifacts — pages, reports, plans, landing pages, demos, decks, and small tools. Use when … | design, html, prototype, wireframe |
+| `effective-html/html` | html | Create or redesign self-contained single-file HTML artifacts with a visual direction shaped by the user's brief, project, and subject. Use when HTML … | design, html, pptx, prototype, wireframe |
+| `effective-html/html-diagram` | html-diagram | Direct-invocation specialist for self-contained HTML diagrams whose layout, notation, and interaction clarify relationships, sequence, topology, stat… | design, html, prototype, wireframe |
+| `effective-html/html-plan` | html-plan | Direct-invocation specialist for clear, self-contained HTML plans that preserve source material while improving hierarchy, sequence, ownership, depen… | design, html, prototype, wireframe |
+| `effective-html/html-prototype` | html-prototype | Direct-invocation specialist for polished, responsive, self-contained HTML mockups and interactive prototypes grounded in the user's conversation, pr… | design, html, product, prototype, wireframe |
+| `effective-html/html-wireframe` | html-wireframe | Direct-invocation specialist for low-fidelity, self-contained HTML wireframes that test information hierarchy, content, navigation, task flow, and re… | design, html, prototype, testing, wireframe, writing |
+| `effective-html/one-pager` | one-pager | Make a one-pager: one HTML page that shares an idea with teammates early, or recaps work for them, with big pictures and little words. | design, html, prototype, wireframe |
+
 ## REA - Reverse Engineer Anything (6)
 
 > Reverse engineering and analysis skills for native, managed, Electron, firmware, Android, browser and packaged targets, plus REA maintenance workflows.
@@ -2043,6 +2103,15 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `rea/rea-ci-tests-audit` | rea-ci-tests-audit | Audit REA CI and test suites for correctness, fixture drift, false passes, and measured performance; use for suite or workflow investigations and eff… | orchestration, performance, rea, research, security, testing |
 | `rea/rea-tool-design` | rea-tool-design | Audit, investigate, design, or change REA investigation tools, CLI/MCP contracts, provider capabilities, and Evidence semantics. | design, legal, mcp, rea, research, security |
 | `rea/reverse-engineer-anything` | reverse-engineer-anything | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundl… | architecture, browser, llm, rea, research, reverse-engineering |
+
+## Plannotator Write Better (2)
+
+> Two writing skills: clear natural prose (write-better) and ASD-STE100 Simplified Technical English (asd-ste100).
+
+| ID | Name | Description | Tags |
+|---|---|---|---|
+| `write-better/asd-ste100` | asd-ste100 | Write or rewrite technical text with the rules of ASD-STE100 Simplified Technical English so it is clear, unambiguous, and free of AI slop. Use for d… | asd-ste100, editing, writing |
+| `write-better/write-better` | write-better | Improve, rewrite, edit, or review prose so it is clear, direct, useful, and natural without inventing facts or erasing the author's voice. Use when d… | asd-ste100, editing, research, writing |
 
 ## Anatomy (1)
 
@@ -2059,6 +2128,22 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | ID | Name | Description | Tags |
 |---|---|---|---|
 | `book-to-skill/book-to-skill` | book-to-skill | Converts books and documents into structured agent skills from local files (PDF, EPUB, DOCX, HTML, Markdown, TXT, RTF, MOBI/AZW) or remote MCP book s… | book-to-skill, docx, llm, mcp, ml, pdf |
+
+## Graphify (1)
+
+> Turns a codebase, docs, SQL schemas and PDFs into a queryable knowledge graph. The /graphify skill uses deterministic AST parsing and a local graph instead of a vector store.
+
+| ID | Name | Description | Tags |
+|---|---|---|---|
+| `graphify/graphify` | graphify | Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists, where the que… | analysis, architecture, codebase, graphify, knowledge-graph, writing |
+
+## It — agent as an app (1)
+
+> Skill for It (itcan.do): lets an agent put a live, interactive page on any screen and send taps or edits back to the agent. Source-available; files are fetched for local use and not redistributed.
+
+| ID | Name | Description | Tags |
+|---|---|---|---|
+| `itcan-do/skill` | it | IF the user needs something to see and act on rather than text to read, or you need input back from them, THEN build it as an interface with It, INST… | agent-ui, interactive-pages, local-first |
 
 ## unslop-anything (1)
 

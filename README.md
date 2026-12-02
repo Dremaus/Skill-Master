@@ -37,18 +37,18 @@ Wszystkie zdalne źródła są przypięte do konkretnych commitów w `sources.lo
 ## What is inside
 
 <!-- STATS:START -->
-**1,936 skills** from **15 active sources**.
+**1,973 skills** from **21 active sources**.
 
 | Metric | Value |
 |---|---:|
-| Skills | 1,936 |
-| Active sources | 15 |
+| Skills | 1,973 |
+| Active sources | 21 |
 | Vendored (offline) | 337 |
-| Pinned / fetched | 1,599 |
-| Skills with scripts | 405 |
-| Skills with references | 820 |
+| Pinned / fetched | 1,636 |
+| Skills with scripts | 411 |
+| Skills with references | 826 |
 | Indexed size | 182 MB |
-| Catalog generated | 2026-12-02T14:16:17.255Z |
+| Catalog generated | 2026-12-02T16:34:53.887Z |
 
 | Top sources | Skills |
 |---|---:|
@@ -61,7 +61,7 @@ Wszystkie zdalne źródła są przypięte do konkretnych commitów w `sources.lo
 | AWS CLI Agent Orchestrator | 20 |
 | Anthropic Skills | 19 |
 | Hugging Face Skills | 19 |
-| Vercel Agent Skills | 9 |
+| Plannotator | 16 |
 <!-- STATS:END -->
 
 ## Quick start
@@ -158,15 +158,27 @@ Every command supports `--json` for scripting.
 | AWS CLI Agent Orchestrator | 20 | Apache-2.0 | pinned fetch | [aws-cao](https://github.com/awslabs/cli-agent-orchestrator) |
 | Anthropic Skills | 19 | NOASSERTION | pinned fetch | [anthropic-skills](https://github.com/anthropics/skills) |
 | Hugging Face Skills | 19 | Apache-2.0 | pinned fetch | [huggingface](https://github.com/huggingface/skills) |
+| Plannotator | 16 | Apache-2.0 | pinned fetch | [plannotator](https://github.com/backnotprop/plannotator) |
+| Home Assistant Core Skills | 9 | Apache-2.0 | pinned fetch | [home-assistant](https://github.com/home-assistant/core) |
 | Vercel Agent Skills | 9 | NOASSERTION | pinned fetch | [vercel](https://github.com/vercel-labs/agent-skills) |
 | Chrome DevTools MCP Skills | 8 | Apache-2.0 | pinned fetch | [chrome-devtools](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
+| Plannotator Effective HTML | 8 | MIT | pinned fetch | [effective-html](https://github.com/plannotator/effective-html) |
 | REA - Reverse Engineer Anything | 6 | MIT | vendored | [rea](https://github.com/morluto/rea) |
+| Plannotator Write Better | 2 | MIT | pinned fetch | [write-better](https://github.com/plannotator/write-better) |
 | Anatomy | 1 | MIT | vendored | [anatomy](https://github.com/wheresryan22/anatomy) |
 | book-to-skill | 1 | MIT | vendored | [book-to-skill](https://github.com/virgiliojr94/book-to-skill) |
+| Graphify | 1 | Apache-2.0 | pinned fetch | [graphify](https://github.com/Graphify-Labs/graphify) |
+| It — agent as an app | 1 | NOASSERTION | pinned fetch | [itcan-do](https://github.com/Aaryan-Kapoor/it) |
 | unslop-anything | 1 | MIT | vendored | [unslop](https://github.com/erkamyaman/unslop-anything) |
 
 _Counts are generated. Some sources are fetched only after `npm run sync`; run `npm run index` to refresh._
 <!-- SOURCES:END -->
+
+### Screenshot sources
+
+The December 2026 screenshot feed added six real skill sources: **Graphify**, **Plannotator**, **Effective HTML**, **Write Better**, **It** and **Home Assistant Core** (37 skills). Tools from the same screenshots that do not ship a `SKILL.md` — Harness², FyroDB, Ghost Downloader 3 and Lighthouse-MD — are documented but deliberately not turned into fake skills.
+
+See [docs/SCREENSHOT-SOURCES.md](docs/SCREENSHOT-SOURCES.md) for the full mapping and install commands.
 
 ### Retired or unavailable
 

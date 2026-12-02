@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T14:16:17.255Z",
-  "totalSkills": 1936,
+  "generatedAt": "2026-12-02T16:34:53.887Z",
+  "totalSkills": 1973,
   "sources": [
     {
       "id": "openai",
@@ -186,6 +186,52 @@
       "enabled": true
     },
     {
+      "id": "plannotator",
+      "name": "Plannotator",
+      "description": "Skills for visual plan review, annotation, code review and feedback loops with Plannotator across Claude Code, Codex, OpenCode and other agents.",
+      "homepage": "https://github.com/backnotprop/plannotator",
+      "repo": "https://github.com/backnotprop/plannotator.git",
+      "ref": "main",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/backnotprop/plannotator/blob/main/LICENSE",
+      "tags": [
+        "plannotator",
+        "review",
+        "planning",
+        "ui"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 16,
+      "sizeBytes": 334031,
+      "withScripts": 3,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "home-assistant",
+      "name": "Home Assistant Core Skills",
+      "description": "Official Home Assistant repository skills for integration knowledge, custom integration sources, dependency bumps, deprecations, PR review and merge-queue work.",
+      "homepage": "https://github.com/home-assistant/core",
+      "repo": "https://github.com/home-assistant/core.git",
+      "ref": "dev",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/home-assistant/core/blob/dev/LICENSE.md",
+      "tags": [
+        "home-assistant",
+        "iot",
+        "automation",
+        "smart-home"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 9,
+      "sizeBytes": 87802,
+      "withScripts": 2,
+      "status": "active",
+      "enabled": true
+    },
+    {
       "id": "vercel",
       "name": "Vercel Agent Skills",
       "description": "React, Next.js, React Native, composition, view transitions, deployment and web design skills from Vercel.",
@@ -226,6 +272,29 @@
       "enabled": true
     },
     {
+      "id": "effective-html",
+      "name": "Plannotator Effective HTML",
+      "description": "Agent skills for useful HTML artifacts: wireframes, interactive prototypes, plans, diagrams, one-pagers and design direction.",
+      "homepage": "https://github.com/plannotator/effective-html",
+      "repo": "https://github.com/plannotator/effective-html.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/plannotator/effective-html/blob/main/LICENSE",
+      "tags": [
+        "html",
+        "design",
+        "prototype",
+        "wireframe"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 8,
+      "sizeBytes": 51018,
+      "withScripts": 0,
+      "status": "active",
+      "enabled": true
+    },
+    {
       "id": "rea",
       "name": "REA - Reverse Engineer Anything",
       "description": "Reverse engineering and analysis skills for native, managed, Electron, firmware, Android, browser and packaged targets, plus REA maintenance workflows.",
@@ -241,6 +310,28 @@
       "vendorPath": "skills/rea",
       "skillCount": 6,
       "sizeBytes": 302920,
+      "withScripts": 0,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "write-better",
+      "name": "Plannotator Write Better",
+      "description": "Two writing skills: clear natural prose (write-better) and ASD-STE100 Simplified Technical English (asd-ste100).",
+      "homepage": "https://github.com/plannotator/write-better",
+      "repo": "https://github.com/plannotator/write-better.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/plannotator/write-better/blob/main/LICENSE",
+      "tags": [
+        "writing",
+        "editing",
+        "asd-ste100"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 2,
+      "sizeBytes": 42664,
       "withScripts": 0,
       "status": "active",
       "enabled": true
@@ -281,6 +372,51 @@
       "vendorPath": "skills/book-to-skill",
       "skillCount": 1,
       "sizeBytes": 499817,
+      "withScripts": 1,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "graphify",
+      "name": "Graphify",
+      "description": "Turns a codebase, docs, SQL schemas and PDFs into a queryable knowledge graph. The /graphify skill uses deterministic AST parsing and a local graph instead of a vector store.",
+      "homepage": "https://github.com/Graphify-Labs/graphify",
+      "repo": "https://github.com/Graphify-Labs/graphify.git",
+      "ref": "v8",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/Graphify-Labs/graphify/blob/v8/LICENSE",
+      "tags": [
+        "graphify",
+        "knowledge-graph",
+        "codebase",
+        "analysis"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 1,
+      "sizeBytes": 104447,
+      "withScripts": 0,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "itcan-do",
+      "name": "It — agent as an app",
+      "description": "Skill for It (itcan.do): lets an agent put a live, interactive page on any screen and send taps or edits back to the agent. Source-available; files are fetched for local use and not redistributed.",
+      "homepage": "https://github.com/Aaryan-Kapoor/it",
+      "repo": "https://github.com/Aaryan-Kapoor/it.git",
+      "ref": "master",
+      "license": "NOASSERTION",
+      "licenseUrl": "https://github.com/Aaryan-Kapoor/it/blob/master/LICENSE.md",
+      "tags": [
+        "agent-ui",
+        "interactive-pages",
+        "local-first"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 1,
+      "sizeBytes": 127109,
       "withScripts": 1,
       "status": "active",
       "enabled": true
