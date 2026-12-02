@@ -1,0 +1,332 @@
+{
+  "generatedAt": "2026-12-02T14:16:17.255Z",
+  "totalSkills": 1936,
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI Plugins",
+      "description": "Official OpenAI plugin skills for Figma, Notion, Slack, Linear, Cloudflare, Superpowers and many more integrations.",
+      "homepage": "https://github.com/openai/plugins",
+      "repo": "https://github.com/openai/plugins.git",
+      "ref": "main",
+      "license": "NOASSERTION",
+      "licenseUrl": null,
+      "tags": [
+        "openai",
+        "official"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 536,
+      "sizeBytes": 36625117,
+      "withScripts": 129,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Skills",
+      "description": "Hundreds of NVIDIA skills sourced from product repositories: CUDA, DOCA, NIM, NeMo, Omniverse, RAPIDS, networking and AI infrastructure.",
+      "homepage": "https://github.com/NVIDIA/skills",
+      "repo": "https://github.com/NVIDIA/skills.git",
+      "ref": "main",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/NVIDIA/skills/blob/main/LICENSE",
+      "tags": [
+        "nvidia"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 510,
+      "sizeBytes": 82067897,
+      "withScripts": 188,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "ecc",
+      "name": "Everything Claude Code (ECC)",
+      "description": "The full ECC skill library: engineering, security, architecture, testing, product, research, operations and agent-building workflows.",
+      "homepage": "https://github.com/affaan-m/ECC",
+      "repo": "https://github.com/affaan-m/ECC.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/affaan-m/ECC/blob/main/LICENSE",
+      "tags": [
+        "ecc"
+      ],
+      "vendored": true,
+      "vendorPath": "skills/ecc",
+      "skillCount": 328,
+      "sizeBytes": 5482298,
+      "withScripts": 25,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "knowledge-work",
+      "name": "Anthropic Knowledge Work Plugins",
+      "description": "Role-ready skills for sales, legal, finance, HR, marketing, product, engineering, operations, data, bio-research and partner-built workflows.",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "repo": "https://github.com/anthropics/knowledge-work-plugins.git",
+      "ref": "main",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/anthropics/knowledge-work-plugins/blob/main/LICENSE",
+      "tags": [
+        "knowledge-work",
+        "official"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 252,
+      "sizeBytes": 9204637,
+      "withScripts": 5,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Skills",
+      "description": "175+ Azure and Microsoft skills plus agent plugin bundles: AKS, observability, cost optimization, identity, storage, databases and more.",
+      "homepage": "https://github.com/microsoft/skills",
+      "repo": "https://github.com/microsoft/skills.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/microsoft/skills/blob/main/LICENSE",
+      "tags": [
+        "microsoft"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 202,
+      "sizeBytes": 12155350,
+      "withScripts": 32,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare Skills",
+      "description": "Build and ship on Workers, Pages, D1, R2, Workers AI, Agents SDK, Wrangler, Cloudflare One and more.",
+      "homepage": "https://github.com/cloudflare/skills",
+      "repo": "https://github.com/cloudflare/skills.git",
+      "ref": "main",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/cloudflare/skills/blob/main/LICENSE",
+      "tags": [
+        "cloudflare"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 24,
+      "sizeBytes": 789637,
+      "withScripts": 1,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "aws-cao",
+      "name": "AWS CLI Agent Orchestrator",
+      "description": "Skills and agent plugins for orchestrating Claude Code, Codex and Kiro, building AG-UI interfaces and extending the CAO plugin lifecycle.",
+      "homepage": "https://github.com/awslabs/cli-agent-orchestrator",
+      "repo": "https://github.com/awslabs/cli-agent-orchestrator.git",
+      "ref": "main",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/awslabs/cli-agent-orchestrator/blob/main/LICENSE",
+      "tags": [
+        "aws"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 20,
+      "sizeBytes": 374657,
+      "withScripts": 4,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "anthropic-skills",
+      "name": "Anthropic Skills",
+      "description": "Official Anthropic skills for documents, presentations, spreadsheets, PDFs, design, artifacts, MCP and Claude API work.",
+      "homepage": "https://github.com/anthropics/skills",
+      "repo": "https://github.com/anthropics/skills.git",
+      "ref": "main",
+      "license": "NOASSERTION",
+      "licenseUrl": null,
+      "tags": [
+        "anthropic",
+        "official"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 19,
+      "sizeBytes": 12596057,
+      "withScripts": 11,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Skills",
+      "description": "Train, evaluate, deploy and operate AI models with Hugging Face CLIs, Jobs, Spaces, Inference Endpoints and SageMaker.",
+      "homepage": "https://github.com/huggingface/skills",
+      "repo": "https://github.com/huggingface/skills.git",
+      "ref": "main",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/huggingface/skills/blob/main/LICENSE",
+      "tags": [
+        "huggingface"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 19,
+      "sizeBytes": 1215675,
+      "withScripts": 6,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel Agent Skills",
+      "description": "React, Next.js, React Native, composition, view transitions, deployment and web design skills from Vercel.",
+      "homepage": "https://github.com/vercel-labs/agent-skills",
+      "repo": "https://github.com/vercel-labs/agent-skills.git",
+      "ref": "main",
+      "license": "NOASSERTION",
+      "licenseUrl": null,
+      "tags": [
+        "vercel"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 9,
+      "sizeBytes": 1459424,
+      "withScripts": 1,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "chrome-devtools",
+      "name": "Chrome DevTools MCP Skills",
+      "description": "Browser debugging, accessibility, LCP optimization, cookie debugging and Chrome DevTools CLI skills from the Chrome DevTools team.",
+      "homepage": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
+      "ref": "main",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/LICENSE",
+      "tags": [
+        "chrome-devtools"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 8,
+      "sizeBytes": 74720,
+      "withScripts": 0,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "rea",
+      "name": "REA - Reverse Engineer Anything",
+      "description": "Reverse engineering and analysis skills for native, managed, Electron, firmware, Android, browser and packaged targets, plus REA maintenance workflows.",
+      "homepage": "https://github.com/morluto/rea",
+      "repo": "https://github.com/morluto/rea.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/morluto/rea/blob/main/LICENSE",
+      "tags": [
+        "rea"
+      ],
+      "vendored": true,
+      "vendorPath": "skills/rea",
+      "skillCount": 6,
+      "sizeBytes": 302920,
+      "withScripts": 0,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "anatomy",
+      "name": "Anatomy",
+      "description": "Build detailed, interactive isometric SVG/WebGL figures that explain a technical idea as a real physical object.",
+      "homepage": "https://github.com/wheresryan22/anatomy",
+      "repo": "https://github.com/wheresryan22/anatomy.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/wheresryan22/anatomy/blob/main/LICENSE",
+      "tags": [
+        "anatomy"
+      ],
+      "vendored": true,
+      "vendorPath": "skills/anatomy",
+      "skillCount": 1,
+      "sizeBytes": 27450295,
+      "withScripts": 1,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "book-to-skill",
+      "name": "book-to-skill",
+      "description": "Turn technical books and documents (PDF, EPUB, DOCX, Markdown, MOBI, RTF) into structured, reusable agent skills.",
+      "homepage": "https://github.com/virgiliojr94/book-to-skill",
+      "repo": "https://github.com/virgiliojr94/book-to-skill.git",
+      "ref": "master",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/virgiliojr94/book-to-skill/blob/master/LICENSE.md",
+      "tags": [
+        "book-to-skill"
+      ],
+      "vendored": true,
+      "vendorPath": "skills/book-to-skill",
+      "skillCount": 1,
+      "sizeBytes": 499817,
+      "withScripts": 1,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "unslop",
+      "name": "unslop-anything",
+      "description": "Find and fix AI-generated, template-looking UI and UX across web and mobile stacks. Review, treat, style, scan and chart commands.",
+      "homepage": "https://github.com/erkamyaman/unslop-anything",
+      "repo": "https://github.com/erkamyaman/unslop-anything.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/erkamyaman/unslop-anything/blob/main/LICENSE",
+      "tags": [
+        "unslop"
+      ],
+      "vendored": true,
+      "vendorPath": "skills/unslop-anything",
+      "skillCount": 1,
+      "sizeBytes": 303259,
+      "withScripts": 1,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "scraping-apis",
+      "name": "Scraping APIs for Developers",
+      "description": "A snapshot of 2,622 ready-to-use scraping APIs. The original cporter202/scraping-apis-for-dev repository is no longer publicly reachable; kept as a disabled source for provenance.",
+      "homepage": "https://github.com/cporter202/scraping-apis-for-dev",
+      "repo": "https://github.com/cporter202/scraping-apis-for-dev.git",
+      "ref": "main",
+      "license": "NOASSERTION",
+      "licenseUrl": null,
+      "tags": [
+        "scraping",
+        "apis",
+        "data",
+        "unavailable"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 0,
+      "sizeBytes": 0,
+      "withScripts": 0,
+      "status": "unavailable",
+      "enabled": false
+    }
+  ]
+}

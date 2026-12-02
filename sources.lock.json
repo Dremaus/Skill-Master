@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "sources": {
+    "anthropic-skills": {
+      "repo": "https://github.com/anthropics/skills.git",
+      "ref": "main",
+      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "syncedAt": "2026-12-02T14:11:15.533Z",
+      "license": "NOASSERTION",
+      "sparse": [
+        "skills/**"
+      ]
+    },
+    "knowledge-work": {
+      "repo": "https://github.com/anthropics/knowledge-work-plugins.git",
+      "ref": "main",
+      "commit": "7c79abd1e3d642ae1c56c128d65c9e818d121c33",
+      "syncedAt": "2026-12-02T14:01:06.136Z",
+      "license": "Apache-2.0",
+      "sparse": [
+        "*/skills/**",
+        "partner-built/*/skills/**"
+      ]
+    },
+    "vercel": {
+      "repo": "https://github.com/vercel-labs/agent-skills.git",
+      "ref": "main",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "syncedAt": "2026-12-02T14:01:08.355Z",
+      "license": "NOASSERTION",
+      "sparse": [
+        "skills/**"
+      ]
+    },
+    "huggingface": {
+      "repo": "https://github.com/huggingface/skills.git",
+      "ref": "main",
+      "commit": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "syncedAt": "2026-12-02T14:01:10.903Z",
+      "license": "Apache-2.0",
+      "sparse": [
+        "skills/**"
+      ]
+    },
+    "openai": {
+      "repo": "https://github.com/openai/plugins.git",
+      "ref": "main",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "syncedAt": "2026-12-02T14:01:41.768Z",
+      "license": "NOASSERTION",
+      "sparse": [
+        "plugins/*/skills/**",
+        ".agents/skills/**"
+      ]
+    },
+    "nvidia": {
+      "repo": "https://github.com/NVIDIA/skills.git",
+      "ref": "main",
+      "commit": "593f3338948442f15d74a23dd87b9367bdc0531d",
+      "syncedAt": "2026-12-02T14:02:50.655Z",
+      "license": "Apache-2.0",
+      "sparse": [
+        "skills/**",
+        "plugins/*/skills/**"
+      ]
+    },
+    "cloudflare": {
+      "repo": "https://github.com/cloudflare/skills.git",
+      "ref": "main",
+      "commit": "42a677cd3f0f328da03c1ccd5e00254120028543",
+      "syncedAt": "2026-12-02T14:02:58.336Z",
+      "license": "Apache-2.0",
+      "sparse": [
+        "skills/**"
+      ]
+    },
+    "microsoft": {
+      "repo": "https://github.com/microsoft/skills.git",
+      "ref": "main",
+      "commit": "47eb3888eb42aef074fcb617931bf6e5934e45d9",
+      "syncedAt": "2026-12-02T14:03:11.269Z",
+      "license": "MIT",
+      "sparse": [
+        ".github/plugins/*/skills/**"
+      ]
+    },
+    "aws-cao": {
+      "repo": "https://github.com/awslabs/cli-agent-orchestrator.git",
+      "ref": "main",
+      "commit": "13a73beb7b3f5372f98ede3bacc5da4730b44aba",
+      "syncedAt": "2026-12-02T14:03:14.892Z",
+      "license": "Apache-2.0",
+      "sparse": [
+        "skills/**",
+        "agent-plugin/*/skills/**"
+      ]
+    },
+    "chrome-devtools": {
+      "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
+      "ref": "main",
+      "commit": "dd8bb077f13891a018ef5424f2f754088e71582c",
+      "syncedAt": "2026-12-02T14:03:17.824Z",
+      "license": "Apache-2.0",
+      "sparse": [
+        "skills/**"
+      ]
+    }
+  },
+  "generatedAt": "2026-12-02T14:11:15.535Z"
+}

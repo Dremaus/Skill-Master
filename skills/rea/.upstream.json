@@ -1,0 +1,8 @@
+{
+  "repo": "https://github.com/morluto/rea.git",
+  "ref": "main",
+  "commit": "e0a152291174991fc34da9e32a310f213415877b",
+  "license": "MIT",
+  "vendoredAt": "2026-12-02T00:00:00.000Z",
+  "upstreamPath": ".agents/skills"
+}

@@ -1,0 +1,331 @@
+{
+  "generatedAt": "2026-12-02T14:16:17.255Z",
+  "catalogVersion": 1,
+  "totalSkills": 1936,
+  "totalSources": 15,
+  "activeSources": 15,
+  "vendoredSkills": 337,
+  "remoteSkills": 1599,
+  "totalBytes": 190601760,
+  "withScripts": 405,
+  "withReferences": 820,
+  "duplicateSkills": 154,
+  "bySource": [
+    {
+      "id": "openai",
+      "name": "OpenAI Plugins",
+      "count": 536,
+      "license": "NOASSERTION",
+      "vendored": false
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Skills",
+      "count": 510,
+      "license": "Apache-2.0",
+      "vendored": false
+    },
+    {
+      "id": "ecc",
+      "name": "Everything Claude Code (ECC)",
+      "count": 328,
+      "license": "MIT",
+      "vendored": true
+    },
+    {
+      "id": "knowledge-work",
+      "name": "Anthropic Knowledge Work Plugins",
+      "count": 252,
+      "license": "Apache-2.0",
+      "vendored": false
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Skills",
+      "count": 202,
+      "license": "MIT",
+      "vendored": false
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare Skills",
+      "count": 24,
+      "license": "Apache-2.0",
+      "vendored": false
+    },
+    {
+      "id": "aws-cao",
+      "name": "AWS CLI Agent Orchestrator",
+      "count": 20,
+      "license": "Apache-2.0",
+      "vendored": false
+    },
+    {
+      "id": "anthropic-skills",
+      "name": "Anthropic Skills",
+      "count": 19,
+      "license": "NOASSERTION",
+      "vendored": false
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Skills",
+      "count": 19,
+      "license": "Apache-2.0",
+      "vendored": false
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel Agent Skills",
+      "count": 9,
+      "license": "NOASSERTION",
+      "vendored": false
+    },
+    {
+      "id": "chrome-devtools",
+      "name": "Chrome DevTools MCP Skills",
+      "count": 8,
+      "license": "Apache-2.0",
+      "vendored": false
+    },
+    {
+      "id": "rea",
+      "name": "REA - Reverse Engineer Anything",
+      "count": 6,
+      "license": "MIT",
+      "vendored": true
+    },
+    {
+      "id": "anatomy",
+      "name": "Anatomy",
+      "count": 1,
+      "license": "MIT",
+      "vendored": true
+    },
+    {
+      "id": "book-to-skill",
+      "name": "book-to-skill",
+      "count": 1,
+      "license": "MIT",
+      "vendored": true
+    },
+    {
+      "id": "unslop",
+      "name": "unslop-anything",
+      "count": 1,
+      "license": "MIT",
+      "vendored": true
+    },
+    {
+      "id": "scraping-apis",
+      "name": "Scraping APIs for Developers",
+      "count": 0,
+      "license": "NOASSERTION",
+      "vendored": false
+    }
+  ],
+  "topTags": [
+    {
+      "tag": "official",
+      "count": 807
+    },
+    {
+      "tag": "openai",
+      "count": 536
+    },
+    {
+      "tag": "nvidia",
+      "count": 510
+    },
+    {
+      "tag": "data",
+      "count": 350
+    },
+    {
+      "tag": "ecc",
+      "count": 328
+    },
+    {
+      "tag": "ml",
+      "count": 278
+    },
+    {
+      "tag": "orchestration",
+      "count": 254
+    },
+    {
+      "tag": "knowledge-work",
+      "count": 252
+    },
+    {
+      "tag": "cloud",
+      "count": 250
+    },
+    {
+      "tag": "llm",
+      "count": 249
+    },
+    {
+      "tag": "research",
+      "count": 223
+    },
+    {
+      "tag": "microsoft",
+      "count": 202
+    },
+    {
+      "tag": "writing",
+      "count": 190
+    },
+    {
+      "tag": "design",
+      "count": 183
+    },
+    {
+      "tag": "gpu",
+      "count": 182
+    },
+    {
+      "tag": "devops",
+      "count": 149
+    },
+    {
+      "tag": "testing",
+      "count": 149
+    },
+    {
+      "tag": "sales",
+      "count": 147
+    },
+    {
+      "tag": "security",
+      "count": 144
+    },
+    {
+      "tag": "performance",
+      "count": 108
+    },
+    {
+      "tag": "docker",
+      "count": 98
+    },
+    {
+      "tag": "python",
+      "count": 98
+    },
+    {
+      "tag": "mcp",
+      "count": 81
+    },
+    {
+      "tag": "legal",
+      "count": 73
+    },
+    {
+      "tag": "architecture",
+      "count": 70
+    },
+    {
+      "tag": "product",
+      "count": 68
+    },
+    {
+      "tag": "mobile",
+      "count": 66
+    },
+    {
+      "tag": "browser",
+      "count": 60
+    },
+    {
+      "tag": "react",
+      "count": 59
+    },
+    {
+      "tag": "swift",
+      "count": 50
+    },
+    {
+      "tag": "database",
+      "count": 48
+    },
+    {
+      "tag": "typescript",
+      "count": 47
+    },
+    {
+      "tag": "java",
+      "count": 46
+    },
+    {
+      "tag": "marketing",
+      "count": 37
+    },
+    {
+      "tag": "frontend",
+      "count": 36
+    },
+    {
+      "tag": "finance",
+      "count": 33
+    },
+    {
+      "tag": "kubernetes",
+      "count": 31
+    },
+    {
+      "tag": "cloudflare",
+      "count": 24
+    },
+    {
+      "tag": "kotlin",
+      "count": 24
+    },
+    {
+      "tag": "accessibility",
+      "count": 22
+    },
+    {
+      "tag": "aws",
+      "count": 20
+    },
+    {
+      "tag": "go",
+      "count": 20
+    },
+    {
+      "tag": "anthropic",
+      "count": 19
+    },
+    {
+      "tag": "huggingface",
+      "count": 19
+    },
+    {
+      "tag": "pptx",
+      "count": 19
+    },
+    {
+      "tag": "docx",
+      "count": 18
+    },
+    {
+      "tag": "xlsx",
+      "count": 18
+    },
+    {
+      "tag": "rust",
+      "count": 15
+    },
+    {
+      "tag": "pdf",
+      "count": 13
+    },
+    {
+      "tag": "vercel",
+      "count": 9
+    }
+  ],
+  "missingSources": [],
+  "warningCount": 15
+}

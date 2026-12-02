@@ -1,0 +1,107 @@
+[
+  {
+    "id": "anthropic-skills/claude-api",
+    "file": "skills/claude-api/SKILL.md",
+    "warnings": [
+      "description is 1068 characters (recommended maximum is 1024)"
+    ]
+  },
+  {
+    "id": "knowledge-work/partner-built/zoom-plugin/contact-center/android",
+    "file": "partner-built/zoom-plugin/skills/contact-center/android/SKILL.md",
+    "warnings": [
+      "name \"contact-center/android\" is not lowercase kebab-case"
+    ]
+  },
+  {
+    "id": "knowledge-work/partner-built/zoom-plugin/contact-center/ios",
+    "file": "partner-built/zoom-plugin/skills/contact-center/ios/SKILL.md",
+    "warnings": [
+      "name \"contact-center/ios\" is not lowercase kebab-case"
+    ]
+  },
+  {
+    "id": "knowledge-work/partner-built/zoom-plugin/contact-center/web",
+    "file": "partner-built/zoom-plugin/skills/contact-center/web/SKILL.md",
+    "warnings": [
+      "name \"contact-center/web\" is not lowercase kebab-case"
+    ]
+  },
+  {
+    "id": "knowledge-work/partner-built/zoom-plugin/meeting-sdk/linux",
+    "file": "partner-built/zoom-plugin/skills/meeting-sdk/linux/SKILL.md",
+    "warnings": [
+      "name \"meeting-sdk/linux\" is not lowercase kebab-case"
+    ]
+  },
+  {
+    "id": "knowledge-work/partner-built/zoom-plugin/ui-toolkit",
+    "file": "partner-built/zoom-plugin/skills/ui-toolkit/SKILL.md",
+    "warnings": [
+      "name \"ui-toolkit/web\" is not lowercase kebab-case"
+    ]
+  },
+  {
+    "id": "knowledge-work/partner-built/zoom-plugin/video-sdk/linux",
+    "file": "partner-built/zoom-plugin/skills/video-sdk/linux/SKILL.md",
+    "warnings": [
+      "name \"video-sdk/linux\" is not lowercase kebab-case"
+    ]
+  },
+  {
+    "id": "knowledge-work/partner-built/zoom-plugin/video-sdk/web",
+    "file": "partner-built/zoom-plugin/skills/video-sdk/web/SKILL.md",
+    "warnings": [
+      "name \"video-sdk/web\" is not lowercase kebab-case"
+    ]
+  },
+  {
+    "id": "knowledge-work/partner-built/zoom-plugin/video-sdk/windows",
+    "file": "partner-built/zoom-plugin/skills/video-sdk/windows/SKILL.md",
+    "warnings": [
+      "name \"video-sdk/windows\" is not lowercase kebab-case"
+    ]
+  },
+  {
+    "id": "knowledge-work/partner-built/zoom-plugin/virtual-agent/android",
+    "file": "partner-built/zoom-plugin/skills/virtual-agent/android/SKILL.md",
+    "warnings": [
+      "name \"virtual-agent/android\" is not lowercase kebab-case"
+    ]
+  },
+  {
+    "id": "knowledge-work/partner-built/zoom-plugin/virtual-agent/ios",
+    "file": "partner-built/zoom-plugin/skills/virtual-agent/ios/SKILL.md",
+    "warnings": [
+      "name \"virtual-agent/ios\" is not lowercase kebab-case"
+    ]
+  },
+  {
+    "id": "knowledge-work/partner-built/zoom-plugin/virtual-agent/web",
+    "file": "partner-built/zoom-plugin/skills/virtual-agent/web/SKILL.md",
+    "warnings": [
+      "name \"virtual-agent/web\" is not lowercase kebab-case"
+    ]
+  },
+  {
+    "id": "knowledge-work/partner-built/zoom-plugin/zoom-mcp/whiteboard",
+    "file": "partner-built/zoom-plugin/skills/zoom-mcp/whiteboard/SKILL.md",
+    "warnings": [
+      "name \"zoom-mcp/whiteboard\" is not lowercase kebab-case"
+    ]
+  },
+  {
+    "id": "openai/twilio-developer-kit/twilio-enterprise-knowledge",
+    "file": "plugins/twilio-developer-kit/skills/twilio-enterprise-knowledge/SKILL.md",
+    "warnings": [
+      "description is 1071 characters (recommended maximum is 1024)"
+    ]
+  },
+  {
+    "id": "openai/zotero/zotero",
+    "file": "plugins/zotero/skills/zotero/SKILL.md",
+    "warnings": [
+      "name \"Zotero\" is not lowercase kebab-case"
+    ]
+  }
+]
