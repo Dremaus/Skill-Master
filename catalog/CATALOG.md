@@ -1,8 +1,8 @@
 # Skill Master Catalog
 
-Generated: 2026-12-02T16:34:53.887Z
+Generated: 2026-12-02T18:52:53.264Z
 
-**1973 skills** from **21 active sources**. 337 are vendored in this repository; 1636 are fetched from pinned upstream commits.
+**1988 skills** from **22 active sources**. 337 are vendored in this repository; 1651 are fetched from pinned upstream commits.
 
 Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 
@@ -20,6 +20,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | Anthropic Skills | 19 | NOASSERTION | pinned fetch | [anthropic-skills](https://github.com/anthropics/skills) |
 | Hugging Face Skills | 19 | Apache-2.0 | pinned fetch | [huggingface](https://github.com/huggingface/skills) |
 | Plannotator | 16 | Apache-2.0 | pinned fetch | [plannotator](https://github.com/backnotprop/plannotator) |
+| Superpowers | 15 | MIT | pinned fetch | [superpowers](https://github.com/obra/superpowers) |
 | Home Assistant Core Skills | 9 | Apache-2.0 | pinned fetch | [home-assistant](https://github.com/home-assistant/core) |
 | Vercel Agent Skills | 9 | NOASSERTION | pinned fetch | [vercel](https://github.com/vercel-labs/agent-skills) |
 | Chrome DevTools MCP Skills | 8 | Apache-2.0 | pinned fetch | [chrome-devtools](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
@@ -2028,6 +2029,28 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `plannotator/release` | release-plannotator | Prepare and execute a Plannotator release — draft release notes with full contributor credit, bump versions across all package files, build in depend… | data, llm, planning, plannotator, review, sales |
 | `plannotator/review-renovate` | review-renovate | Review Renovate bot PRs that update GitHub Actions dependencies. Verifies supply chain integrity by checking pinned commit SHAs against upstream tagg… | llm, orchestration, planning, plannotator, review, ui |
 | `plannotator/update-deps` | update-deps | Audit and update npm/Bun dependencies with supply chain integrity checks — verifies maintainers, publish age, tarball diffs, and provenance before bu… | llm, planning, plannotator, review, security, ui |
+
+## Superpowers (15)
+
+> The obra/superpowers workflow library: brainstorming, planning, parallel agent dispatch, subagent-driven development, TDD, systematic debugging, code review, worktrees, verification and skill authoring.
+
+| ID | Name | Description | Tags |
+|---|---|---|---|
+| `superpowers/brainstorming` | brainstorming | You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything n… | agentic, planning, superpowers, tdd, workflow |
+| `superpowers/diagnosing-superpowers` | diagnosing-superpowers | Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill th… | agentic, planning, superpowers, tdd, workflow |
+| `superpowers/dispatching-parallel-agents` | dispatching-parallel-agents | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies | agentic, llm, planning, superpowers, tdd, workflow |
+| `superpowers/executing-plans` | executing-plans | Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subag… | agentic, llm, planning, superpowers, tdd, workflow |
+| `superpowers/finishing-a-development-branch` | finishing-a-development-branch | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work | agentic, planning, superpowers, tdd, testing, workflow |
+| `superpowers/receiving-code-review` | receiving-code-review | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires… | agentic, planning, superpowers, tdd, workflow |
+| `superpowers/requesting-code-review` | requesting-code-review | Use when completing tasks, implementing major features, or before merging to verify work meets requirements | agentic, planning, superpowers, tdd, workflow |
+| `superpowers/subagent-driven-development` | subagent-driven-development | Use when executing implementation plans with independent tasks in the current session | agentic, llm, planning, superpowers, tdd, workflow |
+| `superpowers/systematic-debugging` | systematic-debugging | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes | agentic, planning, superpowers, tdd, testing, workflow |
+| `superpowers/test-driven-development` | test-driven-development | Use when implementing any feature or bugfix, before writing implementation code | agentic, planning, superpowers, tdd, testing, workflow |
+| `superpowers/using-git-worktrees` | using-git-worktrees | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace e… | agentic, planning, superpowers, tdd, workflow |
+| `superpowers/using-superpowers` | using-superpowers | Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying ques… | agentic, planning, superpowers, tdd, workflow |
+| `superpowers/verification-before-completion` | verification-before-completion | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirmin… | agentic, planning, superpowers, tdd, workflow |
+| `superpowers/writing-plans` | writing-plans | Use when you have a spec or requirements for a multi-step task, before touching code | agentic, planning, superpowers, tdd, workflow, writing |
+| `superpowers/writing-skills` | writing-skills | Use when creating new skills, editing existing skills, or verifying skills work before deployment | agentic, devops, planning, superpowers, tdd, workflow |
 
 ## Home Assistant Core Skills (9)
 

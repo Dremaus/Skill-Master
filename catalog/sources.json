@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T16:34:53.887Z",
-  "totalSkills": 1973,
+  "generatedAt": "2026-12-02T18:52:53.264Z",
+  "totalSkills": 1988,
   "sources": [
     {
       "id": "openai",
@@ -204,6 +204,30 @@
       "vendorPath": null,
       "skillCount": 16,
       "sizeBytes": 334031,
+      "withScripts": 3,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "superpowers",
+      "name": "Superpowers",
+      "description": "The obra/superpowers workflow library: brainstorming, planning, parallel agent dispatch, subagent-driven development, TDD, systematic debugging, code review, worktrees, verification and skill authoring.",
+      "homepage": "https://github.com/obra/superpowers",
+      "repo": "https://github.com/obra/superpowers.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/obra/superpowers/blob/main/LICENSE",
+      "tags": [
+        "superpowers",
+        "workflow",
+        "agentic",
+        "planning",
+        "tdd"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 15,
+      "sizeBytes": 436659,
       "withScripts": 3,
       "status": "active",
       "enabled": true

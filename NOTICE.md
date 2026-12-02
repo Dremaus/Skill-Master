@@ -38,6 +38,7 @@ These repositories are cloned into `.cache/sources/` at the commit recorded in `
 | Plannotator Write Better | https://github.com/plannotator/write-better | MIT | |
 | It (itcan.do) | https://github.com/Aaryan-Kapoor/it | NOASSERTION | Source-available; local fetch only, not redistributed. |
 | Home Assistant Core | https://github.com/home-assistant/core | Apache-2.0 | |
+| Superpowers | https://github.com/obra/superpowers | MIT | |
 | Scraping APIs for Developers | https://github.com/cporter202/scraping-apis-for-dev | NOASSERTION | Repository no longer publicly reachable; disabled. |
 
 ## Live registry

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0 — 2026-12-02
+
+- Added `obra/superpowers` (15 skills): brainstorming, writing and executing plans, dispatching parallel agents, subagent-driven development, TDD, systematic debugging, code review, worktrees, verification and skill authoring.
+- Catalog is now 1,988 unique skills from 22 active sources.
+
 ## 1.1.0 — 2026-12-02
 
 - Added screenshot-discovered sources: Graphify (1), Plannotator (16), Effective HTML (8), Write Better (2), It (1) and Home Assistant Core (9).

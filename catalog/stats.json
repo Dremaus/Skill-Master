@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-02T16:34:53.887Z",
+  "generatedAt": "2026-12-02T18:52:53.264Z",
   "catalogVersion": 1,
-  "totalSkills": 1973,
-  "totalSources": 21,
-  "activeSources": 21,
+  "totalSkills": 1988,
+  "totalSources": 22,
+  "activeSources": 22,
   "vendoredSkills": 337,
-  "remoteSkills": 1636,
-  "totalBytes": 191348831,
-  "withScripts": 411,
-  "withReferences": 826,
+  "remoteSkills": 1651,
+  "totalBytes": 191785490,
+  "withScripts": 414,
+  "withReferences": 830,
   "duplicateSkills": 162,
   "bySource": [
     {
@@ -79,6 +79,13 @@
       "name": "Plannotator",
       "count": 16,
       "license": "Apache-2.0",
+      "vendored": false
+    },
+    {
+      "id": "superpowers",
+      "name": "Superpowers",
+      "count": 15,
+      "license": "MIT",
       "vendored": false
     },
     {
@@ -192,12 +199,12 @@
       "count": 278
     },
     {
-      "tag": "orchestration",
-      "count": 255
+      "tag": "llm",
+      "count": 256
     },
     {
-      "tag": "llm",
-      "count": 253
+      "tag": "orchestration",
+      "count": 255
     },
     {
       "tag": "knowledge-work",
@@ -217,7 +224,7 @@
     },
     {
       "tag": "writing",
-      "count": 196
+      "count": 199
     },
     {
       "tag": "design",
@@ -229,11 +236,11 @@
     },
     {
       "tag": "testing",
-      "count": 153
+      "count": 156
     },
     {
       "tag": "devops",
-      "count": 149
+      "count": 150
     },
     {
       "tag": "sales",
@@ -316,6 +323,10 @@
       "count": 31
     },
     {
+      "tag": "planning",
+      "count": 31
+    },
+    {
       "tag": "cloudflare",
       "count": 24
     },
@@ -354,10 +365,6 @@
     {
       "tag": "xlsx",
       "count": 18
-    },
-    {
-      "tag": "planning",
-      "count": 16
     },
     {
       "tag": "plannotator",

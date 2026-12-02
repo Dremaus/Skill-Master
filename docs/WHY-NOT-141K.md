@@ -5,7 +5,7 @@ A viral social post said a single GitHub repository contains “over 141,000 age
 ## Real numbers
 
 - **skills.sh**, the largest live agent-skills directory, reported **9,907 published skills** when this catalog was generated. Its API returns up to 100 ranked results per search.
-- **This repository** indexes **1,973** unique skills with an actual `SKILL.md`, discovered by walking pinned upstream repositories.
+- **This repository** indexes **1,988** unique skills with an actual `SKILL.md`, discovered by walking pinned upstream repositories.
 - The biggest single source here is **OpenAI/plugins** with 536 skills, followed by **NVIDIA/skills** with 510 and **ECC** with 328.
 
 Every count in this repository is derived from files on disk. `catalog/stats.json` records the totals and per-source counts; `catalog/skills.json` contains one entry per `SKILL.md`. You can reproduce the count:
@@ -28,7 +28,7 @@ Three reasons:
 Skill Master gives you three layers:
 
 - **Vendored core** — 337 skills that work offline: ECC, REA, unslop-anything, Anatomy and book-to-skill.
-- **Pinned catalog** — 1,636 fetched skills from 16 upstream repositories, reproducible through `sources.lock.json`.
+- **Pinned catalog** — 1,651 fetched skills from 17 upstream repositories, reproducible through `sources.lock.json`.
 - **Live registry** — 9,900+ searchable skills through skills.sh, with the official install command.
 
 That is broader than a single dump of files, because it stays updateable, license-aware and installable across harnesses.

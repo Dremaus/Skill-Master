@@ -168,7 +168,17 @@
       "sparse": [
         ".claude/skills/**"
       ]
+    },
+    "superpowers": {
+      "repo": "https://github.com/obra/superpowers.git",
+      "ref": "main",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "syncedAt": "2026-12-02T18:51:17.243Z",
+      "license": "MIT",
+      "sparse": [
+        "skills/**"
+      ]
     }
   },
-  "generatedAt": "2026-12-02T16:34:46.780Z"
+  "generatedAt": "2026-12-02T18:51:17.246Z"
 }

@@ -285,6 +285,19 @@
       "enabled": true
     },
     {
+      "id": "superpowers",
+      "name": "Superpowers",
+      "description": "The obra/superpowers workflow library: brainstorming, planning, parallel agent dispatch, subagent-driven development, TDD, systematic debugging, code review, worktrees, verification and skill authoring.",
+      "homepage": "https://github.com/obra/superpowers",
+      "repo": "https://github.com/obra/superpowers.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/obra/superpowers/blob/main/LICENSE",
+      "sparse": ["skills/**"],
+      "tags": ["superpowers", "workflow", "agentic", "planning", "tdd"],
+      "enabled": true
+    },
+    {
       "id": "scraping-apis",
       "name": "Scraping APIs for Developers",
       "description": "A snapshot of 2,622 ready-to-use scraping APIs. The original cporter202/scraping-apis-for-dev repository is no longer publicly reachable; kept as a disabled source for provenance.",

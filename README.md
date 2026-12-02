@@ -37,18 +37,18 @@ Wszystkie zdalne źródła są przypięte do konkretnych commitów w `sources.lo
 ## What is inside
 
 <!-- STATS:START -->
-**1,973 skills** from **21 active sources**.
+**1,988 skills** from **22 active sources**.
 
 | Metric | Value |
 |---|---:|
-| Skills | 1,973 |
-| Active sources | 21 |
+| Skills | 1,988 |
+| Active sources | 22 |
 | Vendored (offline) | 337 |
-| Pinned / fetched | 1,636 |
-| Skills with scripts | 411 |
-| Skills with references | 826 |
-| Indexed size | 182 MB |
-| Catalog generated | 2026-12-02T16:34:53.887Z |
+| Pinned / fetched | 1,651 |
+| Skills with scripts | 414 |
+| Skills with references | 830 |
+| Indexed size | 183 MB |
+| Catalog generated | 2026-12-02T18:52:53.264Z |
 
 | Top sources | Skills |
 |---|---:|
@@ -159,6 +159,7 @@ Every command supports `--json` for scripting.
 | Anthropic Skills | 19 | NOASSERTION | pinned fetch | [anthropic-skills](https://github.com/anthropics/skills) |
 | Hugging Face Skills | 19 | Apache-2.0 | pinned fetch | [huggingface](https://github.com/huggingface/skills) |
 | Plannotator | 16 | Apache-2.0 | pinned fetch | [plannotator](https://github.com/backnotprop/plannotator) |
+| Superpowers | 15 | MIT | pinned fetch | [superpowers](https://github.com/obra/superpowers) |
 | Home Assistant Core Skills | 9 | Apache-2.0 | pinned fetch | [home-assistant](https://github.com/home-assistant/core) |
 | Vercel Agent Skills | 9 | NOASSERTION | pinned fetch | [vercel](https://github.com/vercel-labs/agent-skills) |
 | Chrome DevTools MCP Skills | 8 | Apache-2.0 | pinned fetch | [chrome-devtools](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
