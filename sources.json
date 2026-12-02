@@ -298,6 +298,19 @@
       "enabled": true
     },
     {
+      "id": "blender-skills",
+      "name": "Blender Skills",
+      "description": "Production-grade Blender skills for modeling, sculpting, retopology, UVs, rigging, animation, materials, lighting, rendering, geometry nodes, simulation, asset QA and game export pipelines.",
+      "homepage": "https://github.com/el4cteo/blender-skills",
+      "repo": "https://github.com/el4cteo/blender-skills.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/el4cteo/blender-skills/blob/main/LICENSE",
+      "sparse": ["skills/**"],
+      "tags": ["blender", "3d", "modeling", "animation", "rendering", "game-assets"],
+      "enabled": true
+    },
+    {
       "id": "scraping-apis",
       "name": "Scraping APIs for Developers",
       "description": "A snapshot of 2,622 ready-to-use scraping APIs. The original cporter202/scraping-apis-for-dev repository is no longer publicly reachable; kept as a disabled source for provenance.",

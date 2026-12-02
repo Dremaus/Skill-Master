@@ -1,7 +1,7 @@
 {
   "name": "skill-master",
   "version": "1.0.0",
-  "description": "Skill Master - one catalog and installer for 1,900+ unique agent skills across ECC, REA, Anthropic, OpenAI, NVIDIA, Microsoft, Cloudflare, Vercel, Hugging Face, AWS, Chrome DevTools and more.",
+  "description": "Skill Master - one catalog and installer for 2,000+ unique agent skills across ECC, REA, Superpowers, Graphify, Plannotator, Blender, Home Assistant, Anthropic, OpenAI, NVIDIA, Microsoft, Cloudflare, Vercel, Hugging Face, AWS, Chrome DevTools and more.",
   "type": "module",
   "bin": {
     "skill-master": "./bin/skills.mjs",

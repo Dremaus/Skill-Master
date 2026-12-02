@@ -178,7 +178,17 @@
       "sparse": [
         "skills/**"
       ]
+    },
+    "blender-skills": {
+      "repo": "https://github.com/el4cteo/blender-skills.git",
+      "ref": "main",
+      "commit": "e21818b3bc3a27aba73f516722ddc95d82f18854",
+      "syncedAt": "2026-12-02T19:18:58.986Z",
+      "license": "MIT",
+      "sparse": [
+        "skills/**"
+      ]
     }
   },
-  "generatedAt": "2026-12-02T18:51:17.246Z"
+  "generatedAt": "2026-12-02T19:18:58.990Z"
 }

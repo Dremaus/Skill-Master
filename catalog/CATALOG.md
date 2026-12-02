@@ -1,8 +1,8 @@
 # Skill Master Catalog
 
-Generated: 2026-12-02T18:52:53.264Z
+Generated: 2026-12-02T19:20:08.398Z
 
-**1988 skills** from **22 active sources**. 337 are vendored in this repository; 1651 are fetched from pinned upstream commits.
+**2016 skills** from **23 active sources**. 337 are vendored in this repository; 1679 are fetched from pinned upstream commits.
 
 Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 
@@ -15,6 +15,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | Everything Claude Code (ECC) | 328 | MIT | vendored | [ecc](https://github.com/affaan-m/ECC) |
 | Anthropic Knowledge Work Plugins | 252 | Apache-2.0 | pinned fetch | [knowledge-work](https://github.com/anthropics/knowledge-work-plugins) |
 | Microsoft Skills | 202 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
+| Blender Skills | 28 | MIT | pinned fetch | [blender-skills](https://github.com/el4cteo/blender-skills) |
 | Cloudflare Skills | 24 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
 | AWS CLI Agent Orchestrator | 20 | Apache-2.0 | pinned fetch | [aws-cao](https://github.com/awslabs/cli-agent-orchestrator) |
 | Anthropic Skills | 19 | NOASSERTION | pinned fetch | [anthropic-skills](https://github.com/anthropics/skills) |
@@ -1896,6 +1897,41 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `microsoft/microsoft-365-agents-toolkit/teams-app-developer` | teams-app-developer | Builds, tests, and deploys Microsoft 365 apps and agents for Teams and Copilot. Includes sub-skills for project creation, local testing, cloud deploy… | cloud, devops, llm, microsoft, testing |
 | `microsoft/microsoft-365-agents-toolkit/teams-app-developer/slack-to-teams` | slack-to-teams | Sub-skill of microsoft-365-agents-toolkit. Routed expert system with 100+ micro-expert files for migrating Slack bots to Teams, cross-platform bridgi… | cloud, llm, microsoft, ml |
 | `microsoft/microsoft-365-agents-toolkit/ui-widget-developer` | ui-widget-developer | Build MCP servers for Copilot Chat using the OpenAI Apps SDK or MCP Apps SDK widget rendering support (any language). Use this skill when: - Creating… | devops, llm, mcp, microsoft, react, writing |
+
+## Blender Skills (28)
+
+> Production-grade Blender skills for modeling, sculpting, retopology, UVs, rigging, animation, materials, lighting, rendering, geometry nodes, simulation, asset QA and game export pipelines.
+
+| ID | Name | Description | Tags |
+|---|---|---|---|
+| `blender-skills/blender-addon-development` | blender-addon-development | Write Blender 5.3 add-ons as extensions - blender_manifest.toml, operators/panels/menus/property groups/preferences, bpy.props rules after 5.0, undo/… | 3d, animation, blender, game-assets, gpu, modeling |
+| `blender-skills/blender-animation` | blender-animation | Animation in Blender 5.3 - slotted/layered actions and the channelbag API, Python keyframing, F-curves, game loops with pop/hitch checks, NLA clips, … | 3d, animation, blender, game-assets, modeling, python |
+| `blender-skills/blender-asset-qa` | blender-asset-qa | Mandatory review gate for any mesh or asset created or edited in Blender. Detects z-fighting, floating/detached parts, inverted or inconsistent norma… | 3d, animation, blender, game-assets, ml, modeling |
+| `blender-skills/blender-character-rigging` | blender-character-rigging | Character rigging in Blender 5.3 - Rigify metarig fit/generate, bone naming/roll/collections, DEF/MCH/control layers, IK/FK, robust skinning (heat + … | 3d, animation, blender, game-assets, modeling, rendering |
+| `blender-skills/blender-clothing` | blender-clothing | Game clothing in Blender 5.3 - garments from body regions (ease offset, thickness), skin-weight transfer, hiding covered body faces, cloth-sim drapin… | 3d, animation, blender, game-assets, modeling, rendering |
+| `blender-skills/blender-core` | blender-core | Foundation for any Blender 5.2+ task an agent drives - running bpy via MCP (live) or headless CLI, context overrides, locale-safe node lookup, enum d… | 3d, animation, blender, game-assets, llm, mcp |
+| `blender-skills/blender-environment-kits` | blender-environment-kits | Game environments in Blender 5.3 - terrain from noise or heightmaps (erosion, terraces, play areas, slope/height materials, 16-bit heightmaps + splat… | 3d, animation, blender, game-assets, modeling, rendering |
+| `blender-skills/blender-export-pipelines` | blender-export-pipelines | Export from Blender 5.3 with verified presets - Roblox (FBX/glTF, cages, R15, SurfaceAppearance), Unity (FBX, Humanoid), Unreal (FBX skeletal, Nanite… | 3d, animation, blender, data, game-assets, modeling |
+| `blender-skills/blender-facial-shapekeys` | blender-facial-shapekeys | Facial rigs and shape keys in Blender 5.3 - ARKit 52 blendshapes, visemes for lip-sync, sculpting expressions, splitting symmetric shapes into Left/R… | 3d, animation, blender, game-assets, modeling, rendering |
+| `blender-skills/blender-game-optimization` | blender-game-optimization | Optimize Blender assets for real-time engines - triangle/material/texture/bone budgets per platform (mobile, Roblox, web, VR, console, PC), LOD chain… | 3d, animation, blender, game-assets, mobile, modeling |
+| `blender-skills/blender-geometry-nodes` | blender-geometry-nodes | Geometry Nodes in Blender 5.3 - fields, domains, attributes, instancing, zones (simulation/repeat/for-each), closures/bundles, lists, SDF grids, node… | 3d, animation, blender, game-assets, modeling, rendering |
+| `blender-skills/blender-hair-grooming` | blender-hair-grooming | Hair and fur in Blender 5.3 - hair curves on a surface, guides + interpolated children with the bundled hair node assets (clump, curl, noise, droop),… | 3d, animation, blender, game-assets, modeling, rendering |
+| `blender-skills/blender-hardsurface-modeling` | blender-hardsurface-modeling | Hard-surface and prop modeling in Blender 5.3 - blockout-to-detail flow, non-destructive modifier stacks (Mirror, Boolean Exact/Manifold, Bevel, Weig… | 3d, animation, architecture, blender, game-assets, ml |
+| `blender-skills/blender-lighting-lookdev` | blender-lighting-lookdev | Lighting, cameras and look-dev in Blender 5.3 - studio 3-point and product lighting, HDRI environments, sun/sky exteriors, interiors, light linking, … | 3d, animation, blender, game-assets, modeling, pptx |
+| `blender-skills/blender-pbr-materials` | blender-pbr-materials | Physically based materials in Blender 5.3 - metal/roughness rules, Principled BSDF inputs, color spaces (sRGB vs Non-Color), measured albedo/F0 value… | 3d, animation, blender, game-assets, modeling, rendering |
+| `blender-skills/blender-pipeline-automation` | blender-pipeline-automation | Automate Blender 5.3 at scale - headless CLI flags, batch convert/inventory/run-any-skill-script over folders of .blend/.fbx/.glb/.obj/.usd, sharding… | 3d, animation, blender, data, game-assets, modeling |
+| `blender-skills/blender-rendering` | blender-rendering | Render with Blender 5.3 Cycles/EEVEE/Workbench - quality presets, GPU setup, adaptive sampling, denoising, light paths, color management (AgX, Khrono… | 3d, animation, blender, game-assets, gpu, modeling |
+| `blender-skills/blender-retopology-uv` | blender-retopology-uv | Retopology and UVs in Blender 5.3 - auto retopo (Quadriflow, Decimate, planar), deformation edge flow, seams, unwrap (Angle Based, Minimum Stretch, S… | 3d, animation, blender, game-assets, modeling, rendering |
+| `blender-skills/blender-scene-setup` | blender-scene-setup | Set up and audit Blender scenes the way studios do - units and real-world scale, collection layout, naming conventions (SM_/SK_/T_/M_), origins, link… | 3d, animation, blender, game-assets, mobile, modeling |
+| `blender-skills/blender-sculpting` | blender-sculpting | Sculpting in Blender 5.3 - base-to-detail workflow, voxel remesh, dyntopo, multires, 5.x brush types, masks/face sets, symmetry, plus headless-safe p… | 3d, animation, blender, game-assets, llm, ml |
+| `blender-skills/blender-simulation` | blender-simulation | Physics in Blender 5.3 - rigid bodies (density mass, shapes, bake to keys), classic cloth presets and pinning, new node-based Cloth/Hair Dynamics (XP… | 3d, animation, blender, game-assets, modeling, rendering |
+| `blender-skills/blender-stylized-npr` | blender-stylized-npr | Stylized / NPR looks in Blender 5.3 - toon and cel shading (bands, shadow tint, rim, hard specular), anime faces with custom normals, inverted-hull o… | 3d, animation, blender, game-assets, modeling, rendering |
+| `blender-skills/blender-texture-baking` | blender-texture-baking | Bake texture maps in Blender 5.3 Cycles - high-to-low normal maps with cage/extrusion, AO, curvature, ID, thickness, base color/roughness/metallic fr… | 3d, animation, blender, game-assets, gpu, modeling |
+| `blender-skills/blender-texturing` | blender-texturing | Texture authoring in Blender 5.3 - smart-material layers (edge wear, cavity grime, dust, rust, roughness breakup) from curvature/AO masks, z-fight-sa… | 3d, animation, blender, game-assets, modeling, rendering |
+| `blender-skills/blender-time-of-day` | blender-time-of-day | Time of day and atmosphere in Blender 5.3 - measured sky + sun for dawn, morning, noon, golden hour, sunset, blue hour, overcast, night/moonlight wit… | 3d, animation, blender, game-assets, modeling, rendering |
+| `blender-skills/blender-video-editing` | blender-video-editing | Video in Blender 5.3 - Video Sequencer edits from Python (clips, image sequences, crossfades, titles, music fades, proxies, color management, H.264/A… | 3d, animation, blender, game-assets, modeling, python |
+| `blender-skills/blender-weather-fx` | blender-weather-fx | Weather effects in Blender 5.3 - looping Geometry Nodes rain, snow, dust, ash and embers with ground hits and splashes, wet surfaces, puddles with an… | 3d, animation, blender, game-assets, modeling, rendering |
+| `blender-skills/blender-workflow-recipes` | blender-workflow-recipes | End-to-end Blender 5.3 playbooks chaining the blender-* skills with QA gates - game props (mid-poly, high-to-low), game characters (sculpt/AI mesh to… | 3d, animation, blender, game-assets, modeling, orchestration |
 
 ## Cloudflare Skills (24)
 

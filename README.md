@@ -1,6 +1,6 @@
 # Skill Master
 
-**One repository. 1,900+ unique agent skills. Every major harness.**
+**One repository. 2,000+ unique agent skills. Every major harness.**
 
 Skill Master is a catalog, installer and source-pinning toolkit for agent skills. It vendors the essential libraries (ECC, REA, unslop-anything, Anatomy, book-to-skill) and indexes the rest from pinned upstream repositories: Anthropic, OpenAI, NVIDIA, Microsoft, Cloudflare, Vercel, Hugging Face, AWS, Chrome DevTools and Anthropic Knowledge Work.
 
@@ -26,7 +26,7 @@ Skill Master to jedno miejsce na wszystkie najważniejsze biblioteki skilli dla 
 - **unslop-anything** — wykrywanie i naprawa „AI slopu” w UI/UX.
 - **Anatomy** — izometryczne, interaktywne diagramy SVG/WebGL.
 - **book-to-skill** — zamiana książek i dokumentów w skille.
-- **Katalog 1,900+ unikalnych skilli** z Anthropic, OpenAI, NVIDIA, Microsoft, Cloudflare, Vercel, Hugging Face, AWS i Chrome DevTools.
+- **Katalog 2,000+ unikalnych skilli** z Anthropic, OpenAI, NVIDIA, Microsoft, Cloudflare, Vercel, Hugging Face, AWS, Chrome DevTools, Blender i innych.
 - **CLI** do wyszukiwania, instalacji i usuwania skilli w Claude Code, Codex, OpenCode, Cursor, Gemini, Copilot, Kiro, Qwen, Windsurf i portable `.agents`.
 - **Rejestr skills.sh** — wyszukiwanie na żywo wśród ~9,900 opublikowanych skilli.
 
@@ -37,18 +37,18 @@ Wszystkie zdalne źródła są przypięte do konkretnych commitów w `sources.lo
 ## What is inside
 
 <!-- STATS:START -->
-**1,988 skills** from **22 active sources**.
+**2,016 skills** from **23 active sources**.
 
 | Metric | Value |
 |---|---:|
-| Skills | 1,988 |
-| Active sources | 22 |
+| Skills | 2,016 |
+| Active sources | 23 |
 | Vendored (offline) | 337 |
-| Pinned / fetched | 1,651 |
-| Skills with scripts | 414 |
-| Skills with references | 830 |
-| Indexed size | 183 MB |
-| Catalog generated | 2026-12-02T18:52:53.264Z |
+| Pinned / fetched | 1,679 |
+| Skills with scripts | 441 |
+| Skills with references | 838 |
+| Indexed size | 184 MB |
+| Catalog generated | 2026-12-02T19:20:08.398Z |
 
 | Top sources | Skills |
 |---|---:|
@@ -57,11 +57,11 @@ Wszystkie zdalne źródła są przypięte do konkretnych commitów w `sources.lo
 | Everything Claude Code (ECC) | 328 |
 | Anthropic Knowledge Work Plugins | 252 |
 | Microsoft Skills | 202 |
+| Blender Skills | 28 |
 | Cloudflare Skills | 24 |
 | AWS CLI Agent Orchestrator | 20 |
 | Anthropic Skills | 19 |
 | Hugging Face Skills | 19 |
-| Plannotator | 16 |
 <!-- STATS:END -->
 
 ## Quick start
@@ -154,6 +154,7 @@ Every command supports `--json` for scripting.
 | Everything Claude Code (ECC) | 328 | MIT | vendored | [ecc](https://github.com/affaan-m/ECC) |
 | Anthropic Knowledge Work Plugins | 252 | Apache-2.0 | pinned fetch | [knowledge-work](https://github.com/anthropics/knowledge-work-plugins) |
 | Microsoft Skills | 202 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
+| Blender Skills | 28 | MIT | pinned fetch | [blender-skills](https://github.com/el4cteo/blender-skills) |
 | Cloudflare Skills | 24 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
 | AWS CLI Agent Orchestrator | 20 | Apache-2.0 | pinned fetch | [aws-cao](https://github.com/awslabs/cli-agent-orchestrator) |
 | Anthropic Skills | 19 | NOASSERTION | pinned fetch | [anthropic-skills](https://github.com/anthropics/skills) |
@@ -263,7 +264,7 @@ See [docs/ADDING-SOURCES.md](docs/ADDING-SOURCES.md).
 
 ## About the “141,000 skills” claim
 
-A viral post claimed a single repository contains 141,000 agent skills. What actually happened is that a popular skills repository passed ~141,000 GitHub **stars**. The largest live directory, skills.sh, reports **9,907 published skills**, and this repo indexes **1,900+** unique, installable skills with real `SKILL.md` files. The catalog counts files, not stars. See [docs/WHY-NOT-141K.md](docs/WHY-NOT-141K.md).
+A viral post claimed a single repository contains 141,000 agent skills. What actually happened is that a popular skills repository passed ~141,000 GitHub **stars**. The largest live directory, skills.sh, reports **9,907 published skills**, and this repo indexes **2,000+** unique, installable skills with real `SKILL.md` files. The catalog counts files, not stars. See [docs/WHY-NOT-141K.md](docs/WHY-NOT-141K.md).
 
 ## Credits
 

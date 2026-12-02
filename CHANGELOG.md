@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0 — 2026-12-02
+
+- Added `el4cteo/blender-skills` (28 skills): modeling, sculpting, retopology, UVs, rigging, animation, clothing, hair, materials, lighting, rendering, geometry nodes, simulation, asset QA and game export pipelines.
+- Catalog is now 2,016 unique skills from 23 active sources.
+
 ## 1.2.0 — 2026-12-02
 
 - Added `obra/superpowers` (15 skills): brainstorming, writing and executing plans, dispatching parallel agents, subagent-driven development, TDD, systematic debugging, code review, worktrees, verification and skill authoring.

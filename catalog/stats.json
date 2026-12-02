@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-02T18:52:53.264Z",
+  "generatedAt": "2026-12-02T19:20:08.398Z",
   "catalogVersion": 1,
-  "totalSkills": 1988,
-  "totalSources": 22,
-  "activeSources": 22,
+  "totalSkills": 2016,
+  "totalSources": 23,
+  "activeSources": 23,
   "vendoredSkills": 337,
-  "remoteSkills": 1651,
-  "totalBytes": 191785490,
-  "withScripts": 414,
-  "withReferences": 830,
+  "remoteSkills": 1679,
+  "totalBytes": 192514397,
+  "withScripts": 441,
+  "withReferences": 838,
   "duplicateSkills": 162,
   "bySource": [
     {
@@ -43,6 +43,13 @@
       "id": "microsoft",
       "name": "Microsoft Skills",
       "count": 202,
+      "license": "MIT",
+      "vendored": false
+    },
+    {
+      "id": "blender-skills",
+      "name": "Blender Skills",
+      "count": 28,
       "license": "MIT",
       "vendored": false
     },
@@ -188,7 +195,7 @@
     },
     {
       "tag": "data",
-      "count": 353
+      "count": 355
     },
     {
       "tag": "ecc",
@@ -196,15 +203,15 @@
     },
     {
       "tag": "ml",
-      "count": 278
+      "count": 281
     },
     {
       "tag": "llm",
-      "count": 256
+      "count": 258
     },
     {
       "tag": "orchestration",
-      "count": 255
+      "count": 258
     },
     {
       "tag": "knowledge-work",
@@ -232,11 +239,11 @@
     },
     {
       "tag": "gpu",
-      "count": 182
+      "count": 185
     },
     {
       "tag": "testing",
-      "count": 156
+      "count": 158
     },
     {
       "tag": "devops",
@@ -244,19 +251,19 @@
     },
     {
       "tag": "sales",
-      "count": 148
+      "count": 150
     },
     {
       "tag": "security",
-      "count": 146
+      "count": 147
     },
     {
       "tag": "performance",
-      "count": 108
+      "count": 109
     },
     {
       "tag": "python",
-      "count": 99
+      "count": 103
     },
     {
       "tag": "docker",
@@ -264,23 +271,23 @@
     },
     {
       "tag": "mcp",
-      "count": 81
+      "count": 82
+    },
+    {
+      "tag": "architecture",
+      "count": 73
     },
     {
       "tag": "legal",
       "count": 73
     },
     {
-      "tag": "architecture",
-      "count": 72
-    },
-    {
       "tag": "product",
-      "count": 69
+      "count": 71
     },
     {
       "tag": "mobile",
-      "count": 66
+      "count": 68
     },
     {
       "tag": "browser",
@@ -292,7 +299,7 @@
     },
     {
       "tag": "swift",
-      "count": 50
+      "count": 51
     },
     {
       "tag": "database",
@@ -327,6 +334,30 @@
       "count": 31
     },
     {
+      "tag": "3d",
+      "count": 28
+    },
+    {
+      "tag": "animation",
+      "count": 28
+    },
+    {
+      "tag": "blender",
+      "count": 28
+    },
+    {
+      "tag": "game-assets",
+      "count": 28
+    },
+    {
+      "tag": "modeling",
+      "count": 28
+    },
+    {
+      "tag": "rendering",
+      "count": 28
+    },
+    {
       "tag": "cloudflare",
       "count": 24
     },
@@ -339,40 +370,16 @@
       "count": 22
     },
     {
+      "tag": "pptx",
+      "count": 21
+    },
+    {
       "tag": "aws",
       "count": 20
     },
     {
       "tag": "go",
       "count": 20
-    },
-    {
-      "tag": "pptx",
-      "count": 20
-    },
-    {
-      "tag": "anthropic",
-      "count": 19
-    },
-    {
-      "tag": "huggingface",
-      "count": 19
-    },
-    {
-      "tag": "docx",
-      "count": 18
-    },
-    {
-      "tag": "xlsx",
-      "count": 18
-    },
-    {
-      "tag": "plannotator",
-      "count": 16
-    },
-    {
-      "tag": "review",
-      "count": 16
     }
   ],
   "missingSources": [],

@@ -39,7 +39,7 @@ The registry command is read-only and safe to use in scripts with `--json`.
 |---|---|---|
 | Source of truth | Pinned git commits in `sources.lock.json` | Live service |
 | Offline | Yes, after sync | No |
-| Count | 1,900+ | 9,900+ |
+| Count | 2,000+ | 9,900+ |
 | Install path | Built-in installer | Official `npx skills` CLI |
 | Review level | Full source folders in `.cache` or `skills/` | Search metadata only |
 
