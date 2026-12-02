@@ -168,6 +168,10 @@ Every command supports `--json` for scripting.
 _Counts are generated. Some sources are fetched only after `npm run sync`; run `npm run index` to refresh._
 <!-- SOURCES:END -->
 
+### Retired or unavailable
+
+- `cporter202/scraping-apis-for-dev` — the original “2,622 scraping APIs” repository now returns 404. It is kept as a disabled source entry so the provenance is not lost; no files are indexed.
+
 ### Vendored vs fetched
 
 - **Vendored** sources are committed under `skills/` with their upstream license. They work offline immediately: ECC, REA, unslop-anything, Anatomy, book-to-skill.
