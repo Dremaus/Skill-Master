@@ -40,4 +40,4 @@ The `registry` command queries `https://skills.sh` and prints metadata and insta
 
 ## Skill Master tooling
 
-The original code in `bin/`, `lib/`, `scripts/`, `tests/` and the documentation are MIT licensed. See [LICENSE](LICENSE).
+The original code in `bin/`, `lib/`, `scripts/`, `tests/` and the documentation are MIT licensed. See [LICENSE](LICENSE). That MIT license does not cover the third-party skills under `skills/` or repositories fetched by `npm run sync`; those retain their own licenses listed above.
