@@ -1,8 +1,8 @@
 # Skill Master Catalog
 
-Generated: 2026-12-07T17:40:09.071Z
+Generated: 2026-12-07T22:42:36.267Z
 
-**2110 skills** from **24 active sources**. 391 are vendored in this repository; 1719 are fetched from pinned upstream commits.
+**2135 skills** from **25 active sources**. 416 are vendored in this repository; 1719 are fetched from pinned upstream commits.
 
 Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 
@@ -17,6 +17,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | Microsoft Skills | 202 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
 | Dremaus assistant skills | 54 | MIT | vendored | [dremaus](https://github.com/Dremaus/Skill-Master) |
 | Blender Skills | 28 | MIT | pinned fetch | [blender-skills](https://github.com/el4cteo/blender-skills) |
+| Dremaus ops skills | 25 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
 | Cloudflare Skills | 24 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
 | AWS CLI Agent Orchestrator | 20 | Apache-2.0 | pinned fetch | [aws-cao](https://github.com/awslabs/cli-agent-orchestrator) |
 | Anthropic Skills | 19 | NOASSERTION | pinned fetch | [anthropic-skills](https://github.com/anthropics/skills) |
@@ -2035,6 +2036,38 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `blender-skills/blender-video-editing` | blender-video-editing | Video in Blender 5.3 - Video Sequencer edits from Python (clips, image sequences, crossfades, titles, music fades, proxies, color management, H.264/A… | 3d, animation, blender, game-assets, modeling, python |
 | `blender-skills/blender-weather-fx` | blender-weather-fx | Weather effects in Blender 5.3 - looping Geometry Nodes rain, snow, dust, ash and embers with ground hits and splashes, wet surfaces, puddles with an… | 3d, animation, blender, game-assets, modeling, rendering |
 | `blender-skills/blender-workflow-recipes` | blender-workflow-recipes | End-to-end Blender 5.3 playbooks chaining the blender-* skills with QA gates - game props (mid-poly, high-to-low), game characters (sculpt/AI mesh to… | 3d, animation, blender, game-assets, modeling, orchestration |
+
+## Dremaus ops skills (25)
+
+> Operational skills distilled from real Claude Code sessions: home server and Cloudflare edge, git/CI gates, agent orchestration, Windows dev pitfalls, web apps, reports, edge IoT, debugging and privacy. Each skill ships evals and tested helper scripts.
+
+| ID | Name | Description | Tags |
+|---|---|---|---|
+| `dremaus-ops/edge-proxy/caddy-config-validate-before-reload` | caddy-config-validate-before-reload | Validate a Caddyfile inside the running container before reloading, with the same mounts and environment, and roll back on failure. Use when editing … | ci, docker, dremaus, git, homelab, iot |
+| `dremaus-ops/edge-proxy/caddy-path-prefix-hosting` | caddy-path-prefix-hosting | Host several sites or language versions under path prefixes (/pl/, /en/, /app/) in Caddy without breaking asset URLs: when to use handle_path (strips… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/edge-proxy/cloudflare-access-private-apps` | cloudflare-access-private-apps | Put admin or internal web apps behind Cloudflare Access (Zero Trust) and verify the protection from outside, while keeping public sites public. Use w… | ci, cloud, dremaus, git, homelab, iot |
+| `dremaus-ops/edge-proxy/cloudflare-hostname-troubleshoot` | cloudflare-hostname-troubleshoot | Debug Cloudflare Tunnel public hostnames that return 530, error 1016, 502 or the wrong site, and separate local DNS caching from real misconfiguratio… | ci, cloud, dremaus, git, homelab, iot |
+| `dremaus-ops/edge-proxy/cloudflare-tunnel-home-exposure` | cloudflare-tunnel-home-exposure | Decide and execute how to publish apps from a home server without opening router ports: Cloudflare Tunnel setup, the trade-offs to accept, the token … | ci, cloud, dremaus, git, homelab, iot |
+| `dremaus-ops/edge-proxy/domain-purchase-decision` | domain-purchase-decision | Pick a TLD and registrar for a small project with verified prices (first year, renewal, transfer, VAT net/gross), DNS compatibility with the planned … | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/edge-proxy/edge-cache-asset-versioning` | edge-cache-asset-versioning | Make CSS, JS and images update immediately after deploy when a CDN (for example Cloudflare) caches them for hours: content-hash query strings or file… | ci, cloud, dremaus, frontend, git, homelab |
+| `dremaus-ops/edge-proxy/security-headers-after-domain-migration` | security-headers-after-domain-migration | Audit and fix response headers when sites move to new domains or a new proxy: HSTS duplicates, nosniff, frame options, referrer policy, and CSP conne… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/home-server/build-off-server-deploy` | build-off-server-deploy | Avoid building containers on a small production VPS: build in CI or locally, ship the image (registry or docker save/load), deploy without compiling,… | ci, docker, dremaus, git, homelab, iot |
+| `dremaus-ops/home-server/compose-dependent-recreate` | compose-dependent-recreate | When recreating one Compose service (new image, new env), also recreate services that attach to it via network_mode, shared namespaces or startup-onl… | ci, docker, dremaus, git, homelab, iot |
+| `dremaus-ops/home-server/compose-env-safe-edit` | compose-env-safe-edit | Change values in .env files used by Docker Compose on servers without breaking them: newline guards, no duplicate keys, root-owned files, CRLF, and r… | ci, docker, dremaus, git, homelab, iot |
+| `dremaus-ops/home-server/container-self-update-with-rollback` | container-self-update-with-rollback | Design or review a nightly updater that pulls new container images, backs up data, gates on health checks and an HTTP smoke test, and rolls back auto… | ci, data, design, docker, dremaus, git |
+| `dremaus-ops/home-server/crlf-shell-scripts-on-linux` | crlf-shell-scripts-on-linux | Prevent and repair Windows line endings in shell scripts, env files, Dockerfiles and config lists deployed from a Windows machine to Linux, which cau… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/home-server/headless-wifi-netplan-server` | headless-wifi-netplan-server | Bring a laptop-turned-server online over Wi-Fi with netplan so it survives reboots, with power saving off and the IP visible at login. Use when a hom… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/home-server/non-avx-cpu-compatibility` | non-avx-cpu-compatibility | Check and handle old x86 CPUs without AVX/AVX2 (first-generation Intel Core, old Atoms) when installing Node, Bun-based CLIs, coding agents or contai… | ci, docker, dremaus, git, homelab, iot |
+| `dremaus-ops/home-server/offbox-backup-restore-drill` | offbox-backup-restore-drill | Set up backups of a small server to another machine and prove them with a restore test: what to copy, how to encrypt and rotate, and how to restore i… | ci, docker, dremaus, git, homelab, iot |
+| `dremaus-ops/home-server/offline-apt-dependency-bundle` | offline-apt-dependency-bundle | Build an offline bundle of Debian/Ubuntu packages (with the full dependency closure resolved against the target base system) for installers or machin… | ci, docker, dremaus, git, homelab, iot |
+| `dremaus-ops/home-server/pipefail-sigpipe-smoke-tests` | pipefail-sigpipe-smoke-tests | Find and fix shell checks that fail randomly with exit code 141 because `grep -q`, `head` or `awk exit` closes the pipe early while `set -o pipefail`… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/home-server/private-ghcr-images-on-server` | private-ghcr-images-on-server | Let a server pull private GitHub Container Registry images safely: a read-only token, login via stdin, where credentials are stored, and what to do i… | ci, docker, dremaus, git, homelab, iot |
+| `dremaus-ops/home-server/qemu-iso-install-smoke-test` | qemu-iso-install-smoke-test | Test an installer ISO end to end in QEMU before anyone burns it to USB: unattended install, first boot, service health and smoke test, with timeouts … | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/home-server/sqlite-row-count-guard` | sqlite-row-count-guard | Protect a production SQLite database during migrations, deploys and updates: take a consistent backup, record row counts of key tables, run the chang… | ci, data, database, dremaus, git, homelab |
+| `dremaus-ops/home-server/ssh-automation-safe-defaults` | ssh-automation-safe-defaults | A standard SSH invocation and habits for scripted access to servers: batch mode, timeouts, pinned host keys in a dedicated known_hosts, connection re… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/home-server/static-site-atomic-deploy` | static-site-atomic-deploy | Deploy a static site directory to a server behind a reverse proxy from an exact git commit, with a backup, an atomic swap, a check and a ready rollba… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/home-server/ubuntu-autoinstall-iso-debug` | ubuntu-autoinstall-iso-debug | Diagnose and fix a custom Ubuntu Server autoinstall ISO that fails on real hardware: checksum errors, empty offline bundles, missing installer networ… | ci, cloud, dremaus, git, homelab, iot |
+| `dremaus-ops/home-server/user-run-command-handoff` | user-run-command-handoff | Write commands that a non-technical user will type or paste on a machine you cannot reach, so they work the first time and return evidence you can re… | ci, dremaus, git, homelab, iot, ops |
 
 ## Cloudflare Skills (24)
 

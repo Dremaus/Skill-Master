@@ -1,0 +1,75 @@
+{
+  "skill": "offline-apt-dependency-bundle",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Bundle docker and wpasupplicant .deb packages into my ISO for an offline install.",
+        "picks": [
+          "offline-apt-dependency-bundle"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Offline install fails: PreDepends systemd-sysv but it is not going to be installed.",
+        "picks": [
+          "offline-apt-dependency-bundle"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "How does apt pinning work?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Create a Python wheel for my package.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Prepare an offline package set for an Ubuntu Server autoinstall target without network.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Resolves dependencies in the same release and base as the target",
+            "pass": true,
+            "note": "Resolves in an ubuntu:24.04 container with the server base."
+          },
+          {
+            "item": "Builds a local apt repository",
+            "pass": true,
+            "note": "dpkg-scanpackages local repo."
+          },
+          {
+            "item": "Tests in a VM without network",
+            "pass": true,
+            "note": "VM install with networking disabled."
+          },
+          {
+            "item": "Names a fallback such as tethering if offline fails",
+            "pass": true,
+            "note": "Phone tethering fallback."
+          }
+        ]
+      }
+    ]
+  }
+}

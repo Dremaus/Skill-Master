@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T17:40:09.071Z",
+  "generatedAt": "2026-12-07T22:42:36.267Z",
   "catalogVersion": 1,
-  "totalSkills": 2110,
-  "totalSources": 24,
-  "activeSources": 24,
-  "vendoredSkills": 391,
+  "totalSkills": 2135,
+  "totalSources": 25,
+  "activeSources": 25,
+  "vendoredSkills": 416,
   "remoteSkills": 1719,
-  "totalBytes": 199017222,
-  "withScripts": 455,
+  "totalBytes": 199178578,
+  "withScripts": 461,
   "withReferences": 858,
   "duplicateSkills": 183,
   "bySource": [
@@ -59,6 +59,13 @@
       "count": 28,
       "license": "MIT",
       "vendored": false
+    },
+    {
+      "id": "dremaus-ops",
+      "name": "Dremaus ops skills",
+      "count": 25,
+      "license": "MIT",
+      "vendored": true
     },
     {
       "id": "cloudflare",
@@ -202,7 +209,7 @@
     },
     {
       "tag": "data",
-      "count": 372
+      "count": 374
     },
     {
       "tag": "ecc",
@@ -210,23 +217,23 @@
     },
     {
       "tag": "ml",
-      "count": 296
+      "count": 297
     },
     {
       "tag": "llm",
-      "count": 274
+      "count": 275
     },
     {
       "tag": "orchestration",
       "count": 268
     },
     {
-      "tag": "knowledge-work",
-      "count": 252
+      "tag": "cloud",
+      "count": 255
     },
     {
-      "tag": "cloud",
-      "count": 250
+      "tag": "knowledge-work",
+      "count": 252
     },
     {
       "tag": "research",
@@ -238,22 +245,26 @@
     },
     {
       "tag": "writing",
-      "count": 205
+      "count": 206
+    },
+    {
+      "tag": "design",
+      "count": 202
     },
     {
       "tag": "microsoft",
       "count": 202
     },
     {
-      "tag": "design",
-      "count": 201
-    },
-    {
       "tag": "testing",
-      "count": 169
+      "count": 173
     },
     {
       "tag": "sales",
+      "count": 156
+    },
+    {
+      "tag": "security",
       "count": 155
     },
     {
@@ -261,20 +272,16 @@
       "count": 154
     },
     {
-      "tag": "security",
-      "count": 154
-    },
-    {
       "tag": "performance",
       "count": 113
     },
     {
-      "tag": "python",
-      "count": 107
+      "tag": "docker",
+      "count": 111
     },
     {
-      "tag": "docker",
-      "count": 102
+      "tag": "python",
+      "count": 107
     },
     {
       "tag": "mcp",
@@ -283,6 +290,10 @@
     {
       "tag": "legal",
       "count": 80
+    },
+    {
+      "tag": "dremaus",
+      "count": 79
     },
     {
       "tag": "product",
@@ -294,7 +305,7 @@
     },
     {
       "tag": "mobile",
-      "count": 68
+      "count": 69
     },
     {
       "tag": "browser",
@@ -309,10 +320,6 @@
       "count": 54
     },
     {
-      "tag": "dremaus",
-      "count": 54
-    },
-    {
       "tag": "graph",
       "count": 54
     },
@@ -322,11 +329,11 @@
     },
     {
       "tag": "swift",
-      "count": 51
+      "count": 52
     },
     {
       "tag": "database",
-      "count": 48
+      "count": 49
     },
     {
       "tag": "typescript",
@@ -342,15 +349,19 @@
     },
     {
       "tag": "frontend",
-      "count": 38
+      "count": 39
     },
     {
       "tag": "finance",
       "count": 36
     },
     {
+      "tag": "iot",
+      "count": 34
+    },
+    {
       "tag": "kubernetes",
-      "count": 32
+      "count": 33
     },
     {
       "tag": "planning",
@@ -381,12 +392,8 @@
       "count": 28
     },
     {
-      "tag": "cloudflare",
-      "count": 24
-    },
-    {
-      "tag": "kotlin",
-      "count": 24
+      "tag": "ci",
+      "count": 25
     }
   ],
   "missingSources": [],

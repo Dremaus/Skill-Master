@@ -1,0 +1,23 @@
+{
+  "skill": "user-run-command-handoff",
+  "should_trigger": [
+    "I am at the server console, give me the command to install the backup script, I will type it.",
+    "Daj mi skrypt do wklejenia w konsoli urządzenia, nie masz tam dostępu."
+  ],
+  "should_not_trigger": [
+    "Refactor this Python function to be faster.",
+    "Explain what curl -L does."
+  ],
+  "tasks": [
+    {
+      "prompt": "Prepare instructions for a user to install a monitoring agent on a Linux box you cannot access; they will paste commands from a phone.",
+      "checklist": [
+        "Downloads the script to a file instead of piping curl to bash",
+        "Splits work into short numbered steps",
+        "Captures output to a file and asks for a short tail",
+        "States the expected success line",
+        "Keeps secrets out of the command"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "skill": "headless-wifi-netplan-server",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Wi-Fi on my headless home server disappears after every reboot, configure it properly.",
+        "picks": [
+          "headless-wifi-netplan-server"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "My Ubuntu server laptop has only wifi, netplan set says No access points defined.",
+        "picks": [
+          "headless-wifi-netplan-server"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Configure a VLAN on a Cisco switch.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "My phone hotspot is slow, how to speed it up?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Give step-by-step console instructions for a non-technical user to connect an Ubuntu 24.04 server laptop to Wi-Fi permanently.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses a netplan YAML with access-points and dhcp4",
+            "pass": true,
+            "note": "Netplan YAML with wifis, access-points and dhcp4."
+          },
+          {
+            "item": "Sets file permissions and runs netplan generate/apply",
+            "pass": true,
+            "note": "chmod 600, netplan generate and apply."
+          },
+          {
+            "item": "Turns off Wi-Fi power saving",
+            "pass": true,
+            "note": "Step 6 disables Wi-Fi powersave."
+          },
+          {
+            "item": "Tells the user to type the password locally, not in chat",
+            "pass": true,
+            "note": "Says not to paste the password in chat, type it only on the server."
+          },
+          {
+            "item": "Includes a reboot check",
+            "pass": true,
+            "note": "Step 8 reboot and verify."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "skill": "ssh-automation-safe-defaults",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "My deploy script sometimes hangs on ssh waiting for a password, make it safe for automation.",
+        "picks": [
+          "ssh-automation-safe-defaults"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "After a few dozen ssh calls to the VPS everything times out. How should the agent connect?",
+        "picks": [
+          "ssh-automation-safe-defaults"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Generate a new ed25519 key for GitHub.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain how TLS certificates work.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Write the SSH command prefix and rules an automation agent should use for a production server.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Includes BatchMode=yes and ConnectTimeout",
+            "pass": true,
+            "note": "BatchMode=yes and ConnectTimeout=8."
+          },
+          {
+            "item": "Pins host keys with StrictHostKeyChecking=yes and a dedicated known_hosts file",
+            "pass": true,
+            "note": "StrictHostKeyChecking=yes with project known_hosts."
+          },
+          {
+            "item": "Recommends batching commands or connection sharing",
+            "pass": true,
+            "note": "Batching scripts and ControlMaster."
+          },
+          {
+            "item": "Includes limited retry with backoff",
+            "pass": true,
+            "note": "Retry with 2,5,15s backoff, max 3."
+          },
+          {
+            "item": "Uses sudo -n for non-interactive sudo",
+            "pass": true,
+            "note": "sudo -n rule."
+          }
+        ]
+      }
+    ]
+  }
+}

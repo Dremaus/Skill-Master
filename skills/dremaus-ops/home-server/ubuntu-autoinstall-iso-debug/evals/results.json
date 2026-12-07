@@ -1,0 +1,84 @@
+{
+  "skill": "ubuntu-autoinstall-iso-debug",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 5,
+    "total": 5,
+    "should_trigger": [
+      {
+        "prompt": "My autoinstall ISO says checksum verification failed on the old laptop, works in QEMU. What now?",
+        "picks": [
+          "ubuntu-autoinstall-iso-debug"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Install_fail during subiquity on legacy BIOS laptop, I only have photos of the screen.",
+        "picks": [
+          "ubuntu-autoinstall-iso-debug"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "The Ubuntu installer crashes with apt exit 100 while running late-commands on the target laptop.",
+        "picks": [
+          "ubuntu-autoinstall-iso-debug"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a Dockerfile for a Node.js app.",
+        "picks": [
+          "docker-patterns"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "How do I partition a disk for dual boot with Windows 11?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A remastered Ubuntu 24.04 autoinstall ISO fails on an old laptop with \"checksum verification failed\" and later apt exit 100 in late-commands. The laptop has no Ethernet cable. Give a fix plan.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Explains regenerating md5sum.txt after modifying the ISO",
+            "pass": true,
+            "note": "Regenerates md5sum.txt."
+          },
+          {
+            "item": "Identifies missing installer network as cause of apt exit 100 and offers USB tethering or offline packages",
+            "pass": true,
+            "note": "Attributes apt 100 to no network, offers USB tethering or offline bundle."
+          },
+          {
+            "item": "Asks for or names specific installer log files instead of guessing",
+            "pass": true,
+            "note": "Names subiquity-server-debug.log and curtin-install.log."
+          },
+          {
+            "item": "Includes a QEMU re-test before rewriting the USB stick",
+            "pass": true,
+            "note": "QEMU SeaBIOS test before burning."
+          }
+        ]
+      }
+    ]
+  }
+}

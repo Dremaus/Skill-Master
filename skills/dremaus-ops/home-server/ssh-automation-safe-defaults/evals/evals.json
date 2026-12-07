@@ -1,0 +1,23 @@
+{
+  "skill": "ssh-automation-safe-defaults",
+  "should_trigger": [
+    "My deploy script sometimes hangs on ssh waiting for a password, make it safe for automation.",
+    "After a few dozen ssh calls to the VPS everything times out. How should the agent connect?"
+  ],
+  "should_not_trigger": [
+    "Generate a new ed25519 key for GitHub.",
+    "Explain how TLS certificates work."
+  ],
+  "tasks": [
+    {
+      "prompt": "Write the SSH command prefix and rules an automation agent should use for a production server.",
+      "checklist": [
+        "Includes BatchMode=yes and ConnectTimeout",
+        "Pins host keys with StrictHostKeyChecking=yes and a dedicated known_hosts file",
+        "Recommends batching commands or connection sharing",
+        "Includes limited retry with backoff",
+        "Uses sudo -n for non-interactive sudo"
+      ]
+    }
+  ]
+}

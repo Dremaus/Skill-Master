@@ -1,0 +1,75 @@
+{
+  "skill": "compose-env-safe-edit",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "docker compose says required variable ZABBIX_DB_PASSWORD is missing a value and the deploy stopped.",
+        "picks": [
+          "compose-env-safe-edit"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Add a new SMTP password variable to the server .env and restart only the mail service.",
+        "picks": [
+          "compose-env-safe-edit"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Use dotenv in a Node project.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain environment variables in Linux.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Rotate a secret value in a production Compose .env safely.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Backs up the file and respects ownership",
+            "pass": true,
+            "note": "Timestamped backup with deliberate sudo for ownership."
+          },
+          {
+            "item": "Sets the value without putting it in the command line or logs",
+            "pass": true,
+            "note": "Value passed via silent read and an env var, not argv."
+          },
+          {
+            "item": "Keeps one key per line with a final newline",
+            "pass": true,
+            "note": "Lints for missing final newline and duplicates, and avoids echo append, using an atomic upsert."
+          },
+          {
+            "item": "Recreates the affected service and verifies without printing the value",
+            "pass": true,
+            "note": "Recreates the service with up -d and verifies by echoing only 'set'."
+          }
+        ]
+      }
+    ]
+  }
+}

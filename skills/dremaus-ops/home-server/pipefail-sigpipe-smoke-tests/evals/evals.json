@@ -1,0 +1,22 @@
+{
+  "skill": "pipefail-sigpipe-smoke-tests",
+  "should_trigger": [
+    "My bash smoke test fails randomly with exit code 141 on the homepage check.",
+    "Review this script: set -o pipefail; curl -s $url | grep -q \"Welcome\" || exit 1"
+  ],
+  "should_not_trigger": [
+    "How do I write a for loop in bash?",
+    "Explain UNIX signals in general for an exam."
+  ],
+  "tasks": [
+    {
+      "prompt": "Fix a bash smoke test that uses `set -euo pipefail` and `printf \"%s\" \"$body\" | grep -q \"$marker\"` and fails only on large pages.",
+      "checklist": [
+        "Names SIGPIPE / exit 141 as the cause",
+        "Replaces the pipe with a here-string or file-based grep",
+        "Keeps pipefail enabled",
+        "Suggests repeated runs against the largest page to verify"
+      ]
+    }
+  ]
+}

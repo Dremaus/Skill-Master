@@ -1,0 +1,22 @@
+{
+  "skill": "build-off-server-deploy",
+  "should_trigger": [
+    "Our VPS crashed with out of memory during docker build on deploy. How do we deploy instead?",
+    "Deploy is slow because the server runs pnpm install and build every time."
+  ],
+  "should_not_trigger": [
+    "Tune JVM heap for a Spring Boot app.",
+    "What instance type is cheapest on AWS?"
+  ],
+  "tasks": [
+    {
+      "prompt": "A 4 GB VPS gets OOM-killed when the deploy script runs docker compose build. Propose the new deploy flow.",
+      "checklist": [
+        "Moves building to CI or a local machine",
+        "Ships images via registry or docker save/load",
+        "Adds a no-build deploy path on the server",
+        "Mentions swap only as an emergency measure and warns against pruning volumes"
+      ]
+    }
+  ]
+}

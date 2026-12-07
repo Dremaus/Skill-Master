@@ -37,18 +37,18 @@ Wszystkie zdalne źródła są przypięte do konkretnych commitów w `sources.lo
 ## What is inside
 
 <!-- STATS:START -->
-**2,110 skills** from **24 active sources**.
+**2,135 skills** from **25 active sources**.
 
 | Metric | Value |
 |---|---:|
-| Skills | 2,110 |
-| Active sources | 24 |
-| Vendored (offline) | 391 |
+| Skills | 2,135 |
+| Active sources | 25 |
+| Vendored (offline) | 416 |
 | Pinned / fetched | 1,719 |
-| Skills with scripts | 455 |
+| Skills with scripts | 461 |
 | Skills with references | 858 |
 | Indexed size | 190 MB |
-| Catalog generated | 2026-12-07T17:40:09.071Z |
+| Catalog generated | 2026-12-07T22:42:36.267Z |
 
 | Top sources | Skills |
 |---|---:|
@@ -59,9 +59,9 @@ Wszystkie zdalne źródła są przypięte do konkretnych commitów w `sources.lo
 | Microsoft Skills | 202 |
 | Dremaus assistant skills | 54 |
 | Blender Skills | 28 |
+| Dremaus ops skills | 25 |
 | Cloudflare Skills | 24 |
 | AWS CLI Agent Orchestrator | 20 |
-| Anthropic Skills | 19 |
 <!-- STATS:END -->
 
 ## Quick start
@@ -156,6 +156,7 @@ Every command supports `--json` for scripting.
 | Microsoft Skills | 202 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
 | Dremaus assistant skills | 54 | MIT | vendored | [dremaus](https://github.com/Dremaus/Skill-Master) |
 | Blender Skills | 28 | MIT | pinned fetch | [blender-skills](https://github.com/el4cteo/blender-skills) |
+| Dremaus ops skills | 25 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
 | Cloudflare Skills | 24 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
 | AWS CLI Agent Orchestrator | 20 | Apache-2.0 | pinned fetch | [aws-cao](https://github.com/awslabs/cli-agent-orchestrator) |
 | Anthropic Skills | 19 | NOASSERTION | pinned fetch | [anthropic-skills](https://github.com/anthropics/skills) |

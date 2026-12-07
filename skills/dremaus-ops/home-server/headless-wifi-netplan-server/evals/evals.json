@@ -1,0 +1,23 @@
+{
+  "skill": "headless-wifi-netplan-server",
+  "should_trigger": [
+    "My Ubuntu server laptop has only wifi, netplan set says No access points defined.",
+    "Wi-Fi on my headless home server disappears after every reboot, configure it properly."
+  ],
+  "should_not_trigger": [
+    "Configure a VLAN on a Cisco switch.",
+    "My phone hotspot is slow, how to speed it up?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Give step-by-step console instructions for a non-technical user to connect an Ubuntu 24.04 server laptop to Wi-Fi permanently.",
+      "checklist": [
+        "Uses a netplan YAML with access-points and dhcp4",
+        "Sets file permissions and runs netplan generate/apply",
+        "Turns off Wi-Fi power saving",
+        "Tells the user to type the password locally, not in chat",
+        "Includes a reboot check"
+      ]
+    }
+  ]
+}

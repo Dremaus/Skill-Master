@@ -1,0 +1,22 @@
+{
+  "skill": "cloudflare-tunnel-home-exposure",
+  "should_trigger": [
+    "How should I expose 7 small web apps from my home laptop server to the internet? No port forwarding if possible.",
+    "Set up cloudflared for my home server and move the sites from the VPS."
+  ],
+  "should_not_trigger": [
+    "Configure an AWS Application Load Balancer.",
+    "How do I speed up my home Wi-Fi?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Plan exposing a home server with 5 static sites and 2 private admin apps to the internet.",
+      "checklist": [
+        "Recommends a tunnel instead of port forwarding and names the TLS-termination trade-off",
+        "Protects private apps with an access layer (e.g., Cloudflare Access)",
+        "Treats the tunnel token as a secret and covers rotation on leak",
+        "Keeps old hosting as rollback and cuts over incrementally"
+      ]
+    }
+  ]
+}

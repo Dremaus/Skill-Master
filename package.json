@@ -19,7 +19,12 @@
     "stats": "node bin/skills.mjs stats",
     "doctor": "node bin/skills.mjs doctor",
     "vendor": "node scripts/vendor-core.mjs",
-    "readme": "node scripts/readme.mjs"
+    "readme": "node scripts/readme.mjs",
+    "ops:lint": "node scripts/ops-skills/lint.mjs && node scripts/ops-skills/pack-readme.mjs --check",
+    "ops:test": "node scripts/ops-skills/run-script-tests.mjs && node --test tests/ops-skills-tooling.test.mjs",
+    "ops:privacy": "node scripts/ops-skills/privacy-scan.mjs",
+    "ops:readme": "node scripts/ops-skills/pack-readme.mjs",
+    "ops:check": "npm run ops:lint && npm run ops:test && npm run ops:privacy"
   },
   "engines": {
     "node": ">=20"

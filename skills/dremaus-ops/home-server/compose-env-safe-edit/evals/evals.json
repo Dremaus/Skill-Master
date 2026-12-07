@@ -1,0 +1,22 @@
+{
+  "skill": "compose-env-safe-edit",
+  "should_trigger": [
+    "Add a new SMTP password variable to the server .env and restart only the mail service.",
+    "docker compose says required variable ZABBIX_DB_PASSWORD is missing a value and the deploy stopped."
+  ],
+  "should_not_trigger": [
+    "Explain environment variables in Linux.",
+    "Use dotenv in a Node project."
+  ],
+  "tasks": [
+    {
+      "prompt": "Rotate a secret value in a production Compose .env safely.",
+      "checklist": [
+        "Backs up the file and respects ownership",
+        "Sets the value without putting it in the command line or logs",
+        "Keeps one key per line with a final newline",
+        "Recreates the affected service and verifies without printing the value"
+      ]
+    }
+  ]
+}

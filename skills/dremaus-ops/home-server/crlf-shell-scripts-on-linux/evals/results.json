@@ -1,0 +1,75 @@
+{
+  "skill": "crlf-shell-scripts-on-linux",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Check the repo for CRLF in shell scripts before I upload them to the server.",
+        "picks": [
+          "crlf-shell-scripts-on-linux"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "My deploy script fails on the VPS with $'\\r': command not found.",
+        "picks": [
+          "crlf-shell-scripts-on-linux"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Configure VS Code tabs vs spaces.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain Unicode normalization.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Shell scripts written on Windows fail on Linux. Fix the cause permanently and the current files.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Adds .gitattributes eol=lf rules",
+            "pass": true,
+            "note": ".gitattributes with text eol=lf rules plus renormalize."
+          },
+          {
+            "item": "Detects and converts CRLF before upload",
+            "pass": true,
+            "note": "check-eol script detects and converts CRLF before upload."
+          },
+          {
+            "item": "Verifies with hashes on the server",
+            "pass": true,
+            "note": "Compares sha256sum local vs remote."
+          },
+          {
+            "item": "Avoids editing on the server through fragile quoting",
+            "pass": true,
+            "note": "Explicitly avoids sed fixes on the server via PowerShell quoting."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "caddy-path-prefix-hosting",
+  "should_trigger": [
+    "Under /en/ my site loads but CSS returns 404 in Caddy. handle or handle_path?",
+    "Serve a Vite app built with base /app/ behind Caddy on the same domain as the landing page."
+  ],
+  "should_not_trigger": [
+    "Write an nginx config for PHP-FPM.",
+    "Explain what a CDN is."
+  ],
+  "tasks": [
+    {
+      "prompt": "Write Caddy config for example.com serving a Polish site at /pl/ (files at /srv/site), English at /en/ (files at /srv/site/en) and redirecting / to /pl/.",
+      "checklist": [
+        "Uses handle_path for the stripped prefix and handle where files keep the prefix",
+        "Adds trailing-slash redirect for the bare prefix",
+        "Redirects root to the default language",
+        "Includes curl-based checks"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "skill": "build-off-server-deploy",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Deploy is slow because the server runs pnpm install and build every time.",
+        "picks": [
+          "build-off-server-deploy"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Our VPS crashed with out of memory during docker build on deploy. How do we deploy instead?",
+        "picks": [
+          "build-off-server-deploy"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "What instance type is cheapest on AWS?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Tune JVM heap for a Spring Boot app.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A 4 GB VPS gets OOM-killed when the deploy script runs docker compose build. Propose the new deploy flow.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Moves building to CI or a local machine",
+            "pass": true,
+            "note": "Builds in CI or on a developer machine."
+          },
+          {
+            "item": "Ships images via registry or docker save/load",
+            "pass": true,
+            "note": "Registry push or docker save | ssh docker load."
+          },
+          {
+            "item": "Adds a no-build deploy path on the server",
+            "pass": true,
+            "note": "DEPLOY_NO_BUILD path with compose pull and up -d --no-build."
+          },
+          {
+            "item": "Mentions swap only as an emergency measure and warns against pruning volumes",
+            "pass": true,
+            "note": "Swap is emergency-only and it warns against docker system prune --volumes."
+          }
+        ]
+      }
+    ]
+  }
+}

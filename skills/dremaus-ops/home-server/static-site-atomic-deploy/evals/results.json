@@ -1,0 +1,75 @@
+{
+  "skill": "static-site-atomic-deploy",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Last time copying the site to the server left it half updated. Give me a safer deploy.",
+        "picks": [
+          "static-site-atomic-deploy"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Deploy the new portfolio site from commit abc123 to the server served by Caddy, with rollback.",
+        "picks": [
+          "static-site-atomic-deploy"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Deploy a Next.js app to Vercel.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do I write a CSS grid layout?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Write a deploy procedure for a static site served from /srv/site by Caddy, deploying git commit SHA X.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Exports the exact commit with git archive (not the working tree)",
+            "pass": true,
+            "note": "git archive of commit X."
+          },
+          {
+            "item": "Backs up the live directory and writes a rollback script",
+            "pass": true,
+            "note": "Backup via cp -a and generated rollback.sh."
+          },
+          {
+            "item": "Swaps directories atomically instead of copying over live files",
+            "pass": true,
+            "note": "Staging dir with mv swap and a symlink alternative; avoids rsync over live."
+          },
+          {
+            "item": "Verifies public URLs and rolls back on failure",
+            "pass": true,
+            "note": "Checks URL and marker, runs rollback on failure."
+          }
+        ]
+      }
+    ]
+  }
+}

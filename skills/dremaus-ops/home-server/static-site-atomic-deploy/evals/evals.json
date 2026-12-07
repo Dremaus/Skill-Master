@@ -1,0 +1,22 @@
+{
+  "skill": "static-site-atomic-deploy",
+  "should_trigger": [
+    "Deploy the new portfolio site from commit abc123 to the server served by Caddy, with rollback.",
+    "Last time copying the site to the server left it half updated. Give me a safer deploy."
+  ],
+  "should_not_trigger": [
+    "Deploy a Next.js app to Vercel.",
+    "How do I write a CSS grid layout?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Write a deploy procedure for a static site served from /srv/site by Caddy, deploying git commit SHA X.",
+      "checklist": [
+        "Exports the exact commit with git archive (not the working tree)",
+        "Backs up the live directory and writes a rollback script",
+        "Swaps directories atomically instead of copying over live files",
+        "Verifies public URLs and rolls back on failure"
+      ]
+    }
+  ]
+}
