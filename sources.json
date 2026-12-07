@@ -322,6 +322,21 @@
       "status": "unavailable",
       "tags": ["scraping", "apis", "data", "unavailable"],
       "enabled": false
+    },
+    {
+      "id": "dremaus",
+      "name": "Dremaus assistant skills",
+      "description": "Application-specific skills for Versus assistants in Dremaus products: domain graph navigation, privacy, human approval, citations, failure handling and per-app domain rules.",
+      "homepage": "https://github.com/Dremaus/Skill-Master",
+      "repo": "https://github.com/Dremaus/Skill-Master.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Dremaus/Skill-Master/blob/main/LICENSE",
+      "vendorPath": "skills/dremaus",
+      "upstreamPath": "skills/dremaus",
+      "tags": ["dremaus", "versus", "assistant", "graph"],
+      "enabled": true
     }
+
   ]
 }

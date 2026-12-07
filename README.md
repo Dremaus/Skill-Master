@@ -37,31 +37,31 @@ Wszystkie zdalne źródła są przypięte do konkretnych commitów w `sources.lo
 ## What is inside
 
 <!-- STATS:START -->
-**2,016 skills** from **23 active sources**.
+**2,110 skills** from **24 active sources**.
 
 | Metric | Value |
 |---|---:|
-| Skills | 2,016 |
-| Active sources | 23 |
-| Vendored (offline) | 337 |
-| Pinned / fetched | 1,679 |
-| Skills with scripts | 441 |
-| Skills with references | 838 |
-| Indexed size | 184 MB |
-| Catalog generated | 2026-12-02T19:20:08.398Z |
+| Skills | 2,110 |
+| Active sources | 24 |
+| Vendored (offline) | 391 |
+| Pinned / fetched | 1,719 |
+| Skills with scripts | 455 |
+| Skills with references | 858 |
+| Indexed size | 190 MB |
+| Catalog generated | 2026-12-07T17:40:09.071Z |
 
 | Top sources | Skills |
 |---|---:|
+| NVIDIA Skills | 551 |
 | OpenAI Plugins | 536 |
-| NVIDIA Skills | 510 |
 | Everything Claude Code (ECC) | 328 |
 | Anthropic Knowledge Work Plugins | 252 |
 | Microsoft Skills | 202 |
+| Dremaus assistant skills | 54 |
 | Blender Skills | 28 |
 | Cloudflare Skills | 24 |
 | AWS CLI Agent Orchestrator | 20 |
 | Anthropic Skills | 19 |
-| Hugging Face Skills | 19 |
 <!-- STATS:END -->
 
 ## Quick start
@@ -149,16 +149,17 @@ Every command supports `--json` for scripting.
 <!-- SOURCES:START -->
 | Source | Skills | License | Mode | Upstream |
 |---|---:|---|---|---|
+| NVIDIA Skills | 551 | Apache-2.0 | pinned fetch | [nvidia](https://github.com/NVIDIA/skills) |
 | OpenAI Plugins | 536 | NOASSERTION | pinned fetch | [openai](https://github.com/openai/plugins) |
-| NVIDIA Skills | 510 | Apache-2.0 | pinned fetch | [nvidia](https://github.com/NVIDIA/skills) |
 | Everything Claude Code (ECC) | 328 | MIT | vendored | [ecc](https://github.com/affaan-m/ECC) |
 | Anthropic Knowledge Work Plugins | 252 | Apache-2.0 | pinned fetch | [knowledge-work](https://github.com/anthropics/knowledge-work-plugins) |
 | Microsoft Skills | 202 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
+| Dremaus assistant skills | 54 | MIT | vendored | [dremaus](https://github.com/Dremaus/Skill-Master) |
 | Blender Skills | 28 | MIT | pinned fetch | [blender-skills](https://github.com/el4cteo/blender-skills) |
 | Cloudflare Skills | 24 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
 | AWS CLI Agent Orchestrator | 20 | Apache-2.0 | pinned fetch | [aws-cao](https://github.com/awslabs/cli-agent-orchestrator) |
 | Anthropic Skills | 19 | NOASSERTION | pinned fetch | [anthropic-skills](https://github.com/anthropics/skills) |
-| Hugging Face Skills | 19 | Apache-2.0 | pinned fetch | [huggingface](https://github.com/huggingface/skills) |
+| Hugging Face Skills | 18 | Apache-2.0 | pinned fetch | [huggingface](https://github.com/huggingface/skills) |
 | Plannotator | 16 | Apache-2.0 | pinned fetch | [plannotator](https://github.com/backnotprop/plannotator) |
 | Superpowers | 15 | MIT | pinned fetch | [superpowers](https://github.com/obra/superpowers) |
 | Home Assistant Core Skills | 9 | Apache-2.0 | pinned fetch | [home-assistant](https://github.com/home-assistant/core) |

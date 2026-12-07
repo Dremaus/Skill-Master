@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-02T19:20:08.398Z",
-  "totalSkills": 2016,
+  "generatedAt": "2026-12-07T17:40:09.071Z",
+  "totalSkills": 2110,
   "sources": [
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Skills",
+      "description": "Hundreds of NVIDIA skills sourced from product repositories: CUDA, DOCA, NIM, NeMo, Omniverse, RAPIDS, networking and AI infrastructure.",
+      "homepage": "https://github.com/NVIDIA/skills",
+      "repo": "https://github.com/NVIDIA/skills.git",
+      "ref": "main",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/NVIDIA/skills/blob/main/LICENSE",
+      "tags": [
+        "nvidia"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 551,
+      "sizeBytes": 88427971,
+      "withScripts": 202,
+      "status": "active",
+      "enabled": true
+    },
     {
       "id": "openai",
       "name": "OpenAI Plugins",
@@ -24,26 +44,6 @@
       "enabled": true
     },
     {
-      "id": "nvidia",
-      "name": "NVIDIA Skills",
-      "description": "Hundreds of NVIDIA skills sourced from product repositories: CUDA, DOCA, NIM, NeMo, Omniverse, RAPIDS, networking and AI infrastructure.",
-      "homepage": "https://github.com/NVIDIA/skills",
-      "repo": "https://github.com/NVIDIA/skills.git",
-      "ref": "main",
-      "license": "Apache-2.0",
-      "licenseUrl": "https://github.com/NVIDIA/skills/blob/main/LICENSE",
-      "tags": [
-        "nvidia"
-      ],
-      "vendored": false,
-      "vendorPath": null,
-      "skillCount": 510,
-      "sizeBytes": 82067897,
-      "withScripts": 188,
-      "status": "active",
-      "enabled": true
-    },
-    {
       "id": "ecc",
       "name": "Everything Claude Code (ECC)",
       "description": "The full ECC skill library: engineering, security, architecture, testing, product, research, operations and agent-building workflows.",
@@ -58,7 +58,7 @@
       "vendored": true,
       "vendorPath": "skills/ecc",
       "skillCount": 328,
-      "sizeBytes": 5482298,
+      "sizeBytes": 5483491,
       "withScripts": 25,
       "status": "active",
       "enabled": true
@@ -105,6 +105,29 @@
       "enabled": true
     },
     {
+      "id": "dremaus",
+      "name": "Dremaus assistant skills",
+      "description": "Application-specific skills for Versus assistants in Dremaus products: domain graph navigation, privacy, human approval, citations, failure handling and per-app domain rules.",
+      "homepage": "https://github.com/Dremaus/Skill-Master",
+      "repo": "https://github.com/Dremaus/Skill-Master.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Dremaus/Skill-Master/blob/main/LICENSE",
+      "tags": [
+        "dremaus",
+        "versus",
+        "assistant",
+        "graph"
+      ],
+      "vendored": true,
+      "vendorPath": "skills/dremaus",
+      "skillCount": 54,
+      "sizeBytes": 67318,
+      "withScripts": 0,
+      "status": "active",
+      "enabled": true
+    },
+    {
       "id": "blender-skills",
       "name": "Blender Skills",
       "description": "Production-grade Blender skills for modeling, sculpting, retopology, UVs, rigging, animation, materials, lighting, rendering, geometry nodes, simulation, asset QA and game export pipelines.",
@@ -124,7 +147,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 28,
-      "sizeBytes": 728907,
+      "sizeBytes": 736742,
       "withScripts": 27,
       "status": "active",
       "enabled": true
@@ -144,7 +167,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 24,
-      "sizeBytes": 789637,
+      "sizeBytes": 790186,
       "withScripts": 1,
       "status": "active",
       "enabled": true
@@ -185,7 +208,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 19,
-      "sizeBytes": 12596057,
+      "sizeBytes": 12798287,
       "withScripts": 11,
       "status": "active",
       "enabled": true
@@ -204,8 +227,8 @@
       ],
       "vendored": false,
       "vendorPath": null,
-      "skillCount": 19,
-      "sizeBytes": 1215675,
+      "skillCount": 18,
+      "sizeBytes": 1093328,
       "withScripts": 6,
       "status": "active",
       "enabled": true
@@ -228,7 +251,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 16,
-      "sizeBytes": 334031,
+      "sizeBytes": 334524,
       "withScripts": 3,
       "status": "active",
       "enabled": true
@@ -315,7 +338,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 8,
-      "sizeBytes": 74720,
+      "sizeBytes": 74738,
       "withScripts": 0,
       "status": "active",
       "enabled": true
@@ -420,7 +443,7 @@
       "vendored": true,
       "vendorPath": "skills/book-to-skill",
       "skillCount": 1,
-      "sizeBytes": 499817,
+      "sizeBytes": 489339,
       "withScripts": 1,
       "status": "active",
       "enabled": true
@@ -443,7 +466,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 1,
-      "sizeBytes": 104447,
+      "sizeBytes": 105792,
       "withScripts": 0,
       "status": "active",
       "enabled": true
@@ -485,7 +508,7 @@
       "vendored": true,
       "vendorPath": "skills/unslop-anything",
       "skillCount": 1,
-      "sizeBytes": 303259,
+      "sizeBytes": 297854,
       "withScripts": 1,
       "status": "active",
       "enabled": true
