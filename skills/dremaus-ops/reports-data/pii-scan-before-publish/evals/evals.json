@@ -1,0 +1,22 @@
+{
+  "skill": "pii-scan-before-publish",
+  "should_trigger": [
+    "Check this CSV of leads for personal data before I put demo data in the public repo.",
+    "Is there any PESEL or email in these seed files?"
+  ],
+  "should_not_trigger": [
+    "Write a GDPR privacy policy.",
+    "Explain what PII means."
+  ],
+  "tasks": [
+    {
+      "prompt": "Before open-sourcing a repo, check its seed JSON files for personal data and make them safe.",
+      "checklist": [
+        "Scans for e-mails, phones and national IDs with validation",
+        "Reports locations and counts without printing values",
+        "Replaces findings with synthetic data",
+        "Re-scans after replacement"
+      ]
+    }
+  ]
+}

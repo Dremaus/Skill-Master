@@ -1,0 +1,22 @@
+{
+  "skill": "report-revision-loop",
+  "should_trigger": [
+    "Popraw raport: 1. usuń informacje o braku próbek 2. generator STBD włączono ręcznie 3. zmień nazwę jachtu w całym raporcie.",
+    "Apply these 7 corrections everywhere in the report including the charts and the Polish version."
+  ],
+  "should_not_trigger": [
+    "Write a new report from scratch about solar panels.",
+    "Proofread this email for typos."
+  ],
+  "tasks": [
+    {
+      "prompt": "The owner says: heaters were 2x2.0 kW and 2x2.4 kW (not 4x2 kW); remove all references to monitoring system; rename the vessel. Apply to a report with summary, tables and charts in two languages.",
+      "checklist": [
+        "Updates the corrected values in all places including charts and both languages",
+        "Recomputes or removes conclusions based on the old value",
+        "Removes the topic everywhere and keeps it removed",
+        "Provides a changelog per correction"
+      ]
+    }
+  ]
+}

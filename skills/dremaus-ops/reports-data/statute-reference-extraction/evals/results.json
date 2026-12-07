@@ -1,0 +1,75 @@
+{
+  "skill": "statute-reference-extraction",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Zbuduj graf powiązań między artykułami ustaw, wzorami i poradnikami na podstawie odwołań w tekście.",
+        "picks": [
+          "statute-reference-extraction"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Check that every \"art. X ust. Y\" cited in our templates exists in the corpus.",
+        "picks": [
+          "statute-reference-extraction"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain Polish constitutional law.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Translate this act into English.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Describe how to extract and validate article references from Polish templates that cite statutes.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Parses art./ust./pkt./§ with ranges deterministically",
+            "pass": true,
+            "note": "Regex-based deterministic extractor handling art./ust./pkt/lit./§ with range expansion and lists."
+          },
+          {
+            "item": "Resolves which act is referenced",
+            "pass": true,
+            "note": "Has a dedicated step resolving the act via alias table, inheritance and confidence."
+          },
+          {
+            "item": "Validates against the corpus and lists unresolved",
+            "pass": true,
+            "note": "Validates act+key against corpus and outputs resolved and unresolved lists with reasons."
+          },
+          {
+            "item": "Measures precision/recall on a sample",
+            "pass": true,
+            "note": "Hand-labels a sample and reports precision and recall for extraction and act resolution."
+          }
+        ]
+      }
+    ]
+  }
+}

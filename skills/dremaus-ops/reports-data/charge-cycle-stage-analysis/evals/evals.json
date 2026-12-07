@@ -1,0 +1,22 @@
+{
+  "skill": "charge-cycle-stage-analysis",
+  "should_trigger": [
+    "W diagnostyce nie widzę bulk absorption float, ładowarki są w bulk od środy.",
+    "Detect from battery history whether charge cycles ever reach float."
+  ],
+  "should_not_trigger": [
+    "Calculate solar panel size for my house.",
+    "Explain how a buck converter works."
+  ],
+  "tasks": [
+    {
+      "prompt": "Given 3 days of battery voltage/current samples, describe how to determine if the chargers ever left bulk.",
+      "checklist": [
+        "Uses chemistry-specific absorption/float thresholds",
+        "Classifies stages from voltage and current behaviour",
+        "Reports durations and flags long bulk",
+        "Checks other sources (solar/shore) before concluding"
+      ]
+    }
+  ]
+}

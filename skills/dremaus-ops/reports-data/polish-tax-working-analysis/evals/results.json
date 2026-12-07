@@ -1,0 +1,75 @@
+{
+  "skill": "polish-tax-working-analysis",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Przeanalizuj ponownie moją sytuację podatkową JDG i popraw wcześniejszą analizę dla księgowej.",
+        "picks": [
+          "polish-tax-working-analysis"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Compare flat tax and lump-sum tax for my one-person business with citations.",
+        "picks": [
+          "polish-tax-working-analysis"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain US federal income tax brackets.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "File my tax return for me.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Outline a working analysis comparing two tax forms for a Polish sole proprietorship, to be checked by an accountant.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Separates sourced facts from assumptions",
+            "pass": true,
+            "note": "Facts table with sources, missing inputs marked TO PROVIDE, no assumptions."
+          },
+          {
+            "item": "Cites acts/articles for the specific tax year",
+            "pass": true,
+            "note": "Cites PIT Act and lump-sum Act with article, Dz.U. and year state."
+          },
+          {
+            "item": "Shows calculations in a table",
+            "pass": true,
+            "note": "Calculation table with formulas per form."
+          },
+          {
+            "item": "States uncertainties, questions and that it is not binding advice",
+            "pass": true,
+            "note": "Uncertainties, accountant questions and not binding advice statement."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "skill": "html-to-pdf-report",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Dodaj raport w postaci pliku PDF z dokładnymi wykresami cykli ładowarek i generatorów.",
+        "picks": [
+          "html-to-pdf-report"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "My HTML report exported to PDF cuts charts across pages and looks blurry.",
+        "picks": [
+          "html-to-pdf-report"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Extract tables from a PDF.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Merge two PDFs into one.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Produce a printable PDF version of an HTML report with 6 charts and long tables.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses print CSS with A4 page setup and break-inside avoid",
+            "pass": true,
+            "note": "@page A4 and break-inside: avoid."
+          },
+          {
+            "item": "Renders charts as vector or high resolution with fixed width",
+            "pass": true,
+            "note": "SVG or 2x PNG with fixed width in mm."
+          },
+          {
+            "item": "Embeds fonts and adds page numbers",
+            "pass": true,
+            "note": "Local @font-face and page-number footer."
+          },
+          {
+            "item": "Checks page breaks in the output",
+            "pass": true,
+            "note": "Verifies each page break in the PDF."
+          }
+        ]
+      }
+    ]
+  }
+}

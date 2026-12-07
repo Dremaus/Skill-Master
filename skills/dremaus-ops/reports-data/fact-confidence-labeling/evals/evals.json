@@ -1,0 +1,22 @@
+{
+  "skill": "fact-confidence-labeling",
+  "should_trigger": [
+    "Każdy fakt podaj z numerem strony PDF i pewnością W/Ś/N, nie zgaduj.",
+    "Mark which statements in this analysis are measured and which are assumptions."
+  ],
+  "should_not_trigger": [
+    "Write a confident sales pitch.",
+    "Explain Bayesian probability."
+  ],
+  "tasks": [
+    {
+      "prompt": "Rewrite three report bullets (\"Generator is 19 kW\", \"Autostart probably uses relay K2\", \"Charger limit unknown\") with confidence labels.",
+      "checklist": [
+        "Uses a defined scale such as W/Ś/N",
+        "Attaches a source reference to the direct fact",
+        "Gives reasoning for the inference",
+        "Marks the unknown as N and lists it as an open question"
+      ]
+    }
+  ]
+}

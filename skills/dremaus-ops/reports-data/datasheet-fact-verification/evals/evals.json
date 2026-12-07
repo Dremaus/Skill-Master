@@ -1,0 +1,22 @@
+{
+  "skill": "datasheet-fact-verification",
+  "should_trigger": [
+    "Upewnij się, że te baterie to LiFePO4 a nie NMC, mam wątpliwości.",
+    "What is the minimum discharge voltage for this battery model? Use the manufacturer documents."
+  ],
+  "should_not_trigger": [
+    "Which battery chemistry is best for electric cars in general?",
+    "Explain how lithium batteries work."
+  ],
+  "tasks": [
+    {
+      "prompt": "A report assumes a 24 V battery is LiFePO4 because the label says 25.6 V. Verify and correct.",
+      "checklist": [
+        "Identifies the exact part number first",
+        "Uses manufacturer documents and quotes URL/section",
+        "Does not infer chemistry from nominal voltage alone",
+        "Updates all places where the assumption was used"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T22:43:32.513Z",
-  "totalSkills": 2204,
+  "generatedAt": "2026-12-07T22:43:55.514Z",
+  "totalSkills": 2218,
   "sources": [
     {
       "id": "nvidia",
@@ -126,9 +126,9 @@
       ],
       "vendored": true,
       "vendorPath": "skills/dremaus-ops",
-      "skillCount": 94,
-      "sizeBytes": 576536,
-      "withScripts": 26,
+      "skillCount": 108,
+      "sizeBytes": 676027,
+      "withScripts": 33,
       "status": "active",
       "enabled": true
     },

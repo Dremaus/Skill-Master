@@ -1,0 +1,22 @@
+{
+  "skill": "self-hosted-report-link",
+  "should_trigger": [
+    "Zrób link do raportu z mojego VPS, który mogę wysłać prezesowi.",
+    "Host this HTML report on my server so I can share it with a link but not make it public."
+  ],
+  "should_not_trigger": [
+    "Share a Google Doc with my team.",
+    "Build a public blog."
+  ],
+  "tasks": [
+    {
+      "prompt": "Publish an HTML report with charts on your own VPS for one external reader.",
+      "checklist": [
+        "Uses an unguessable path",
+        "Disables directory listing and returns 404 at the root",
+        "Adds noindex/no-referrer and bundles assets locally",
+        "Tests traversal and parent paths"
+      ]
+    }
+  ]
+}

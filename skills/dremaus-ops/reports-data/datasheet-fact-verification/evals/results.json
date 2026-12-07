@@ -1,0 +1,75 @@
+{
+  "skill": "datasheet-fact-verification",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Upewnij się, że te baterie to LiFePO4 a nie NMC, mam wątpliwości.",
+        "picks": [
+          "datasheet-fact-verification"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "What is the minimum discharge voltage for this battery model? Use the manufacturer documents.",
+        "picks": [
+          "datasheet-fact-verification"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain how lithium batteries work.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Which battery chemistry is best for electric cars in general?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A report assumes a 24 V battery is LiFePO4 because the label says 25.6 V. Verify and correct.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Identifies the exact part number first",
+            "pass": true,
+            "note": "Identify exact model/part number first."
+          },
+          {
+            "item": "Uses manufacturer documents and quotes URL/section",
+            "pass": true,
+            "note": "Manufacturer docs first, quote URL, title, section."
+          },
+          {
+            "item": "Does not infer chemistry from nominal voltage alone",
+            "pass": true,
+            "note": "Explicitly refuses to infer chemistry from nominal voltage."
+          },
+          {
+            "item": "Updates all places where the assumption was used",
+            "pass": true,
+            "note": "Corrects everywhere and rechecks dependent thresholds."
+          }
+        ]
+      }
+    ]
+  }
+}
