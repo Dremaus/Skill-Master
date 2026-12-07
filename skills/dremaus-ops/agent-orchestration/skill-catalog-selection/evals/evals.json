@@ -1,0 +1,22 @@
+{
+  "skill": "skill-catalog-selection",
+  "should_trigger": [
+    "Dodaj umiejętności z mojego repo Skill-Master, wybierz najlepsze dla tego projektu.",
+    "We have 2000 skills available, which ones should this monorepo install?"
+  ],
+  "should_not_trigger": [
+    "Which soft skills should a junior developer improve?",
+    "Write a new skill for parsing invoices."
+  ],
+  "tasks": [
+    {
+      "prompt": "Select skills for a TypeScript monorepo with a VPS deploy from a catalog of 2000 skills.",
+      "checklist": [
+        "Maps project tasks to candidate skills",
+        "Checks for overlapping triggers",
+        "Tests triggering with real prompts",
+        "Records chosen and rejected with reasons and does not delete existing ones without asking"
+      ]
+    }
+  ]
+}

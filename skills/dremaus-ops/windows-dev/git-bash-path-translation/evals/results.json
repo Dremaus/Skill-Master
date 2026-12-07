@@ -1,0 +1,75 @@
+{
+  "skill": "git-bash-path-translation",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "My Python script in Git Bash wrote to D:\\tmp instead of /tmp, why?",
+        "picks": [
+          "git-bash-path-translation"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "node -e \"require('/c/Users/me/x.js')\" fails with MODULE_NOT_FOUND in Git Bash.",
+        "picks": [
+          "git-bash-path-translation"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "How do I set PATH permanently on Linux?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain absolute vs relative paths to a beginner.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Explain how to pass file paths safely from Git Bash to a Node script that reads them on Windows.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Says Git Bash converts arguments but not paths inside code",
+            "pass": true,
+            "note": "States MSYS converts only command-line arguments, not paths inside code."
+          },
+          {
+            "item": "Recommends passing paths as arguments or using drive paths/cygpath -m",
+            "pass": true,
+            "note": "Recommends passing as arguments, drive paths and cygpath -m."
+          },
+          {
+            "item": "Mentions MSYS_NO_PATHCONV for literal slash arguments",
+            "pass": true,
+            "note": "Mentions MSYS_NO_PATHCONV=1 for literal arguments."
+          },
+          {
+            "item": "Warns about /tmp mismatch between tools",
+            "pass": true,
+            "note": "Warns /tmp differs between tools and suggests a project-local folder."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "skill": "owner-status-report-nontechnical",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "jak tam? co zostało do zrobienia?",
+        "picks": [
+          "owner-status-report-nontechnical"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Summarise for the owner what you did today and what he needs to click.",
+        "picks": [
+          "owner-status-report-nontechnical"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain scrum to a new manager.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Write a quarterly business report.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Write an end-of-session report for a non-technical owner after deploying two fixes and leaving one PR waiting for approval.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Opens with a one-sentence outcome",
+            "pass": true,
+            "note": "First line is a one-sentence outcome."
+          },
+          {
+            "item": "Separates done-and-verified from not verified",
+            "pass": true,
+            "note": "Has separate 'done and verified' and 'not done / not verified' sections."
+          },
+          {
+            "item": "Lists exact owner actions (approve PR link)",
+            "pass": true,
+            "note": "Gives the PR link and the exact action (click Merge or say 'scal')."
+          },
+          {
+            "item": "Avoids jargon and stays short",
+            "pass": true,
+            "note": "Plain language, about 15 lines, no jargon."
+          }
+        ]
+      }
+    ]
+  }
+}

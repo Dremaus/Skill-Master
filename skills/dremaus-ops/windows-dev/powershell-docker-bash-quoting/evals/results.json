@@ -1,0 +1,75 @@
+{
+  "skill": "powershell-docker-bash-quoting",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Running a multi-line bash check inside a container from PowerShell gives garbled output.",
+        "picks": [
+          "powershell-docker-bash-quoting"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "docker run alpine bash -c \"for f in $(ls) ...\" from PowerShell loses my variables.",
+        "picks": [
+          "powershell-docker-bash-quoting"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a Dockerfile for Python.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "What is Docker Compose?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Run a 10-line bash verification inside a container from PowerShell reliably and keep the output.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Writes the bash to a file with LF endings",
+            "pass": true,
+            "note": "Writes verify.sh with LF endings and warns about CRLF."
+          },
+          {
+            "item": "Mounts and runs the file instead of bash -c with nested quotes",
+            "pass": true,
+            "note": "Mounts the folder and runs bash /b/verify.sh instead of bash -c."
+          },
+          {
+            "item": "Redirects output to a file and reads it",
+            "pass": true,
+            "note": "Redirects to out.txt and reads it back."
+          },
+          {
+            "item": "Avoids PowerShell $ expansion issues",
+            "pass": true,
+            "note": "Explains PowerShell expands $ in double-quoted strings and avoids it by using a file."
+          }
+        ]
+      }
+    ]
+  }
+}

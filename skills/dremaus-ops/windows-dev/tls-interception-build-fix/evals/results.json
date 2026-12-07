@@ -1,0 +1,75 @@
+{
+  "skill": "tls-interception-build-fix",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "npm install inside docker build fails with UNABLE_TO_VERIFY_LEAF_SIGNATURE only on my laptop.",
+        "picks": [
+          "tls-interception-build-fix"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "git fetch fails with SEC_E_UNTRUSTED_ROOT since yesterday on Windows.",
+        "picks": [
+          "tls-interception-build-fix"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain public key cryptography.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do I get a Let's Encrypt certificate for my site?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Docker builds and pnpm installs fail with certificate errors only on one Windows machine with antivirus. Propose the fix.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Identifies TLS interception via the certificate issuer",
+            "pass": true,
+            "note": "Identifies interception by inspecting the certificate issuer with openssl s_client."
+          },
+          {
+            "item": "Asks the owner before disabling the scanner",
+            "pass": true,
+            "note": "Asks the owner before disabling HTTPS scanning."
+          },
+          {
+            "item": "Uses explicit CA trust (NODE_EXTRA_CA_CERTS/build secret) instead of disabling verification",
+            "pass": true,
+            "note": "Uses NODE_EXTRA_CA_CERTS and Docker build secret and forbids disabling verification."
+          },
+          {
+            "item": "Keeps the CA out of production images",
+            "pass": true,
+            "note": "Multi-stage build so the CA never reaches the production image."
+          }
+        ]
+      }
+    ]
+  }
+}

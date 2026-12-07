@@ -1,0 +1,22 @@
+{
+  "skill": "ui-description-for-text-only-models",
+  "should_trigger": [
+    "Describe this dashboard screenshot so DeepSeek, which cannot see images, can implement the fix.",
+    "Write a text-only UX spec of these three screens for another agent."
+  ],
+  "should_not_trigger": [
+    "Generate a logo for my app.",
+    "What are UX design principles?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Write a text description of a mobile dashboard screen with a problem: tiles overflow on small screens.",
+      "checklist": [
+        "States viewport/device",
+        "Describes regions and components with sizes/order",
+        "Quantifies the problem",
+        "Gives testable acceptance criteria"
+      ]
+    }
+  ]
+}

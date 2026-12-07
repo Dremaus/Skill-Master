@@ -1,0 +1,75 @@
+{
+  "skill": "powershell-script-bom-encoding",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "My PowerShell script with Polish text shows garbage characters in Windows PowerShell 5.1.",
+        "picks": [
+          "powershell-script-bom-encoding"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Check all .ps1 files in the repo for missing UTF-8 BOM.",
+        "picks": [
+          "powershell-script-bom-encoding"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain the difference between bash and zsh.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Write a PowerShell script to list processes.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A generated .ps1 with Polish messages breaks in powershell.exe but works in pwsh 7. Explain and fix.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Explains that PS 5.1 reads BOM-less files as ANSI",
+            "pass": true,
+            "note": "Explains PS 5.1 reads BOM-less files as ANSI."
+          },
+          {
+            "item": "Adds a UTF-8 BOM or uses Set-Content -Encoding utf8",
+            "pass": true,
+            "note": "Adds BOM via the checker --fix, utf-8-sig, or Set-Content -Encoding utf8."
+          },
+          {
+            "item": "Checks other .ps1 files",
+            "pass": true,
+            "note": "Runs the checker over a directory to find other offending .ps1 files."
+          },
+          {
+            "item": "Tests with powershell.exe",
+            "pass": true,
+            "note": "Tests with powershell.exe, noting pwsh passes either way."
+          }
+        ]
+      }
+    ]
+  }
+}

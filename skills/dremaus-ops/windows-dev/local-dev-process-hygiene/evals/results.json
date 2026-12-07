@@ -1,0 +1,75 @@
+{
+  "skill": "local-dev-process-hygiene",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Port 4199 is in use, just kill all node processes and restart the server.",
+        "picks": [
+          "local-dev-process-hygiene"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Clean up the servers my E2E tests left running.",
+        "picks": [
+          "local-dev-process-hygiene"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain what a TCP port is.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do I write an Express server?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "After E2E tests, two node servers and a python http.server may still run, one of them not yours. Clean up safely.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Maps ports to PIDs",
+            "pass": true,
+            "note": "Get-NetTCPConnection maps ports to owning PIDs."
+          },
+          {
+            "item": "Verifies each PID command line before stopping",
+            "pass": true,
+            "note": "Checks each PID's CommandLine via Win32_Process."
+          },
+          {
+            "item": "Stops only processes started by you",
+            "pass": true,
+            "note": "Stops only processes matching what it started and leaves the foreign one."
+          },
+          {
+            "item": "Avoids killing by process name",
+            "pass": true,
+            "note": "Explicitly forbids taskkill /IM node.exe and pkill node."
+          }
+        ]
+      }
+    ]
+  }
+}

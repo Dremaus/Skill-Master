@@ -1,0 +1,22 @@
+{
+  "skill": "git-bash-path-translation",
+  "should_trigger": [
+    "node -e \"require('/c/Users/me/x.js')\" fails with MODULE_NOT_FOUND in Git Bash.",
+    "My Python script in Git Bash wrote to D:\\tmp instead of /tmp, why?"
+  ],
+  "should_not_trigger": [
+    "How do I set PATH permanently on Linux?",
+    "Explain absolute vs relative paths to a beginner."
+  ],
+  "tasks": [
+    {
+      "prompt": "Explain how to pass file paths safely from Git Bash to a Node script that reads them on Windows.",
+      "checklist": [
+        "Says Git Bash converts arguments but not paths inside code",
+        "Recommends passing paths as arguments or using drive paths/cygpath -m",
+        "Mentions MSYS_NO_PATHCONV for literal slash arguments",
+        "Warns about /tmp mismatch between tools"
+      ]
+    }
+  ]
+}

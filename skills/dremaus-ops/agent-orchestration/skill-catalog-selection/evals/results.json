@@ -1,0 +1,75 @@
+{
+  "skill": "skill-catalog-selection",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Dodaj umiejętności z mojego repo Skill-Master, wybierz najlepsze dla tego projektu.",
+        "picks": [
+          "skill-catalog-selection"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "We have 2000 skills available, which ones should this monorepo install?",
+        "picks": [
+          "skill-catalog-selection"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Which soft skills should a junior developer improve?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Write a new skill for parsing invoices.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Select skills for a TypeScript monorepo with a VPS deploy from a catalog of 2000 skills.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Maps project tasks to candidate skills",
+            "pass": true,
+            "note": "Lists project tasks and shortlists skills per task."
+          },
+          {
+            "item": "Checks for overlapping triggers",
+            "pass": true,
+            "note": "Has an explicit overlap detection step comparing triggers."
+          },
+          {
+            "item": "Tests triggering with real prompts",
+            "pass": true,
+            "note": "Tests three real prompts to see which skill triggers."
+          },
+          {
+            "item": "Records chosen and rejected with reasons and does not delete existing ones without asking",
+            "pass": true,
+            "note": "Records chosen/rejected with reasons and says it will not delete existing skills without asking."
+          }
+        ]
+      }
+    ]
+  }
+}

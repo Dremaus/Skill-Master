@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T22:43:07.857Z",
-  "totalSkills": 2158,
+  "generatedAt": "2026-12-07T22:43:19.869Z",
+  "totalSkills": 2181,
   "sources": [
     {
       "id": "nvidia",
@@ -105,29 +105,6 @@
       "enabled": true
     },
     {
-      "id": "dremaus",
-      "name": "Dremaus assistant skills",
-      "description": "Application-specific skills for Versus assistants in Dremaus products: domain graph navigation, privacy, human approval, citations, failure handling and per-app domain rules.",
-      "homepage": "https://github.com/Dremaus/Skill-Master",
-      "repo": "https://github.com/Dremaus/Skill-Master.git",
-      "ref": "main",
-      "license": "MIT",
-      "licenseUrl": "https://github.com/Dremaus/Skill-Master/blob/main/LICENSE",
-      "tags": [
-        "dremaus",
-        "versus",
-        "assistant",
-        "graph"
-      ],
-      "vendored": true,
-      "vendorPath": "skills/dremaus",
-      "skillCount": 54,
-      "sizeBytes": 67318,
-      "withScripts": 0,
-      "status": "active",
-      "enabled": true
-    },
-    {
       "id": "dremaus-ops",
       "name": "Dremaus ops skills",
       "description": "Operational skills distilled from real Claude Code sessions: home server and Cloudflare edge, git/CI gates, agent orchestration, Windows dev pitfalls, web apps, reports, edge IoT, debugging and privacy. Each skill ships evals and tested helper scripts.",
@@ -149,9 +126,32 @@
       ],
       "vendored": true,
       "vendorPath": "skills/dremaus-ops",
-      "skillCount": 48,
-      "sizeBytes": 285401,
-      "withScripts": 10,
+      "skillCount": 71,
+      "sizeBytes": 413735,
+      "withScripts": 14,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "dremaus",
+      "name": "Dremaus assistant skills",
+      "description": "Application-specific skills for Versus assistants in Dremaus products: domain graph navigation, privacy, human approval, citations, failure handling and per-app domain rules.",
+      "homepage": "https://github.com/Dremaus/Skill-Master",
+      "repo": "https://github.com/Dremaus/Skill-Master.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Dremaus/Skill-Master/blob/main/LICENSE",
+      "tags": [
+        "dremaus",
+        "versus",
+        "assistant",
+        "graph"
+      ],
+      "vendored": true,
+      "vendorPath": "skills/dremaus",
+      "skillCount": 54,
+      "sizeBytes": 67318,
+      "withScripts": 0,
       "status": "active",
       "enabled": true
     },

@@ -1,0 +1,75 @@
+{
+  "skill": "heredoc-escape-corruption",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "After a scripted edit the TypeScript file contains a weird invisible character and tests fail.",
+        "picks": [
+          "heredoc-escape-corruption"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "My python heredoc edit broke the regex, the backslashes disappeared.",
+        "picks": [
+          "heredoc-escape-corruption"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "How do I write a bash for loop over files?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain regular expressions basics.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A bash heredoc running Python to patch a TS file mangled `\\d+\\.` into broken text. How do you redo the edit safely and verify?",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Avoids nested heredoc quoting (file tool or script file)",
+            "pass": true,
+            "note": "Says to use the Edit/file tool or a script file, not a heredoc."
+          },
+          {
+            "item": "Uses raw strings or chr(92) for backslashes",
+            "pass": true,
+            "note": "Recommends raw strings or chr(92)."
+          },
+          {
+            "item": "Scans for control characters after the edit",
+            "pass": true,
+            "note": "Runs a control-character scanner on the file."
+          },
+          {
+            "item": "Runs formatter/tests and reviews the diff",
+            "pass": true,
+            "note": "Runs formatter and tests and reads the git diff."
+          }
+        ]
+      }
+    ]
+  }
+}

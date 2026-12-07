@@ -1,0 +1,22 @@
+{
+  "skill": "external-model-test-prompt",
+  "should_trigger": [
+    "Daj mi prompt dla deepseeka, żeby przetestował twoje rozwiązanie i odpowiedział.",
+    "Write instructions for another agent to run the game with my patch and report back."
+  ],
+  "should_not_trigger": [
+    "Write a unit test for this function.",
+    "Generate a test plan for a manual QA team for a website."
+  ],
+  "tasks": [
+    {
+      "prompt": "Write a prompt for another agent to test a patch that adds an environment toggle and should stop a crash after 300 seconds of runtime.",
+      "checklist": [
+        "Specifies how to get and run the change",
+        "Defines pass/fail/inconclusive criteria",
+        "Requires confirming the toggle was active via logs",
+        "Provides a report format with raw evidence"
+      ]
+    }
+  ]
+}

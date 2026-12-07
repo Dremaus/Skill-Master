@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T22:43:07.857Z",
+  "generatedAt": "2026-12-07T22:43:19.869Z",
   "catalogVersion": 1,
-  "totalSkills": 2158,
+  "totalSkills": 2181,
   "totalSources": 25,
   "activeSources": 25,
-  "vendoredSkills": 439,
+  "vendoredSkills": 462,
   "remoteSkills": 1719,
-  "totalBytes": 199302623,
-  "withScripts": 465,
+  "totalBytes": 199430957,
+  "withScripts": 469,
   "withReferences": 858,
   "duplicateSkills": 183,
   "bySource": [
@@ -47,16 +47,16 @@
       "vendored": false
     },
     {
-      "id": "dremaus",
-      "name": "Dremaus assistant skills",
-      "count": 54,
+      "id": "dremaus-ops",
+      "name": "Dremaus ops skills",
+      "count": 71,
       "license": "MIT",
       "vendored": true
     },
     {
-      "id": "dremaus-ops",
-      "name": "Dremaus ops skills",
-      "count": 48,
+      "id": "dremaus",
+      "name": "Dremaus assistant skills",
+      "count": 54,
       "license": "MIT",
       "vendored": true
     },
@@ -209,7 +209,7 @@
     },
     {
       "tag": "data",
-      "count": 377
+      "count": 378
     },
     {
       "tag": "ecc",
@@ -217,15 +217,15 @@
     },
     {
       "tag": "ml",
-      "count": 297
+      "count": 300
     },
     {
       "tag": "llm",
-      "count": 279
+      "count": 293
     },
     {
       "tag": "orchestration",
-      "count": 268
+      "count": 282
     },
     {
       "tag": "cloud",
@@ -245,7 +245,7 @@
     },
     {
       "tag": "writing",
-      "count": 208
+      "count": 211
     },
     {
       "tag": "design",
@@ -257,11 +257,11 @@
     },
     {
       "tag": "testing",
-      "count": 181
+      "count": 186
     },
     {
       "tag": "security",
-      "count": 159
+      "count": 161
     },
     {
       "tag": "sales",
@@ -272,20 +272,20 @@
       "count": 154
     },
     {
+      "tag": "dremaus",
+      "count": 125
+    },
+    {
+      "tag": "docker",
+      "count": 115
+    },
+    {
       "tag": "performance",
       "count": 113
     },
     {
-      "tag": "docker",
-      "count": 112
-    },
-    {
       "tag": "python",
-      "count": 107
-    },
-    {
-      "tag": "dremaus",
-      "count": 102
+      "count": 110
     },
     {
       "tag": "mcp",
@@ -293,15 +293,47 @@
     },
     {
       "tag": "legal",
+      "count": 81
+    },
+    {
+      "tag": "iot",
       "count": 80
     },
     {
       "tag": "product",
-      "count": 79
+      "count": 80
     },
     {
       "tag": "architecture",
       "count": 77
+    },
+    {
+      "tag": "ci",
+      "count": 71
+    },
+    {
+      "tag": "git",
+      "count": 71
+    },
+    {
+      "tag": "homelab",
+      "count": 71
+    },
+    {
+      "tag": "ops",
+      "count": 71
+    },
+    {
+      "tag": "privacy",
+      "count": 71
+    },
+    {
+      "tag": "reports",
+      "count": 71
+    },
+    {
+      "tag": "windows",
+      "count": 71
     },
     {
       "tag": "mobile",
@@ -314,10 +346,6 @@
     {
       "tag": "react",
       "count": 59
-    },
-    {
-      "tag": "iot",
-      "count": 57
     },
     {
       "tag": "assistant",
@@ -337,38 +365,10 @@
     },
     {
       "tag": "database",
-      "count": 49
-    },
-    {
-      "tag": "ci",
-      "count": 48
-    },
-    {
-      "tag": "git",
-      "count": 48
-    },
-    {
-      "tag": "homelab",
-      "count": 48
-    },
-    {
-      "tag": "ops",
-      "count": 48
-    },
-    {
-      "tag": "privacy",
-      "count": 48
-    },
-    {
-      "tag": "reports",
-      "count": 48
+      "count": 50
     },
     {
       "tag": "typescript",
-      "count": 48
-    },
-    {
-      "tag": "windows",
       "count": 48
     },
     {

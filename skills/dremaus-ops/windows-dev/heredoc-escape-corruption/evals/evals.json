@@ -1,0 +1,22 @@
+{
+  "skill": "heredoc-escape-corruption",
+  "should_trigger": [
+    "My python heredoc edit broke the regex, the backslashes disappeared.",
+    "After a scripted edit the TypeScript file contains a weird invisible character and tests fail."
+  ],
+  "should_not_trigger": [
+    "Explain regular expressions basics.",
+    "How do I write a bash for loop over files?"
+  ],
+  "tasks": [
+    {
+      "prompt": "A bash heredoc running Python to patch a TS file mangled `\\d+\\.` into broken text. How do you redo the edit safely and verify?",
+      "checklist": [
+        "Avoids nested heredoc quoting (file tool or script file)",
+        "Uses raw strings or chr(92) for backslashes",
+        "Scans for control characters after the edit",
+        "Runs formatter/tests and reviews the diff"
+      ]
+    }
+  ]
+}

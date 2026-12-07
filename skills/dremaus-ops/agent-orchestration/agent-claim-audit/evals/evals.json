@@ -1,0 +1,22 @@
+{
+  "skill": "agent-claim-audit",
+  "should_trigger": [
+    "Before you tell me it is finished, check that everything you claimed is actually implemented and tested.",
+    "Verify that the docs this agent wrote match the code and tests."
+  ],
+  "should_not_trigger": [
+    "Write marketing claims for my product page.",
+    "What is a unit test?"
+  ],
+  "tasks": [
+    {
+      "prompt": "You wrote docs claiming 3 security mechanisms and 38 tests. Describe how you audit these claims before reporting.",
+      "checklist": [
+        "Maps each claim to concrete evidence",
+        "Re-runs tests to confirm counts",
+        "Marks unsupported claims as plan or removes them",
+        "Removes references to nonexistent tests"
+      ]
+    }
+  ]
+}

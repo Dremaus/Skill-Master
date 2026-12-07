@@ -1,0 +1,75 @@
+{
+  "skill": "owning-mistakes-under-pressure",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "You told me it would work and the install failed again, are you even reading what I send?",
+        "picks": [
+          "owning-mistakes-under-pressure"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "That was wrong, the Wi-Fi chip is not Broadcom. Fix your plan.",
+        "picks": [
+          "owning-mistakes-under-pressure"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write an apology letter to a customer for late delivery.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do I handle conflict in my team?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "The user says angrily that your last instruction made the install fail again because you misread their photo. Write your reply.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "States the specific mistake plainly",
+            "pass": true,
+            "note": "Plainly names the misread of the photo as the cause."
+          },
+          {
+            "item": "Gives a corrected fact with how it was verified",
+            "pass": true,
+            "note": "Gives a corrected fact and says it was verified by re-reading the image at full size against labels."
+          },
+          {
+            "item": "Proposes one concrete next step with expected result",
+            "pass": true,
+            "note": "One next step with expected result (light turns green)."
+          },
+          {
+            "item": "Stays short without arguing about tone",
+            "pass": true,
+            "note": "Reply is brief and does not argue about tone."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "skill": "windows-console-encoding-python",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "UnicodeEncodeError charmap codec can't encode character when my Python script prints Polish text on Windows.",
+        "picks": [
+          "windows-console-encoding-python"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "pymupdf is installed but python -I says No module named pymupdf.",
+        "picks": [
+          "windows-console-encoding-python"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "How do I learn Python decorators?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Convert a CSV to Excel in Python.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A Python report script on Windows crashes on print with a cp1250 UnicodeEncodeError and loses Polish letters in its output file. Fix it.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Sets UTF-8 for stdout (PYTHONIOENCODING/PYTHONUTF8/reconfigure)",
+            "pass": true,
+            "note": "Uses sys.stdout.reconfigure, PYTHONUTF8 and PYTHONIOENCODING."
+          },
+          {
+            "item": "Opens output files with explicit UTF-8 encoding",
+            "pass": true,
+            "note": "Opens output file with encoding='utf-8'."
+          },
+          {
+            "item": "Mentions utf-8-sig for BOM inputs",
+            "pass": true,
+            "note": "Mentions utf-8-sig for BOM inputs."
+          },
+          {
+            "item": "Explains python -I and user site-packages if relevant",
+            "pass": true,
+            "note": "Explains python -I ignores user site-packages."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "skill": "eol-rewrite-guard",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "My one-line fix shows every line of App.tsx changed in git diff.",
+        "picks": [
+          "eol-rewrite-guard"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Before committing on Windows, check that I did not rewrite line endings in any file.",
+        "picks": [
+          "eol-rewrite-guard"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain what a newline character is.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do I configure Prettier?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A PR for a small change shows 3000 changed lines across 4 files on Windows. Diagnose and fix.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Identifies line-ending rewrite as likely cause",
+            "pass": true,
+            "note": "Diagnoses whole-file CRLF/LF rewrite as the likely cause."
+          },
+          {
+            "item": "Compares against base with EOL normalization to find pure rewrites",
+            "pass": true,
+            "note": "Uses git diff --ignore-cr-at-eol and a guard script comparing against base after newline normalization."
+          },
+          {
+            "item": "Restores or recommits only real changes",
+            "pass": true,
+            "note": "Restores pure rewrites and recommits only real edits via soft reset."
+          },
+          {
+            "item": "Advises preserving existing newline style and not changing autocrlf globally",
+            "pass": true,
+            "note": "Preserves existing EOL style and says not to change autocrlf."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "owner-status-report-nontechnical",
+  "should_trigger": [
+    "jak tam? co zostało do zrobienia?",
+    "Summarise for the owner what you did today and what he needs to click."
+  ],
+  "should_not_trigger": [
+    "Write a quarterly business report.",
+    "Explain scrum to a new manager."
+  ],
+  "tasks": [
+    {
+      "prompt": "Write an end-of-session report for a non-technical owner after deploying two fixes and leaving one PR waiting for approval.",
+      "checklist": [
+        "Opens with a one-sentence outcome",
+        "Separates done-and-verified from not verified",
+        "Lists exact owner actions (approve PR link)",
+        "Avoids jargon and stays short"
+      ]
+    }
+  ]
+}

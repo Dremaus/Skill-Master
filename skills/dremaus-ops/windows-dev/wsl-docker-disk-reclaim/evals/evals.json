@@ -1,0 +1,22 @@
+{
+  "skill": "wsl-docker-disk-reclaim",
+  "should_trigger": [
+    "Disk C is full and the Docker vhdx is 60 GB, how do I get space back?",
+    "Docker builds fail with no space left on device on Windows."
+  ],
+  "should_not_trigger": [
+    "How do I extend a partition in Linux?",
+    "Buy a bigger SSD recommendation."
+  ],
+  "tasks": [
+    {
+      "prompt": "Docker Desktop filled C: on a Windows laptop. Give a safe plan to reclaim space.",
+      "checklist": [
+        "Measures usage first",
+        "Prunes build cache/images and asks before removing volumes",
+        "Shrinks the WSL virtual disk with Docker/WSL stopped",
+        "Verifies free space and Docker functionality"
+      ]
+    }
+  ]
+}

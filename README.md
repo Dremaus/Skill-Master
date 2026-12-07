@@ -37,18 +37,18 @@ Wszystkie zdalne źródła są przypięte do konkretnych commitów w `sources.lo
 ## What is inside
 
 <!-- STATS:START -->
-**2,158 skills** from **25 active sources**.
+**2,181 skills** from **25 active sources**.
 
 | Metric | Value |
 |---|---:|
-| Skills | 2,158 |
+| Skills | 2,181 |
 | Active sources | 25 |
-| Vendored (offline) | 439 |
+| Vendored (offline) | 462 |
 | Pinned / fetched | 1,719 |
-| Skills with scripts | 465 |
+| Skills with scripts | 469 |
 | Skills with references | 858 |
 | Indexed size | 190 MB |
-| Catalog generated | 2026-12-07T22:43:07.857Z |
+| Catalog generated | 2026-12-07T22:43:19.869Z |
 
 | Top sources | Skills |
 |---|---:|
@@ -57,8 +57,8 @@ Wszystkie zdalne źródła są przypięte do konkretnych commitów w `sources.lo
 | Everything Claude Code (ECC) | 328 |
 | Anthropic Knowledge Work Plugins | 252 |
 | Microsoft Skills | 202 |
+| Dremaus ops skills | 71 |
 | Dremaus assistant skills | 54 |
-| Dremaus ops skills | 48 |
 | Blender Skills | 28 |
 | Cloudflare Skills | 24 |
 | AWS CLI Agent Orchestrator | 20 |
@@ -154,8 +154,8 @@ Every command supports `--json` for scripting.
 | Everything Claude Code (ECC) | 328 | MIT | vendored | [ecc](https://github.com/affaan-m/ECC) |
 | Anthropic Knowledge Work Plugins | 252 | Apache-2.0 | pinned fetch | [knowledge-work](https://github.com/anthropics/knowledge-work-plugins) |
 | Microsoft Skills | 202 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
+| Dremaus ops skills | 71 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
 | Dremaus assistant skills | 54 | MIT | vendored | [dremaus](https://github.com/Dremaus/Skill-Master) |
-| Dremaus ops skills | 48 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
 | Blender Skills | 28 | MIT | pinned fetch | [blender-skills](https://github.com/el4cteo/blender-skills) |
 | Cloudflare Skills | 24 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
 | AWS CLI Agent Orchestrator | 20 | Apache-2.0 | pinned fetch | [aws-cao](https://github.com/awslabs/cli-agent-orchestrator) |
