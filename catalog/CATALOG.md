@@ -1,8 +1,8 @@
 # Skill Master Catalog
 
-Generated: 2026-12-07T22:43:19.869Z
+Generated: 2026-12-07T22:43:32.513Z
 
-**2181 skills** from **25 active sources**. 462 are vendored in this repository; 1719 are fetched from pinned upstream commits.
+**2204 skills** from **25 active sources**. 485 are vendored in this repository; 1719 are fetched from pinned upstream commits.
 
 Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 
@@ -15,7 +15,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | Everything Claude Code (ECC) | 328 | MIT | vendored | [ecc](https://github.com/affaan-m/ECC) |
 | Anthropic Knowledge Work Plugins | 252 | Apache-2.0 | pinned fetch | [knowledge-work](https://github.com/anthropics/knowledge-work-plugins) |
 | Microsoft Skills | 202 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
-| Dremaus ops skills | 71 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
+| Dremaus ops skills | 94 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
 | Dremaus assistant skills | 54 | MIT | vendored | [dremaus](https://github.com/Dremaus/Skill-Master) |
 | Blender Skills | 28 | MIT | pinned fetch | [blender-skills](https://github.com/el4cteo/blender-skills) |
 | Cloudflare Skills | 24 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
@@ -1941,7 +1941,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `microsoft/microsoft-365-agents-toolkit/teams-app-developer/slack-to-teams` | slack-to-teams | Sub-skill of microsoft-365-agents-toolkit. Routed expert system with 100+ micro-expert files for migrating Slack bots to Teams, cross-platform bridgi… | cloud, llm, microsoft, ml |
 | `microsoft/microsoft-365-agents-toolkit/ui-widget-developer` | ui-widget-developer | Build MCP servers for Copilot Chat using the OpenAI Apps SDK or MCP Apps SDK widget rendering support (any language). Use this skill when: - Creating… | devops, llm, mcp, microsoft, react, writing |
 
-## Dremaus ops skills (71)
+## Dremaus ops skills (94)
 
 > Operational skills distilled from real Claude Code sessions: home server and Cloudflare edge, git/CI gates, agent orchestration, Windows dev pitfalls, web apps, reports, edge IoT, debugging and privacy. Each skill ships evals and tested helper scripts.
 
@@ -1966,6 +1966,20 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `dremaus-ops/debugging/ground-truth-visual-verification` | ground-truth-visual-verification | Before concluding that a rendering, UI or graphics fix works, verify the visible output (frame dumps, screenshots) instead of internal counters such … | ci, cloud, data, design, dremaus, git |
 | `dremaus-ops/debugging/hypothesis-ledger-debugging` | hypothesis-ledger-debugging | Track debugging hypotheses with their status (open, supported, refuted), the evidence for each and the run that decided it, so the team does not circ… | ci, dremaus, git, homelab, iot, llm |
 | `dremaus-ops/debugging/memory-budget-attribution` | memory-budget-attribution | Decide whether out-of-memory, device removal or slowdowns are caused by a leak in your component or by the workload exceeding the machine, by measuri… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/edge-iot/busybox-command-compat` | busybox-command-compat | Write shell commands for embedded Linux devices with BusyBox (controllers, routers, gateways) where GNU flags are missing or behave differently: head… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/edge-iot/connection-flap-hysteresis` | connection-flap-hysteresis | Stop UI and alerts from flapping between online and offline when a link has short drops: require N consecutive failures to go offline and M successes… | ci, dremaus, git, go, homelab, iot |
+| `dremaus-ops/edge-iot/device-config-validate-before-restart` | device-config-validate-before-restart | Change per-device configuration files (YAML point maps, unit files) on a server safely: validate against the schema first, back up with a date suffix… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/edge-iot/edge-agent-rollout-automation` | edge-agent-rollout-automation | Replace manual per-device steps (installing an agent, opening a tunnel, registering keys) with an automated, idempotent enrolment flow that a non-tec… | ci, dremaus, git, homelab, iot, llm |
+| `dremaus-ops/edge-iot/modbus-address-verification` | modbus-address-verification | Map documentation addresses (00001, 10001, 30001, 40001 notation, PLC memory maps) to protocol addresses and function codes correctly, and verify wit… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/edge-iot/on-site-signal-correlation` | on-site-signal-correlation | Identify which network address, register or message belongs to which physical device by having someone on site toggle devices one by one while you re… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/edge-iot/post-deploy-health-recheck` | post-deploy-health-recheck | Check service health after a deploy without false alarms from the restart window: poll every endpoint with backoff until a settle time, then verify r… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/edge-iot/readonly-device-inventory` | readonly-device-inventory | Inventory a production device (PLC, embedded Linux controller, gateway) remotely without changing anything: open ports, services, firmware, interface… | ci, dremaus, git, homelab, iot, legal |
+| `dremaus-ops/edge-iot/reverse-tunnel-relay-edge` | reverse-tunnel-relay-edge | Connect devices behind NAT to a cloud relay with reverse SSH tunnels that are restricted per device (only listed ports, no shell), pinned host keys, … | ci, cloud, dremaus, git, homelab, iot |
+| `dremaus-ops/edge-iot/role-scope-regression-check` | role-scope-regression-check | Test that owners, managers and guests see exactly the sites/devices their role grants, after any auth or key change, with a scope matrix test. Use wh… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/edge-iot/subnet-route-collision-check` | subnet-route-collision-check | Detect overlapping LAN subnets, VPN subnet routes and container networks before adding a site to a VPN or relay (many sites use the same 192.168.x.0/… | ci, docker, dremaus, git, homelab, iot |
+| `dremaus-ops/edge-iot/telemetry-freshness-by-quality` | telemetry-freshness-by-quality | Measure whether telemetry is really live by the age of the newest good-quality value per point, not by gateway reachability or the newest timestamp o… | ci, data, dremaus, git, homelab, iot |
+| `dremaus-ops/edge-iot/time-boxed-control-enable` | time-boxed-control-enable | Design remote control features for physical equipment so control is off by default, enabled per device by an authorised owner for a limited time, res… | ci, design, dremaus, git, homelab, iot |
+| `dremaus-ops/edge-iot/webview-app-update-key-migration` | webview-app-update-key-migration | Make "check for update" and other native features work in a WebView-wrapped mobile app when credentials live in the web part (localStorage) and the w… | ci, dremaus, git, homelab, iot, kotlin |
 | `dremaus-ops/edge-proxy/caddy-config-validate-before-reload` | caddy-config-validate-before-reload | Validate a Caddyfile inside the running container before reloading, with the same mounts and environment, and roll back on failure. Use when editing … | ci, docker, dremaus, git, homelab, iot |
 | `dremaus-ops/edge-proxy/caddy-path-prefix-hosting` | caddy-path-prefix-hosting | Host several sites or language versions under path prefixes (/pl/, /en/, /app/) in Caddy without breaking asset URLs: when to use handle_path (strips… | ci, dremaus, git, homelab, iot, ops |
 | `dremaus-ops/edge-proxy/cloudflare-access-private-apps` | cloudflare-access-private-apps | Put admin or internal web apps behind Cloudflare Access (Zero Trust) and verify the protection from outside, while keeping public sites public. Use w… | ci, cloud, dremaus, git, homelab, iot |
@@ -2009,6 +2023,15 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `dremaus-ops/security-privacy/masked-secret-input` | masked-secret-input | Design steps where a user provides a secret to a script or agent without it entering chat, command lines, history or logs: masked prompts, environmen… | ci, design, dremaus, git, homelab, iot |
 | `dremaus-ops/security-privacy/public-repo-privacy-gate` | public-repo-privacy-gate | Before pushing to a public repository, generalise examples and run an automated privacy gate: secrets, IP addresses outside documentation ranges, per… | ci, data, dremaus, git, homelab, iot |
 | `dremaus-ops/security-privacy/secret-free-diagnostics` | secret-free-diagnostics | Investigate servers, containers and gateways without dumping environment variables, .env files, tokens or keys: use presence checks, hashes, counts a… | ci, docker, dremaus, git, homelab, iot |
+| `dremaus-ops/web-apps/cold-email-legal-gate` | cold-email-legal-gate | Add an explicit legal-basis gate to an outreach or cold-email tool so nothing is sent until the operator confirms the legal basis (consent or another… | ci, dremaus, git, homelab, iot, legal |
+| `dremaus-ops/web-apps/full-page-screenshot-pipeline` | full-page-screenshot-pipeline | Capture full-page and viewport screenshots of web pages for docs or portfolios on a machine without Chrome or Edge, and handle image limits (WebP 163… | browser, ci, data, dremaus, git, homelab |
+| `dremaus-ops/web-apps/perimeter-check-spa-fallback` | perimeter-check-spa-fallback | Check which sensitive paths (/.env, /admin, /api/export, /.git/config) are really exposed on a web app, without being fooled by SPA fallback that ret… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/web-apps/polish-copy-slogan-check` | polish-copy-slogan-check | Find and rewrite generic slogan constructions in Polish marketing copy ("X, nie Y", "nie X, tylko Y", "to nie X - to Y"), repeated facts and contradi… | ci, dremaus, git, homelab, iot, marketing |
+| `dremaus-ops/web-apps/pwa-base-path-build` | pwa-base-path-build | Build and verify a PWA that is served under a sub-path such as /app/: bundler base, manifest scope and start_url, service worker scope and registrati… | ci, dremaus, git, homelab, iot, llm |
+| `dremaus-ops/web-apps/robots-txt-crawl-gate` | robots-txt-crawl-gate | Implement the robots.txt decision for a scraper or lead-enrichment job correctly per RFC 9309: unreachable robots (5xx, network error) means disallow… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/web-apps/service-worker-proxied-path-denylist` | service-worker-proxied-path-denylist | Prevent a PWA service worker navigation fallback from hijacking paths that belong to other backends on the same origin (remote panels, admin UIs, API… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/web-apps/ssrf-ip-guard` | ssrf-ip-guard | Block server-side requests to private, loopback, link-local and metadata addresses after DNS resolution, including IPv4-mapped IPv6 addresses, redire… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/web-apps/website-verify-script` | website-verify-script | Write a small, deterministic verification script for a site: status codes, redirects, required text, absent text, headers and sitemap counts, with re… | ci, dremaus, git, homelab, iot, ops |
 | `dremaus-ops/windows-dev/eol-rewrite-guard` | eol-rewrite-guard | Detect and undo commits where files changed only by line endings (CRLF/LF), which create huge diffs and conflicts, typically after changing core.auto… | ci, dremaus, git, homelab, iot, ops |
 | `dremaus-ops/windows-dev/git-bash-path-translation` | git-bash-path-translation | Avoid broken paths when Git Bash, native Windows Node/Python and PowerShell share work: /c/... and /tmp inside code, MSYS converting arguments that s… | ci, dremaus, git, homelab, iot, ops |
 | `dremaus-ops/windows-dev/heredoc-escape-corruption` | heredoc-escape-corruption | Stop backslashes, \r, \b, \t and quotes from being mangled when code is written through bash heredocs, python -c, sed or PowerShell strings, and dete… | ci, dremaus, git, homelab, iot, ops |

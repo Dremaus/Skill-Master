@@ -1,0 +1,22 @@
+{
+  "skill": "busybox-command-compat",
+  "should_trigger": [
+    "head -1 gives invalid option on the controller shell.",
+    "Write a script to restart the tunnel on an embedded device that only has BusyBox sh."
+  ],
+  "should_not_trigger": [
+    "Write a bash script with associative arrays for Ubuntu.",
+    "Explain Linux kernel modules."
+  ],
+  "tasks": [
+    {
+      "prompt": "Convert this Ubuntu snippet for a BusyBox device: `head -1 log; pkill -f \"ssh -N -R\"; [[ -e /dev/tcp/host/22 ]]`.",
+      "checklist": [
+        "Uses head -n 1",
+        "Avoids pkill option parsing issue with a bracket pattern or PID lookup",
+        "Replaces /dev/tcp with nc -z",
+        "Writes POSIX sh without bash-only syntax"
+      ]
+    }
+  ]
+}

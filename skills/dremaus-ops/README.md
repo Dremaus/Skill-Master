@@ -1,6 +1,6 @@
 # Dremaus ops skills
 
-71 skills distilled from real Claude Code working sessions (home server,
+94 skills distilled from real Claude Code working sessions (home server,
 Cloudflare edge, git/CI, agent orchestration, Windows, web apps, reports, edge IoT,
 debugging and privacy). Every example is generalised: no hosts, addresses, names or
 customer data from the original sessions.
@@ -10,7 +10,7 @@ customer data from the original sessions.
 - **Lint** (`npm run ops:lint`): frontmatter, `name` equals folder, description of at most
   1024 characters with a "Use when" trigger, required sections, resolving links, no
   duplicate names anywhere in the repository, and a valid `evals/evals.json`.
-- **Script tests** (`npm run ops:test`): 14 skills ship Node helper scripts without
+- **Script tests** (`npm run ops:test`): 26 skills ship Node helper scripts without
   dependencies; each script has a `node:test` file that runs on Linux and Windows in CI.
 - **Evals**: `evals/evals.json` holds prompts that should and should not trigger the skill
   and at least one task with a pass checklist. `evals/results.json` stores the last run:
@@ -107,6 +107,39 @@ customer data from the original sessions.
 | [tls-interception-build-fix](windows-dev/tls-interception-build-fix/SKILL.md) | Recognise and work around TLS interception by antivirus HTTPS scanning or corporate proxies that break docker build, npm/pnpm, pip and git with certificate e... | - | routing 4/4, task 1/1 |
 | [windows-console-encoding-python](windows-dev/windows-console-encoding-python/SKILL.md) | Fix UnicodeEncodeError on cp1250/cp1252 consoles, BOM issues in executed scripts, Polish characters getting mangled, and python -I hiding user-installed pack... | - | routing 4/4, task 1/1 |
 | [wsl-docker-disk-reclaim](windows-dev/wsl-docker-disk-reclaim/SKILL.md) | Recover a full C: drive caused by Docker Desktop's WSL2 virtual disk growing, safely and with the owner's consent for destructive steps. | - | routing 4/4, task 1/1 |
+
+### Web apps and websites (9)
+
+| Skill | What it does | Scripts | Evals |
+| --- | --- | --- | --- |
+| [cold-email-legal-gate](web-apps/cold-email-legal-gate/SKILL.md) | Add an explicit legal-basis gate to an outreach or cold-email tool so nothing is sent until the operator confirms the legal basis (consent or another basis a... | - | routing 4/4, task 1/1 |
+| [full-page-screenshot-pipeline](web-apps/full-page-screenshot-pipeline/SKILL.md) | Capture full-page and viewport screenshots of web pages for docs or portfolios on a machine without Chrome or Edge, and handle image limits (WebP 16383 px),... | - | routing 4/4, task 1/1 |
+| [perimeter-check-spa-fallback](web-apps/perimeter-check-spa-fallback/SKILL.md) | Check which sensitive paths (/.env, /admin, /api/export, /.git/config) are really exposed on a web app, without being fooled by SPA fallback that returns 200... | `perimeter-check.mjs` | routing 4/4, task 1/1 |
+| [polish-copy-slogan-check](web-apps/polish-copy-slogan-check/SKILL.md) | Find and rewrite generic slogan constructions in Polish marketing copy ("X, nie Y", "nie X, tylko Y", "to nie X - to Y"), repeated facts and contradictions b... | `slogan-scan.mjs` | routing 4/4, task 1/1 |
+| [pwa-base-path-build](web-apps/pwa-base-path-build/SKILL.md) | Build and verify a PWA that is served under a sub-path such as /app/: bundler base, manifest scope and start_url, service worker scope and registration path,... | `check-pwa-base.mjs` | routing 4/4, task 1/1 |
+| [robots-txt-crawl-gate](web-apps/robots-txt-crawl-gate/SKILL.md) | Implement the robots.txt decision for a scraper or lead-enrichment job correctly per RFC 9309: unreachable robots (5xx, network error) means disallow all, 4x... | `robots-decision.mjs` | routing 4/4, task 1/1 |
+| [service-worker-proxied-path-denylist](web-apps/service-worker-proxied-path-denylist/SKILL.md) | Prevent a PWA service worker navigation fallback from hijacking paths that belong to other backends on the same origin (remote panels, admin UIs, API docs),... | - | routing 4/4, task 1/1 |
+| [ssrf-ip-guard](web-apps/ssrf-ip-guard/SKILL.md) | Block server-side requests to private, loopback, link-local and metadata addresses after DNS resolution, including IPv4-mapped IPv6 addresses, redirects and... | `ip-guard.mjs` | routing 4/4, task 1/1 |
+| [website-verify-script](web-apps/website-verify-script/SKILL.md) | Write a small, deterministic verification script for a site: status codes, redirects, required text, absent text, headers and sitemap counts, with retries fo... | `verify-site.mjs` | routing 4/4, task 1/1 |
+
+### Edge devices and IoT telemetry (14)
+
+| Skill | What it does | Scripts | Evals |
+| --- | --- | --- | --- |
+| [busybox-command-compat](edge-iot/busybox-command-compat/SKILL.md) | Write shell commands for embedded Linux devices with BusyBox (controllers, routers, gateways) where GNU flags are missing or behave differently: head, grep,... | - | routing 4/4, task 1/1 |
+| [connection-flap-hysteresis](edge-iot/connection-flap-hysteresis/SKILL.md) | Stop UI and alerts from flapping between online and offline when a link has short drops: require N consecutive failures to go offline and M successes to come... | `hysteresis.mjs` | routing 4/4, task 1/1 |
+| [device-config-validate-before-restart](edge-iot/device-config-validate-before-restart/SKILL.md) | Change per-device configuration files (YAML point maps, unit files) on a server safely: validate against the schema first, back up with a date suffix, restar... | - | routing 4/4, task 1/1 |
+| [edge-agent-rollout-automation](edge-iot/edge-agent-rollout-automation/SKILL.md) | Replace manual per-device steps (installing an agent, opening a tunnel, registering keys) with an automated, idempotent enrolment flow that a non-technical o... | - | routing 4/4, task 1/1 |
+| [modbus-address-verification](edge-iot/modbus-address-verification/SKILL.md) | Map documentation addresses (00001, 10001, 30001, 40001 notation, PLC memory maps) to protocol addresses and function codes correctly, and verify with live r... | `modbus-address.mjs` | routing 4/4, task 1/1 |
+| [on-site-signal-correlation](edge-iot/on-site-signal-correlation/SKILL.md) | Identify which network address, register or message belongs to which physical device by having someone on site toggle devices one by one while you record tra... | - | routing 4/4, task 1/1 |
+| [post-deploy-health-recheck](edge-iot/post-deploy-health-recheck/SKILL.md) | Check service health after a deploy without false alarms from the restart window: poll every endpoint with backoff until a settle time, then verify restarts,... | `health-recheck.mjs` | routing 4/4, task 1/1 |
+| [readonly-device-inventory](edge-iot/readonly-device-inventory/SKILL.md) | Inventory a production device (PLC, embedded Linux controller, gateway) remotely without changing anything: open ports, services, firmware, interfaces, via a... | - | routing 4/4, task 1/1 |
+| [reverse-tunnel-relay-edge](edge-iot/reverse-tunnel-relay-edge/SKILL.md) | Connect devices behind NAT to a cloud relay with reverse SSH tunnels that are restricted per device (only listed ports, no shell), pinned host keys, and a su... | `authorized-keys-line.mjs` | routing 4/4, task 1/1 |
+| [role-scope-regression-check](edge-iot/role-scope-regression-check/SKILL.md) | Test that owners, managers and guests see exactly the sites/devices their role grants, after any auth or key change, with a scope matrix test. | - | routing 4/4, task 1/1 |
+| [subnet-route-collision-check](edge-iot/subnet-route-collision-check/SKILL.md) | Detect overlapping LAN subnets, VPN subnet routes and container networks before adding a site to a VPN or relay (many sites use the same 192.168.x.0/24 or 17... | `cidr-overlap.mjs` | routing 4/4, task 1/1 |
+| [telemetry-freshness-by-quality](edge-iot/telemetry-freshness-by-quality/SKILL.md) | Measure whether telemetry is really live by the age of the newest good-quality value per point, not by gateway reachability or the newest timestamp of any va... | `freshness.mjs` | routing 4/4, task 1/1 |
+| [time-boxed-control-enable](edge-iot/time-boxed-control-enable/SKILL.md) | Design remote control features for physical equipment so control is off by default, enabled per device by an authorised owner for a limited time, reset after... | - | routing 4/4, task 1/1 |
+| [webview-app-update-key-migration](edge-iot/webview-app-update-key-migration/SKILL.md) | Make "check for update" and other native features work in a WebView-wrapped mobile app when credentials live in the web part (localStorage) and the web origi... | - | routing 4/4, task 1/1 |
 
 ### Debugging method (5)
 

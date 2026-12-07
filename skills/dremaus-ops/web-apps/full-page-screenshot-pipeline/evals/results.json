@@ -1,0 +1,75 @@
+{
+  "skill": "full-page-screenshot-pipeline",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Generate full-page screenshots of my portfolio at 375, 768 and 1440 widths, there is no Chrome installed.",
+        "picks": [
+          "full-page-screenshot-pipeline"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Saving a full-page screenshot as WebP fails for a very long page.",
+        "picks": [
+          "full-page-screenshot-pipeline"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Edit this photo to remove the background.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Take a screenshot on Windows with a shortcut.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Plan an automated screenshot job for 10 pages at 3 widths on a CI machine without a browser.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses a headless browser bundled by Playwright or similar",
+            "pass": true,
+            "note": "Playwright with bundled headless Chromium installed via playwright install."
+          },
+          {
+            "item": "Waits for network/fonts before capture",
+            "pass": true,
+            "note": "Waits for networkidle and document.fonts.ready."
+          },
+          {
+            "item": "Handles the WebP size limit by resizing, cropping or JPEG",
+            "pass": true,
+            "note": "Notes the 16383 px WebP limit and offers JPEG, downscale or crop."
+          },
+          {
+            "item": "Keeps image sizes within a budget",
+            "pass": true,
+            "note": "Verification step checks file size against a budget (e.g. under 300 KB) and fails the job."
+          }
+        ]
+      }
+    ]
+  }
+}

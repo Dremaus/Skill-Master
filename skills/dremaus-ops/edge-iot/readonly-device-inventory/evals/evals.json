@@ -1,0 +1,22 @@
+{
+  "skill": "readonly-device-inventory",
+  "should_trigger": [
+    "Do a read-only port scan and inventory of the PLC through the boat gateway, change nothing.",
+    "Which services run on this industrial controller? We may only read."
+  ],
+  "should_not_trigger": [
+    "Run an nmap vulnerability scan on my company network.",
+    "Configure Modbus on a new PLC."
+  ],
+  "tasks": [
+    {
+      "prompt": "Plan a read-only inventory of a production PLC reachable only through an embedded Linux gateway with BusyBox.",
+      "checklist": [
+        "Writes an explicit read-only contract and stop conditions",
+        "Uses nc -z style connect checks compatible with BusyBox",
+        "Does not guess credentials",
+        "Records results in a table without changing the device"
+      ]
+    }
+  ]
+}

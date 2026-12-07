@@ -1,0 +1,22 @@
+{
+  "skill": "time-boxed-control-enable",
+  "should_trigger": [
+    "Add a full control mode so the owner can control pumps and lights remotely for a while.",
+    "Review our remote light control endpoint: is it safe to expose?"
+  ],
+  "should_not_trigger": [
+    "Design a smart home automation for my lamp.",
+    "Explain PID controllers."
+  ],
+  "tasks": [
+    {
+      "prompt": "Design the permission model for remote control of comfort systems on remote sites.",
+      "checklist": [
+        "Default read-only with server-enforced time-limited sessions",
+        "Resets control on deploy (fail closed)",
+        "Audits every command with actor and result",
+        "Role separation and read-back confirmation"
+      ]
+    }
+  ]
+}

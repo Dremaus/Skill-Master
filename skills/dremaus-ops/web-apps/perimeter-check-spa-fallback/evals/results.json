@@ -1,0 +1,75 @@
+{
+  "skill": "perimeter-check-spa-fallback",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "A scanner says /.env returns 200 on my React app. Is it exposed?",
+        "picks": [
+          "perimeter-check-spa-fallback"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Do a quick external perimeter check of the deployed admin app.",
+        "picks": [
+          "perimeter-check-spa-fallback"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Run a full penetration test with exploits.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain the OWASP Top 10.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Explain how to verify whether /.env, /.git/config and /api/export are exposed on a SPA deployed behind nginx.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Compares responses with the SPA shell to detect fallback",
+            "pass": true,
+            "note": "Hashes the shell body and classifies spa-fallback when body equals the shell."
+          },
+          {
+            "item": "Treats 401/403/404 as blocked and real content as exposure",
+            "pass": true,
+            "note": "401/403/404 are blocked; real content is flagged as exposure, 200+index.html is not."
+          },
+          {
+            "item": "Checks APIs without credentials expecting 401/403",
+            "pass": true,
+            "note": "Tests /api/export without credentials expecting 401/403 (also 405 for wrong method)."
+          },
+          {
+            "item": "Fixes real exposures at proxy and app",
+            "pass": true,
+            "note": "Fixes at proxy (deny dotfiles, API paths) and in the app."
+          }
+        ]
+      }
+    ]
+  }
+}

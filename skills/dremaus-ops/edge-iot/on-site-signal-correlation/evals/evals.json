@@ -1,0 +1,22 @@
+{
+  "skill": "on-site-signal-correlation",
+  "should_trigger": [
+    "Jestem na jednostce, po kolei będę włączać systemy - przygotuj listę i słuchaj, co się zmienia.",
+    "Help me find which IP belongs to which touch panel on the boat network."
+  ],
+  "should_not_trigger": [
+    "Draw the network diagram for my office.",
+    "Explain ARP."
+  ],
+  "tasks": [
+    {
+      "prompt": "Plan an on-site session to map 8 light circuits to unknown network messages.",
+      "checklist": [
+        "Starts recording before actions",
+        "One action at a time with timestamps and pauses",
+        "Confirms each mapping by repetition",
+        "Records mapping table with evidence"
+      ]
+    }
+  ]
+}

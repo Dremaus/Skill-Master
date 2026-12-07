@@ -1,0 +1,22 @@
+{
+  "skill": "website-verify-script",
+  "should_trigger": [
+    "Write a script that verifies my site after deploy: status codes, redirects and headline text.",
+    "Our site check sometimes fails with connection refused right after starting the server."
+  ],
+  "should_not_trigger": [
+    "Do a full accessibility audit of my site.",
+    "Write a Playwright end-to-end test for checkout."
+  ],
+  "tasks": [
+    {
+      "prompt": "Create a verification approach for a static site with redirects from / to /pl/, a robots.txt and a sitemap.",
+      "checklist": [
+        "Defines expectations per path including status and redirect location",
+        "Asserts content markers and absent text",
+        "Handles server start/cold start with bounded retries",
+        "Avoids timing-dependent checks like lazy images"
+      ]
+    }
+  ]
+}

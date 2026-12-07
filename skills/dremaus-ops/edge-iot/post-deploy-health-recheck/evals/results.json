@@ -1,0 +1,75 @@
+{
+  "skill": "post-deploy-health-recheck",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "The deploy workflow says 502 for three gateways right after restart, did the deploy fail?",
+        "picks": [
+          "post-deploy-health-recheck"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Sprawdź, czy wdrożenie się skończyło i wszystko działa.",
+        "picks": [
+          "post-deploy-health-recheck"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Set up Prometheus alerting rules.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "What does HTTP 502 mean?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Write the verification step after restarting 8 gateway containers.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Polls with a settle window and interval instead of one immediate check",
+            "pass": true,
+            "note": "Polls with 90 s settle window and 5 s interval."
+          },
+          {
+            "item": "Checks restart counts and recent fatal logs",
+            "pass": true,
+            "note": "Checks RestartCount and greps recent logs for fatal errors."
+          },
+          {
+            "item": "Confirms deployed version",
+            "pass": true,
+            "note": "Compares image digest or version endpoint."
+          },
+          {
+            "item": "Reports per service",
+            "pass": true,
+            "note": "Per-gateway report table."
+          }
+        ]
+      }
+    ]
+  }
+}

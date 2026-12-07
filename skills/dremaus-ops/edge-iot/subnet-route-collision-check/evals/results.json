@@ -1,0 +1,75 @@
+{
+  "skill": "subnet-route-collision-check",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Tailscale shows the subnet route held by the old offline node, the new device cannot reach the LAN.",
+        "picks": [
+          "subnet-route-collision-check"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Before adding the next boat to the VPN, check if its subnet collides with the others.",
+        "picks": [
+          "subnet-route-collision-check"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain BGP for beginners.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Calculate how many hosts fit in a /24.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Three remote sites all use the same /24 LAN and must be reachable from one relay. Plan the routing and check.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Lists all networks including container bridges",
+            "pass": true,
+            "note": "Lists site LANs, VPN range, Docker bridges."
+          },
+          {
+            "item": "Detects overlaps mechanically",
+            "pass": true,
+            "note": "Uses cidr-overlap checker."
+          },
+          {
+            "item": "Proposes per-site NAT or gateway-based access instead of duplicate routes",
+            "pass": true,
+            "note": "Gateway access or per-site 1:1 NAT."
+          },
+          {
+            "item": "Cleans stale routes from offline nodes",
+            "pass": true,
+            "note": "Removes stale routes of offline nodes."
+          }
+        ]
+      }
+    ]
+  }
+}

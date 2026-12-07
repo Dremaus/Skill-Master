@@ -1,0 +1,75 @@
+{
+  "skill": "polish-copy-slogan-check",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Ta strona brzmi jak wygenerowana przez AI, popraw teksty i usuń slogany.",
+        "picks": [
+          "polish-copy-slogan-check"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Review my Polish landing page copy for repeated claims and slogan-like sentences.",
+        "picks": [
+          "polish-copy-slogan-check"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a slogan for my bakery.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Translate my English landing page into Polish.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Review a Polish product page that contains \"To nie jest kolejny CRM, to narzędzie dla serwisantów\" and repeats the offline feature in three sections.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Flags the contrast slogan and rewrites it as a concrete statement",
+            "pass": true,
+            "note": "Flags the 'to nie X, to Y' slogan and gives a concrete Polish rewrite."
+          },
+          {
+            "item": "Deduplicates the repeated fact",
+            "pass": true,
+            "note": "Keeps full offline description in one place and shortens elsewhere."
+          },
+          {
+            "item": "Checks consistency between sections",
+            "pass": true,
+            "note": "Has a consistency step checking offline/sync facts across sections."
+          },
+          {
+            "item": "Keeps honest product limits",
+            "pass": true,
+            "note": "Rewrite keeps an honest limit and warns against removing honest limits."
+          }
+        ]
+      }
+    ]
+  }
+}

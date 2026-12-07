@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T22:43:19.869Z",
+  "generatedAt": "2026-12-07T22:43:32.513Z",
   "catalogVersion": 1,
-  "totalSkills": 2181,
+  "totalSkills": 2204,
   "totalSources": 25,
   "activeSources": 25,
-  "vendoredSkills": 462,
+  "vendoredSkills": 485,
   "remoteSkills": 1719,
-  "totalBytes": 199430957,
-  "withScripts": 469,
+  "totalBytes": 199593758,
+  "withScripts": 481,
   "withReferences": 858,
   "duplicateSkills": 183,
   "bySource": [
@@ -49,7 +49,7 @@
     {
       "id": "dremaus-ops",
       "name": "Dremaus ops skills",
-      "count": 71,
+      "count": 94,
       "license": "MIT",
       "vendored": true
     },
@@ -209,7 +209,7 @@
     },
     {
       "tag": "data",
-      "count": 378
+      "count": 380
     },
     {
       "tag": "ecc",
@@ -221,15 +221,15 @@
     },
     {
       "tag": "llm",
-      "count": 293
+      "count": 295
     },
     {
       "tag": "orchestration",
-      "count": 282
+      "count": 283
     },
     {
       "tag": "cloud",
-      "count": 256
+      "count": 257
     },
     {
       "tag": "knowledge-work",
@@ -240,16 +240,16 @@
       "count": 234
     },
     {
+      "tag": "writing",
+      "count": 216
+    },
+    {
       "tag": "gpu",
       "count": 214
     },
     {
-      "tag": "writing",
-      "count": 211
-    },
-    {
       "tag": "design",
-      "count": 204
+      "count": 205
     },
     {
       "tag": "microsoft",
@@ -257,15 +257,15 @@
     },
     {
       "tag": "testing",
-      "count": 186
+      "count": 189
     },
     {
       "tag": "security",
-      "count": 161
+      "count": 163
     },
     {
       "tag": "sales",
-      "count": 157
+      "count": 159
     },
     {
       "tag": "devops",
@@ -273,11 +273,11 @@
     },
     {
       "tag": "dremaus",
-      "count": 125
+      "count": 148
     },
     {
       "tag": "docker",
-      "count": 115
+      "count": 116
     },
     {
       "tag": "performance",
@@ -288,60 +288,60 @@
       "count": 110
     },
     {
+      "tag": "iot",
+      "count": 103
+    },
+    {
+      "tag": "ci",
+      "count": 94
+    },
+    {
+      "tag": "git",
+      "count": 94
+    },
+    {
+      "tag": "homelab",
+      "count": 94
+    },
+    {
+      "tag": "ops",
+      "count": 94
+    },
+    {
+      "tag": "privacy",
+      "count": 94
+    },
+    {
+      "tag": "reports",
+      "count": 94
+    },
+    {
+      "tag": "windows",
+      "count": 94
+    },
+    {
+      "tag": "legal",
+      "count": 83
+    },
+    {
       "tag": "mcp",
       "count": 82
     },
     {
-      "tag": "legal",
-      "count": 81
-    },
-    {
-      "tag": "iot",
-      "count": 80
-    },
-    {
       "tag": "product",
-      "count": 80
+      "count": 81
     },
     {
       "tag": "architecture",
       "count": 77
     },
     {
-      "tag": "ci",
-      "count": 71
-    },
-    {
-      "tag": "git",
-      "count": 71
-    },
-    {
-      "tag": "homelab",
-      "count": 71
-    },
-    {
-      "tag": "ops",
-      "count": 71
-    },
-    {
-      "tag": "privacy",
-      "count": 71
-    },
-    {
-      "tag": "reports",
-      "count": 71
-    },
-    {
-      "tag": "windows",
-      "count": 71
-    },
-    {
       "tag": "mobile",
-      "count": 69
+      "count": 71
     },
     {
       "tag": "browser",
-      "count": 65
+      "count": 66
     },
     {
       "tag": "react",
@@ -361,7 +361,7 @@
     },
     {
       "tag": "swift",
-      "count": 52
+      "count": 53
     },
     {
       "tag": "database",
@@ -377,7 +377,7 @@
     },
     {
       "tag": "marketing",
-      "count": 42
+      "count": 43
     },
     {
       "tag": "frontend",

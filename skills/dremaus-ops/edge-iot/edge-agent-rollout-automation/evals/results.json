@@ -1,0 +1,75 @@
+{
+  "skill": "edge-agent-rollout-automation",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Rescan works on two devices but fails on the third, make enrolment reliable.",
+        "picks": [
+          "edge-agent-rollout-automation"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "To wymaga robienia ręcznie dla każdej jednostki, trzeba to zautomatyzować!",
+        "picks": [
+          "edge-agent-rollout-automation"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain MDM for company phones.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Write an Ansible playbook for web servers.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Design an enrolment flow replacing manual per-device tunnel setup for a fleet of field gateways.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Makes device steps idempotent and resumable",
+            "pass": true,
+            "note": "Idempotent versioned script that does only missing steps and resumes on rerun."
+          },
+          {
+            "item": "Uses scoped, expiring enrolment tokens and server-side authorisation",
+            "pass": true,
+            "note": "Single-use expiring token and server authorises only signed requests."
+          },
+          {
+            "item": "Shows per-device status",
+            "pass": true,
+            "note": "Per-device status view with stages."
+          },
+          {
+            "item": "Pilots on one device with a manual fallback",
+            "pass": true,
+            "note": "Pilot on one device first and keeps a manual fallback."
+          }
+        ]
+      }
+    ]
+  }
+}

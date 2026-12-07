@@ -1,0 +1,75 @@
+{
+  "skill": "device-config-validate-before-restart",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Deploy the updated vessel YAML to the VPS and restart only that gateway.",
+        "picks": [
+          "device-config-validate-before-restart"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "After my config change the gateway container is in a restart loop.",
+        "picks": [
+          "device-config-validate-before-restart"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a YAML parser.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain Kubernetes ConfigMaps.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Describe how to roll out a changed device YAML to one gateway on a production server.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Validates against the schema before deploy",
+            "pass": true,
+            "note": "Validates with the project validator before deploy."
+          },
+          {
+            "item": "Backs up with a dated suffix",
+            "pass": true,
+            "note": "Backup with .bak-$(date +%F) suffix."
+          },
+          {
+            "item": "Restarts only the affected unit and watches for crash loops",
+            "pass": true,
+            "note": "Restarts only that gateway unit and watches restart count and logs."
+          },
+          {
+            "item": "Restores the backup on failure",
+            "pass": true,
+            "note": "Restores the backup on crash loop."
+          }
+        ]
+      }
+    ]
+  }
+}

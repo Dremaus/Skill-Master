@@ -1,0 +1,75 @@
+{
+  "skill": "pwa-base-path-build",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Deploy the PWA under a sub-path and make sure install and offline still work.",
+        "picks": [
+          "pwa-base-path-build"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "My Vite PWA works at the root but under /app/ the service worker never activates.",
+        "picks": [
+          "pwa-base-path-build"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "What is a progressive web app?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Build a React Native app for iOS.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A PWA built with Vite must be served at https://example.com/app/. List the configuration and checks.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Sets the bundler base to /app/",
+            "pass": true,
+            "note": "base: '/app/' in Vite config."
+          },
+          {
+            "item": "Sets manifest start_url and scope to /app/",
+            "pass": true,
+            "note": "Manifest start_url and scope set to /app/."
+          },
+          {
+            "item": "Registers the service worker with scope /app/",
+            "pass": true,
+            "note": "Registers sw with scope /app/."
+          },
+          {
+            "item": "Verifies the build output and tests install/offline on the deployed URL",
+            "pass": true,
+            "note": "Checker script on dist plus DevTools install, worker scope and offline reload on the deployed URL."
+          }
+        ]
+      }
+    ]
+  }
+}

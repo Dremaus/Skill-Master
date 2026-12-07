@@ -1,0 +1,75 @@
+{
+  "skill": "cold-email-legal-gate",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Our lead outreach app sends cold emails. Add something so it cannot send without a legal basis.",
+        "picks": [
+          "cold-email-legal-gate"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Review the email sending feature of this CRM for legal risk controls.",
+        "picks": [
+          "cold-email-legal-gate"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "How do I set up SPF and DKIM?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Write a cold email to a potential client.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Add a legal-basis safeguard to an outreach tool that sends e-mails to scraped leads.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Adds a default-off flag that blocks sending",
+            "pass": true,
+            "note": "Flag defaults to false and send path throws/refuses when unset."
+          },
+          {
+            "item": "Surfaces the blocked state to the operator",
+            "pass": true,
+            "note": "Startup warning and UI banner show sending is blocked."
+          },
+          {
+            "item": "Enforces unsubscribe/suppression",
+            "pass": true,
+            "note": "Unsubscribe link/header, public endpoint, and suppression check before every send."
+          },
+          {
+            "item": "Leaves the legal decision to the owner and does not claim compliance",
+            "pass": true,
+            "note": "States legal decision belongs to owner and lawyer and not to claim compliance."
+          }
+        ]
+      }
+    ]
+  }
+}

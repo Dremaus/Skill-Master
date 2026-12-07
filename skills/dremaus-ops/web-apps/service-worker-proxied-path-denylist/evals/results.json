@@ -1,0 +1,75 @@
+{
+  "skill": "service-worker-proxied-path-denylist",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Clicking the /aircon link in my PWA opens the app home instead of the proxied panel.",
+        "picks": [
+          "service-worker-proxied-path-denylist"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "We added a reverse-proxied admin tool on the same domain as the PWA, how do I keep the service worker out of it?",
+        "picks": [
+          "service-worker-proxied-path-denylist"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a service worker for caching images only.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do push notifications work in a PWA?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A PWA with Workbox navigation fallback breaks a proxied /panel/ path on the same origin. Fix it.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Adds /panel/ to navigateFallbackDenylist",
+            "pass": true,
+            "note": "Adds /^\\/panel(\\/|$)/ to navigateFallbackDenylist."
+          },
+          {
+            "item": "Ensures the updated worker reaches clients (version bump/reload)",
+            "pass": true,
+            "note": "Bumps SW version/cache id and has users reload so the new worker activates."
+          },
+          {
+            "item": "Tests with an active worker",
+            "pass": true,
+            "note": "Tests with the worker active, not a fresh profile."
+          },
+          {
+            "item": "Keeps app deep links working offline",
+            "pass": true,
+            "note": "Keeps app deep links out of the denylist and verifies they load offline."
+          }
+        ]
+      }
+    ]
+  }
+}

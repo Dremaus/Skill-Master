@@ -1,0 +1,75 @@
+{
+  "skill": "time-boxed-control-enable",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Review our remote light control endpoint: is it safe to expose?",
+        "picks": [
+          "time-boxed-control-enable"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Add a full control mode so the owner can control pumps and lights remotely for a while.",
+        "picks": [
+          "time-boxed-control-enable"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Design a smart home automation for my lamp.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain PID controllers.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Design the permission model for remote control of comfort systems on remote sites.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Default read-only with server-enforced time-limited sessions",
+            "pass": true,
+            "note": "Read-only default, server-enforced expiring sessions."
+          },
+          {
+            "item": "Resets control on deploy (fail closed)",
+            "pass": true,
+            "note": "Sessions cleared on deploy/restart."
+          },
+          {
+            "item": "Audits every command with actor and result",
+            "pass": true,
+            "note": "Audit of actor, value, result."
+          },
+          {
+            "item": "Role separation and read-back confirmation",
+            "pass": true,
+            "note": "Role matrix and read-back confirmation."
+          }
+        ]
+      }
+    ]
+  }
+}

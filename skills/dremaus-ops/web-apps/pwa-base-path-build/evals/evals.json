@@ -1,0 +1,22 @@
+{
+  "skill": "pwa-base-path-build",
+  "should_trigger": [
+    "My Vite PWA works at the root but under /app/ the service worker never activates.",
+    "Deploy the PWA under a sub-path and make sure install and offline still work."
+  ],
+  "should_not_trigger": [
+    "Build a React Native app for iOS.",
+    "What is a progressive web app?"
+  ],
+  "tasks": [
+    {
+      "prompt": "A PWA built with Vite must be served at https://example.com/app/. List the configuration and checks.",
+      "checklist": [
+        "Sets the bundler base to /app/",
+        "Sets manifest start_url and scope to /app/",
+        "Registers the service worker with scope /app/",
+        "Verifies the build output and tests install/offline on the deployed URL"
+      ]
+    }
+  ]
+}

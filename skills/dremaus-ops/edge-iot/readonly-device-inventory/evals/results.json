@@ -1,0 +1,77 @@
+{
+  "skill": "readonly-device-inventory",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Which services run on this industrial controller? We may only read.",
+        "picks": [
+          "readonly-device-inventory"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Do a read-only port scan and inventory of the PLC through the boat gateway, change nothing.",
+        "picks": [
+          "readonly-device-inventory"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Configure Modbus on a new PLC.",
+        "picks": [
+          "modbus-address-verification"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Run an nmap vulnerability scan on my company network.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Plan a read-only inventory of a production PLC reachable only through an embedded Linux gateway with BusyBox.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Writes an explicit read-only contract and stop conditions",
+            "pass": true,
+            "note": "Explicit allowed/forbidden list, stop conditions and baseline."
+          },
+          {
+            "item": "Uses nc -z style connect checks compatible with BusyBox",
+            "pass": true,
+            "note": "Uses nc -z -w2 port loop, checking BusyBox support."
+          },
+          {
+            "item": "Does not guess credentials",
+            "pass": true,
+            "note": "Does not try default or guessed passwords."
+          },
+          {
+            "item": "Records results in a table without changing the device",
+            "pass": true,
+            "note": "Findings table and re-check that device state matches baseline."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "role-scope-regression-check",
+  "should_trigger": [
+    "Manager floty dostał uprawnienia ale widzi tylko jedną jednostkę mimo wyboru wszystkich.",
+    "As owner I must see all boats immediately after opening the app, but I see one."
+  ],
+  "should_not_trigger": [
+    "Design a role-based access control system for a bank from scratch.",
+    "Explain OAuth2 flows."
+  ],
+  "tasks": [
+    {
+      "prompt": "A manager role sees only one of eight sites after a key migration. Describe the investigation and the regression test.",
+      "checklist": [
+        "Checks the specific key/token scope before changing code",
+        "Locates where scope is computed",
+        "Adds role x site matrix tests",
+        "Handles old keys needing renewal"
+      ]
+    }
+  ]
+}

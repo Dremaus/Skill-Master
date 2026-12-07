@@ -1,0 +1,22 @@
+{
+  "skill": "post-deploy-health-recheck",
+  "should_trigger": [
+    "The deploy workflow says 502 for three gateways right after restart, did the deploy fail?",
+    "Sprawdź, czy wdrożenie się skończyło i wszystko działa."
+  ],
+  "should_not_trigger": [
+    "Set up Prometheus alerting rules.",
+    "What does HTTP 502 mean?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Write the verification step after restarting 8 gateway containers.",
+      "checklist": [
+        "Polls with a settle window and interval instead of one immediate check",
+        "Checks restart counts and recent fatal logs",
+        "Confirms deployed version",
+        "Reports per service"
+      ]
+    }
+  ]
+}

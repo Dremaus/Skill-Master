@@ -1,0 +1,75 @@
+{
+  "skill": "on-site-signal-correlation",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Jestem na jednostce, po kolei będę włączać systemy - przygotuj listę i słuchaj, co się zmienia.",
+        "picks": [
+          "on-site-signal-correlation"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Help me find which IP belongs to which touch panel on the boat network.",
+        "picks": [
+          "on-site-signal-correlation"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain ARP.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Draw the network diagram for my office.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Plan an on-site session to map 8 light circuits to unknown network messages.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Starts recording before actions",
+            "pass": true,
+            "note": "Capture started first with quiet baseline before any action."
+          },
+          {
+            "item": "One action at a time with timestamps and pauses",
+            "pass": true,
+            "note": "One circuit at a time, 10 s pauses, timestamps written down."
+          },
+          {
+            "item": "Confirms each mapping by repetition",
+            "pass": true,
+            "note": "Mapping counts only when ON and OFF both confirm, repeating if needed."
+          },
+          {
+            "item": "Records mapping table with evidence",
+            "pass": true,
+            "note": "Result table with ON/OFF evidence per circuit."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "modbus-address-verification",
+  "should_trigger": [
+    "Modbus reads of the PLC outputs always return 0 even when lights are on.",
+    "Convert this register table with 40001-style addresses for our Modbus TCP client."
+  ],
+  "should_not_trigger": [
+    "Explain the OSI model.",
+    "Write a CAN bus driver in C."
+  ],
+  "tasks": [
+    {
+      "prompt": "A manual lists coil 00513 and holding register 40010. Give the function codes and protocol addresses and a verification plan.",
+      "checklist": [
+        "Maps 00513 to FC1 address 512",
+        "Maps 40010 to FC3 address 9",
+        "Verifies by changing physical state and re-reading",
+        "Keeps writes disabled until verified and approved"
+      ]
+    }
+  ]
+}

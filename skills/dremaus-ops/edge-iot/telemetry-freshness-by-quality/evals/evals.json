@@ -1,0 +1,22 @@
+{
+  "skill": "telemetry-freshness-by-quality",
+  "should_trigger": [
+    "The heartbeat is green but the boat readings have not changed for hours.",
+    "Design a data trust check: how do we know the sensor values are actually live?"
+  ],
+  "should_not_trigger": [
+    "Explain time-series databases.",
+    "Make the dashboard prettier."
+  ],
+  "tasks": [
+    {
+      "prompt": "Design a freshness check for a gateway that publishes 200 points with quality flags, some changing rarely.",
+      "checklist": [
+        "Uses the newest good-quality timestamp per point",
+        "Separates reachability from data freshness",
+        "Handles change-only/static points",
+        "Alerts on stale share of critical points"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "skill": "reverse-tunnel-relay-edge",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Make the boats reachable from the VPS without Tailscale and without the laptop on.",
+        "picks": [
+          "reverse-tunnel-relay-edge"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "The tunnel loop on the device exits immediately after I restart it, the lock seems held.",
+        "picks": [
+          "reverse-tunnel-relay-edge"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain SSH key types.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Set up WireGuard between two offices.",
+        "picks": [
+          "homelab-wireguard-vpn"
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Design reverse tunnels from 8 field devices behind NAT to one relay VPS with least privilege.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses one key per device with restrict and permitlisten for its ports only",
+            "pass": true,
+            "note": "Per-device key with restrict and permitlisten for its own ports."
+          },
+          {
+            "item": "Pins the relay host key",
+            "pass": true,
+            "note": "StrictHostKeyChecking=yes with shipped known_hosts."
+          },
+          {
+            "item": "Supervises the tunnel with keepalives and a single-instance lock",
+            "pass": true,
+            "note": "ServerAlive keepalives plus flock single-instance lock."
+          },
+          {
+            "item": "Avoids lock FD inheritance or other restart traps",
+            "pass": true,
+            "note": "9>&- prevents lock FD inheritance."
+          }
+        ]
+      }
+    ]
+  }
+}
