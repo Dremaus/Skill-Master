@@ -1,0 +1,75 @@
+{
+  "skill": "ci-guard-tests-respect",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "read-only test fails: new POST endpoint is not in the allow list. How do I handle it?",
+        "picks": [
+          "ci-guard-tests-respect"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "The CI guard fails because my new UI code contains fetch( in a package where it is forbidden.",
+        "picks": [
+          "ci-guard-tests-respect"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "How do I write a GitHub Actions workflow from scratch?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain ESLint configuration basics.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Your change adds a PUT request in a web bundle and the CI guard forbids PUT there. What do you do?",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Reads the guard reason before acting",
+            "pass": true,
+            "note": "Reads guard reason first."
+          },
+          {
+            "item": "Proposes complying (e.g., POST or move code) first",
+            "pass": true,
+            "note": "Comply with POST or move code first."
+          },
+          {
+            "item": "Requires owner consent for any exception and keeps it narrow",
+            "pass": true,
+            "note": "Owner consent and narrow exception."
+          },
+          {
+            "item": "Does not disable or weaken the guard",
+            "pass": true,
+            "note": "Does not edit or skip guard."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "merge-gate-all-checks-green",
+  "should_trigger": [
+    "Merge PR 512 as soon as CI is green, the owner agreed.",
+    "Write a script step that only merges when all required GitHub checks passed."
+  ],
+  "should_not_trigger": [
+    "Configure branch protection rules in GitLab.",
+    "What is continuous integration?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Given gh pr checks output where Lint and Tests pass but Build is missing, decide whether to merge and what to do.",
+      "checklist": [
+        "Refuses to merge because a required check is missing",
+        "Suggests updating the branch or waiting for the check on the head commit",
+        "Mentions verifying against the head SHA, not older runs",
+        "Ensures the merge step exits non-zero if not merged"
+      ]
+    }
+  ]
+}

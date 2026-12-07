@@ -1,0 +1,22 @@
+{
+  "skill": "leaked-secret-response",
+  "should_trigger": [
+    "I accidentally pasted my GitHub token into the chat, what now?",
+    "The cloudflared install command with my tunnel token is visible in a photo I sent on WhatsApp."
+  ],
+  "should_not_trigger": [
+    "How do I generate a strong password?",
+    "Explain how JWT signatures work."
+  ],
+  "tasks": [
+    {
+      "prompt": "A user pasted an API token into a chat and a terminal history. Give the response steps.",
+      "checklist": [
+        "Revokes/rotates the token first",
+        "Replaces it and verifies service works",
+        "Cleans history/logs without repeating the value",
+        "Verifies the old token is rejected and records the incident"
+      ]
+    }
+  ]
+}

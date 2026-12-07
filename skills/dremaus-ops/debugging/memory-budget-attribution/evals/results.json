@@ -1,0 +1,75 @@
+{
+  "skill": "memory-budget-attribution",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "VRAM and RAM fill up until the device is removed, how do we tell a leak from too little memory?",
+        "picks": [
+          "memory-budget-attribution"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "The game runs out of memory after 5 minutes, is our translation layer leaking?",
+        "picks": [
+          "memory-budget-attribution"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "How much RAM do I need for gaming?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Find a memory leak in this small C function.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A process collapses after 150 s with OOM on a laptop smaller than the target console. Plan the attribution.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Measures peak total memory and machine budget",
+            "pass": true,
+            "note": "Records peak total memory and compares to machine RAM+VRAM budget."
+          },
+          {
+            "item": "Measures the component share",
+            "pass": true,
+            "note": "Measures the component's own allocations and share."
+          },
+          {
+            "item": "Distinguishes leak from environmental exhaustion",
+            "pass": true,
+            "note": "Distinguishes unbounded growth (leak) from environmental exhaustion."
+          },
+          {
+            "item": "Warns against unsafe freeing to fit memory",
+            "pass": true,
+            "note": "Warns against timer-based freeing or evicting in-use resources to fit."
+          }
+        ]
+      }
+    ]
+  }
+}

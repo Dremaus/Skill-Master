@@ -1,0 +1,22 @@
+{
+  "skill": "test-gate-explicit-fail-zero",
+  "should_trigger": [
+    "Run the tests and commit if everything passes.",
+    "Report to the owner how many tests pass after the fix."
+  ],
+  "should_not_trigger": [
+    "Explain the testing pyramid.",
+    "Write a Jest mock for fetch."
+  ],
+  "tasks": [
+    {
+      "prompt": "Describe how you decide that it is safe to commit after running a test suite, and how you report it.",
+      "checklist": [
+        "Requires reading an explicit summary with fail 0",
+        "Compares the test count with the expected number",
+        "Warns against command chains that can mask failures",
+        "Reports not-run or flaky tests honestly"
+      ]
+    }
+  ]
+}

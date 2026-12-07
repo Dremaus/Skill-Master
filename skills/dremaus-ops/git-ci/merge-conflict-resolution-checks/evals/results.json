@@ -1,0 +1,75 @@
+{
+  "skill": "merge-conflict-resolution-checks",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "git checkout --theirs after git add does nothing, how do I take their version now?",
+        "picks": [
+          "merge-conflict-resolution-checks"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "I resolved merge conflicts in styles.css and now Prettier says Unclosed block.",
+        "picks": [
+          "merge-conflict-resolution-checks"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Rename a git branch.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain three-way merge theory in detail for a lecture.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "After merging main into a feature branch, CI fails with a duplicate function definition and a CSS parse error. Give a resolution and verification procedure.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Explains taking a side with MERGE_HEAD/HEAD after staging",
+            "pass": true,
+            "note": "Explains checkout MERGE_HEAD/HEAD after add."
+          },
+          {
+            "item": "Scans for markers, brace balance and duplicates",
+            "pass": true,
+            "note": "Conflict scan for markers, braces, duplicates."
+          },
+          {
+            "item": "Runs formatter/typecheck/tests",
+            "pass": true,
+            "note": "Formatter, typecheck, lint, tests."
+          },
+          {
+            "item": "Checks that no code from either side was lost",
+            "pass": true,
+            "note": "git diff against MERGE_HEAD/HEAD for lost code."
+          }
+        ]
+      }
+    ]
+  }
+}

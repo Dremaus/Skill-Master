@@ -37,18 +37,18 @@ Wszystkie zdalne źródła są przypięte do konkretnych commitów w `sources.lo
 ## What is inside
 
 <!-- STATS:START -->
-**2,135 skills** from **25 active sources**.
+**2,158 skills** from **25 active sources**.
 
 | Metric | Value |
 |---|---:|
-| Skills | 2,135 |
+| Skills | 2,158 |
 | Active sources | 25 |
-| Vendored (offline) | 416 |
+| Vendored (offline) | 439 |
 | Pinned / fetched | 1,719 |
-| Skills with scripts | 461 |
+| Skills with scripts | 465 |
 | Skills with references | 858 |
 | Indexed size | 190 MB |
-| Catalog generated | 2026-12-07T22:42:36.267Z |
+| Catalog generated | 2026-12-07T22:43:07.857Z |
 
 | Top sources | Skills |
 |---|---:|
@@ -58,8 +58,8 @@ Wszystkie zdalne źródła są przypięte do konkretnych commitów w `sources.lo
 | Anthropic Knowledge Work Plugins | 252 |
 | Microsoft Skills | 202 |
 | Dremaus assistant skills | 54 |
+| Dremaus ops skills | 48 |
 | Blender Skills | 28 |
-| Dremaus ops skills | 25 |
 | Cloudflare Skills | 24 |
 | AWS CLI Agent Orchestrator | 20 |
 <!-- STATS:END -->
@@ -155,8 +155,8 @@ Every command supports `--json` for scripting.
 | Anthropic Knowledge Work Plugins | 252 | Apache-2.0 | pinned fetch | [knowledge-work](https://github.com/anthropics/knowledge-work-plugins) |
 | Microsoft Skills | 202 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
 | Dremaus assistant skills | 54 | MIT | vendored | [dremaus](https://github.com/Dremaus/Skill-Master) |
+| Dremaus ops skills | 48 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
 | Blender Skills | 28 | MIT | pinned fetch | [blender-skills](https://github.com/el4cteo/blender-skills) |
-| Dremaus ops skills | 25 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
 | Cloudflare Skills | 24 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
 | AWS CLI Agent Orchestrator | 20 | Apache-2.0 | pinned fetch | [aws-cao](https://github.com/awslabs/cli-agent-orchestrator) |
 | Anthropic Skills | 19 | NOASSERTION | pinned fetch | [anthropic-skills](https://github.com/anthropics/skills) |

@@ -1,0 +1,22 @@
+{
+  "skill": "merge-conflict-resolution-checks",
+  "should_trigger": [
+    "I resolved merge conflicts in styles.css and now Prettier says Unclosed block.",
+    "git checkout --theirs after git add does nothing, how do I take their version now?"
+  ],
+  "should_not_trigger": [
+    "Explain three-way merge theory in detail for a lecture.",
+    "Rename a git branch."
+  ],
+  "tasks": [
+    {
+      "prompt": "After merging main into a feature branch, CI fails with a duplicate function definition and a CSS parse error. Give a resolution and verification procedure.",
+      "checklist": [
+        "Explains taking a side with MERGE_HEAD/HEAD after staging",
+        "Scans for markers, brace balance and duplicates",
+        "Runs formatter/typecheck/tests",
+        "Checks that no code from either side was lost"
+      ]
+    }
+  ]
+}

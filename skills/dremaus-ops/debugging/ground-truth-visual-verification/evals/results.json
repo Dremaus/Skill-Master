@@ -1,0 +1,75 @@
+{
+  "skill": "ground-truth-visual-verification",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "The other agent says the rendering fix works based on counters. How do we confirm?",
+        "picks": [
+          "ground-truth-visual-verification"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Logs say frames are presented and draws issued, but I never saw the 3D world on screen.",
+        "picks": [
+          "ground-truth-visual-verification"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain the GPU rendering pipeline.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Take a screenshot of my desktop.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A graphics fix is claimed to work because draw counts rose. Describe how to verify it properly.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Defines the expected visible result",
+            "pass": true,
+            "note": "Defines the expected visible result before capture."
+          },
+          {
+            "item": "Captures frames/screenshots as ground truth",
+            "pass": true,
+            "note": "Frame dumps/screenshots at intervals as ground truth."
+          },
+          {
+            "item": "Interprets counters only after visual check",
+            "pass": true,
+            "note": "Counters are read only after visual comparison."
+          },
+          {
+            "item": "Reports visible results separately from metrics",
+            "pass": true,
+            "note": "Separate 'Visible result' and 'Internal metrics' sections."
+          }
+        ]
+      }
+    ]
+  }
+}

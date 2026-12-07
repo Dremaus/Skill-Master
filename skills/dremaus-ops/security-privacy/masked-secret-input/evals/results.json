@@ -1,0 +1,75 @@
+{
+  "skill": "masked-secret-input",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Write a setup script that asks the user for an API key safely.",
+        "picks": [
+          "masked-secret-input"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "The script needs my KSeF token, where do I paste it?",
+        "picks": [
+          "masked-secret-input"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Build a login form in React.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do password managers work?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Write instructions for a user to provide an API token to a PowerShell script without exposing it.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Tells the user not to paste it into chat",
+            "pass": true,
+            "note": "Opens with 'Do not paste the token into the chat.'"
+          },
+          {
+            "item": "Uses a masked prompt into an environment variable",
+            "pass": true,
+            "note": "Uses Read-Host -MaskInput (and AsSecureString for 5.1) into $env:API_TOKEN."
+          },
+          {
+            "item": "Removes the variable afterwards",
+            "pass": true,
+            "note": "Remove-Item Env:API_TOKEN after the run."
+          },
+          {
+            "item": "Script never echoes it or passes it as an argument",
+            "pass": true,
+            "note": "Script rules say never accept as a parameter and never print or log it."
+          }
+        ]
+      }
+    ]
+  }
+}

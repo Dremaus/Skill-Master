@@ -1,0 +1,75 @@
+{
+  "skill": "generated-file-ci-parity",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Generated bundle is different on my Windows machine than in CI, how do I regenerate it correctly?",
+        "picks": [
+          "generated-file-ci-parity"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "CI says the packed file is stale after I changed a vessel yaml.",
+        "picks": [
+          "generated-file-ci-parity"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain what a lockfile is.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do I write a code generator with templates?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A CI freshness test fails because a committed generated archive differs. Locally on Windows the regenerated file still differs from CI. Fix it.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Regenerates in a Linux container matching CI",
+            "pass": true,
+            "note": "Regenerates in Linux container."
+          },
+          {
+            "item": "Normalizes line endings, ordering or timestamps",
+            "pass": true,
+            "note": "Normalizes EOL, sort, timestamps."
+          },
+          {
+            "item": "Commits the artifact with the source change",
+            "pass": true,
+            "note": "Commits artifact with source change."
+          },
+          {
+            "item": "Re-runs the freshness test",
+            "pass": true,
+            "note": "Re-runs freshness test."
+          }
+        ]
+      }
+    ]
+  }
+}

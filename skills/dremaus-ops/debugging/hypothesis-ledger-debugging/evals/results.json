@@ -1,0 +1,75 @@
+{
+  "skill": "hypothesis-ledger-debugging",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Summarise the investigation: which hypotheses were refuted and why.",
+        "picks": [
+          "hypothesis-ledger-debugging"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "We keep changing our theory about this crash, help me track hypotheses and evidence.",
+        "picks": [
+          "hypothesis-ledger-debugging"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a scientific paper introduction.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "What is the scientific method?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Set up the tracking for a multi-day crash investigation where two agents run tests in parallel.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses a ledger with hypothesis, prediction, test, result and status",
+            "pass": true,
+            "note": "Ledger columns include hypothesis, prediction, test, result and status."
+          },
+          {
+            "item": "Keeps refuted entries",
+            "pass": true,
+            "note": "Never delete refuted rows."
+          },
+          {
+            "item": "Designs tests that can refute the favourite",
+            "pass": true,
+            "note": "Rule 3 adds tests that could kill a surviving favourite."
+          },
+          {
+            "item": "Final summary cites ledger evidence",
+            "pass": true,
+            "note": "Final report must cite ledger rows supporting and refuting the conclusion."
+          }
+        ]
+      }
+    ]
+  }
+}

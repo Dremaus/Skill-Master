@@ -1,0 +1,22 @@
+{
+  "skill": "masked-secret-input",
+  "should_trigger": [
+    "The script needs my KSeF token, where do I paste it?",
+    "Write a setup script that asks the user for an API key safely."
+  ],
+  "should_not_trigger": [
+    "Build a login form in React.",
+    "How do password managers work?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Write instructions for a user to provide an API token to a PowerShell script without exposing it.",
+      "checklist": [
+        "Tells the user not to paste it into chat",
+        "Uses a masked prompt into an environment variable",
+        "Removes the variable afterwards",
+        "Script never echoes it or passes it as an argument"
+      ]
+    }
+  ]
+}

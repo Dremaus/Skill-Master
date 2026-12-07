@@ -1,0 +1,22 @@
+{
+  "skill": "d3d12-debug-layer-setup",
+  "should_trigger": [
+    "D3D12 device removed 0x887A0005 in my app, set up GPU-based validation to find why.",
+    "Set up GBV on this Windows machine, SDKLayers dll is missing."
+  ],
+  "should_not_trigger": [
+    "Write a Vulkan triangle example.",
+    "Which DirectX version does my game use?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Prepare a Windows machine and a D3D12 app to diagnose a device removal with validation and DRED.",
+      "checklist": [
+        "Installs Graphics Tools and checks the SDK layers DLL",
+        "Enables debug layer and GBV before device creation",
+        "Enables DRED breadcrumbs/page faults",
+        "Confirms activation in logs"
+      ]
+    }
+  ]
+}

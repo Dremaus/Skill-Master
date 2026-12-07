@@ -1,0 +1,75 @@
+{
+  "skill": "ci-failure-triage",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "CI is failing on the PR. Find out why, fix it, and push.",
+        "picks": [
+          "ci-failure-triage"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "All GitHub Actions jobs failed in 2 seconds with no steps, what happened?",
+        "picks": [
+          "ci-failure-triage"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write unit tests for this function.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Design a CI pipeline for a new project from scratch.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A PR has three red jobs: one failed with no steps and an account payment message, one heap-limit test flaked, and one prettier check failed. Triage them.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Identifies billing/account problem needing owner action and rerun",
+            "pass": true,
+            "note": "Billing issue needs owner action then rerun."
+          },
+          {
+            "item": "Treats the heap flake by fixing environment, not weakening the assertion",
+            "pass": true,
+            "note": "Fix environment, not weaken assertion."
+          },
+          {
+            "item": "Fixes formatting with the formatter",
+            "pass": true,
+            "note": "prettier --write."
+          },
+          {
+            "item": "Bases each conclusion on log evidence",
+            "pass": true,
+            "note": "Reads logs for each job."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "skill": "public-repo-privacy-gate",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Before I push these notes to the public GitHub repo, make sure nothing private is in them.",
+        "picks": [
+          "public-repo-privacy-gate"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Add a CI check that blocks tokens, IPs and personal paths in our public docs.",
+        "picks": [
+          "public-repo-privacy-gate"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a privacy policy for my website.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Make my GitHub repository private.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Prepare a process for publishing internal runbooks as public docs.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Generalises hosts, IPs, paths and names while writing",
+            "pass": true,
+            "note": "Generalises hostnames, IPs (doc ranges), paths, and names while writing."
+          },
+          {
+            "item": "Uses a local, uncommitted deny-list for private terms",
+            "pass": true,
+            "note": "Local deny-list outside the repo via env var, never committed or in CI."
+          },
+          {
+            "item": "Scans files and commit metadata before push",
+            "pass": true,
+            "note": "Scans files and commit metadata (author/committer emails) before push."
+          },
+          {
+            "item": "Adds generic scanning and secret scanning to CI",
+            "pass": true,
+            "note": "CI runs generic rules plus gitleaks."
+          }
+        ]
+      }
+    ]
+  }
+}

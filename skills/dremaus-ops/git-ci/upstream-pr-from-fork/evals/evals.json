@@ -1,0 +1,22 @@
+{
+  "skill": "upstream-pr-from-fork",
+  "should_trigger": [
+    "Fork the upstream repo and open PRs for these two fixes.",
+    "My fix was made on a feature branch, how do I contribute it to upstream main?"
+  ],
+  "should_not_trigger": [
+    "Create a new private repository for my project.",
+    "How do I accept a PR in my own repo?"
+  ],
+  "tasks": [
+    {
+      "prompt": "You have two fixes on a local feature branch; only one applies to upstream main. Plan the upstream contribution.",
+      "checklist": [
+        "Checks upstream base branch and dependencies",
+        "Ships only the self-contained fix and defers the other with a note",
+        "Handles async fork creation/push retry",
+        "Runs project tests and documents what was not tested"
+      ]
+    }
+  ]
+}

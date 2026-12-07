@@ -1,0 +1,22 @@
+{
+  "skill": "worktree-lifecycle-windows",
+  "should_trigger": [
+    "Set up a separate git worktree for this second PR so I can work in parallel.",
+    "Tests fail in my new worktree with Cannot find module @scope/model, but work in main checkout."
+  ],
+  "should_not_trigger": [
+    "How do I clone a repo with submodules?",
+    "Explain what a git branch is."
+  ],
+  "tasks": [
+    {
+      "prompt": "Explain how to prepare and later clean up a worktree for a PR in a pnpm monorepo on Windows.",
+      "checklist": [
+        "Creates worktree from origin/main with a unique directory name",
+        "Installs dependencies and builds workspace packages before tests",
+        "Handles merge/branch deletion without breaking the worktree",
+        "Handles Windows Permission denied on removal without forcing"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "commit-identity-noreply",
+  "should_trigger": [
+    "git commit says Author identity unknown in this fresh clone, set it up for the public repo.",
+    "Before I push, check that none of my commits expose a private email."
+  ],
+  "should_not_trigger": [
+    "Configure GPG commit signing on macOS.",
+    "Explain git config scopes for a tutorial."
+  ],
+  "tasks": [
+    {
+      "prompt": "Prepare a new clone of a public repository for committing and verify the commits before push.",
+      "checklist": [
+        "Sets a repository-local noreply identity",
+        "Does not reuse a private e-mail from history",
+        "Checks author and committer e-mails for the push range",
+        "Explains fixing unpushed commits with reset-author"
+      ]
+    }
+  ]
+}

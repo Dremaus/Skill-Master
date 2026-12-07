@@ -1,0 +1,75 @@
+{
+  "skill": "worktree-lifecycle-windows",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Set up a separate git worktree for this second PR so I can work in parallel.",
+        "picks": [
+          "worktree-lifecycle-windows"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Tests fail in my new worktree with Cannot find module @scope/model, but work in main checkout.",
+        "picks": [
+          "worktree-lifecycle-windows"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "How do I clone a repo with submodules?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain what a git branch is.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Explain how to prepare and later clean up a worktree for a PR in a pnpm monorepo on Windows.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Creates worktree from origin/main with a unique directory name",
+            "pass": true,
+            "note": "git worktree add from origin/main into a unique ../repo-<topic>-1 directory, with a warning against reusing names."
+          },
+          {
+            "item": "Installs dependencies and builds workspace packages before tests",
+            "pass": true,
+            "note": "Runs pnpm install --frozen-lockfile and pnpm -r build before tests."
+          },
+          {
+            "item": "Handles merge/branch deletion without breaking the worktree",
+            "pass": true,
+            "note": "Merges without --delete-branch, deletes the remote branch separately."
+          },
+          {
+            "item": "Handles Windows Permission denied on removal without forcing",
+            "pass": true,
+            "note": "On Permission denied, closes processes, retries, prunes, explicitly does not force."
+          }
+        ]
+      }
+    ]
+  }
+}

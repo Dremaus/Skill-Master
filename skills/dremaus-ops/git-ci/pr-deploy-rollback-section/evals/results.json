@@ -1,0 +1,75 @@
+{
+  "skill": "pr-deploy-rollback-section",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Write the PR description for this deploy change with a rollback plan.",
+        "picks": [
+          "pr-deploy-rollback-section"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Check whether these PR bodies have deploy and rollback sections before the owner merges.",
+        "picks": [
+          "pr-deploy-rollback-section"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write release notes for an App Store update.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Summarize this blog post.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Write a PR description for a change that adds a new env variable and restarts two containers on the server.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Has a Deploy section naming the env change and the restart",
+            "pass": true,
+            "note": "Deploy names env var and restart."
+          },
+          {
+            "item": "Has a Verify section with concrete checks",
+            "pass": true,
+            "note": "Concrete verify checks."
+          },
+          {
+            "item": "Has a Rollback section covering the env variable and restart, not only git revert",
+            "pass": true,
+            "note": "Rollback removes env var and recreates containers."
+          },
+          {
+            "item": "Flags manual steps clearly",
+            "pass": true,
+            "note": "Manual step flagged at top."
+          }
+        ]
+      }
+    ]
+  }
+}

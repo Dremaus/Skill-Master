@@ -1,0 +1,22 @@
+{
+  "skill": "ci-failure-triage",
+  "should_trigger": [
+    "CI is failing on the PR. Find out why, fix it, and push.",
+    "All GitHub Actions jobs failed in 2 seconds with no steps, what happened?"
+  ],
+  "should_not_trigger": [
+    "Write unit tests for this function.",
+    "Design a CI pipeline for a new project from scratch."
+  ],
+  "tasks": [
+    {
+      "prompt": "A PR has three red jobs: one failed with no steps and an account payment message, one heap-limit test flaked, and one prettier check failed. Triage them.",
+      "checklist": [
+        "Identifies billing/account problem needing owner action and rerun",
+        "Treats the heap flake by fixing environment, not weakening the assertion",
+        "Fixes formatting with the formatter",
+        "Bases each conclusion on log evidence"
+      ]
+    }
+  ]
+}

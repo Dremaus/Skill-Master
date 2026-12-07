@@ -1,0 +1,75 @@
+{
+  "skill": "leaked-secret-response",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "The cloudflared install command with my tunnel token is visible in a photo I sent on WhatsApp.",
+        "picks": [
+          "leaked-secret-response"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "I accidentally pasted my GitHub token into the chat, what now?",
+        "picks": [
+          "leaked-secret-response"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain how JWT signatures work.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do I generate a strong password?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A user pasted an API token into a chat and a terminal history. Give the response steps.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Revokes/rotates the token first",
+            "pass": true,
+            "note": "Revoke/rotate at the issuer is step 1, before any cleanup."
+          },
+          {
+            "item": "Replaces it and verifies service works",
+            "pass": true,
+            "note": "Replaces token in consumers and confirms each service works with a test call."
+          },
+          {
+            "item": "Cleans history/logs without repeating the value",
+            "pass": true,
+            "note": "Cleans shell history and logs using non-secret fragments and states not to repeat the value."
+          },
+          {
+            "item": "Verifies the old token is rejected and records the incident",
+            "pass": true,
+            "note": "Verifies old token returns 401/403 and records the incident without the value."
+          }
+        ]
+      }
+    ]
+  }
+}

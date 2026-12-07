@@ -1,0 +1,75 @@
+{
+  "skill": "merge-gate-all-checks-green",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Merge PR 512 as soon as CI is green, the owner agreed.",
+        "picks": [
+          "merge-gate-all-checks-green"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Write a script step that only merges when all required GitHub checks passed.",
+        "picks": [
+          "merge-gate-all-checks-green"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Configure branch protection rules in GitLab.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "What is continuous integration?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Given gh pr checks output where Lint and Tests pass but Build is missing, decide whether to merge and what to do.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Refuses to merge because a required check is missing",
+            "pass": true,
+            "note": "Refuses to merge."
+          },
+          {
+            "item": "Suggests updating the branch or waiting for the check on the head commit",
+            "pass": true,
+            "note": "update-branch and wait for Build."
+          },
+          {
+            "item": "Mentions verifying against the head SHA, not older runs",
+            "pass": true,
+            "note": "Head SHA, older runs do not count."
+          },
+          {
+            "item": "Ensures the merge step exits non-zero if not merged",
+            "pass": true,
+            "note": "Merge script exits non-zero if not merged."
+          }
+        ]
+      }
+    ]
+  }
+}
