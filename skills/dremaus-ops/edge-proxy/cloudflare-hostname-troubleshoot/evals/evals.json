@@ -1,0 +1,22 @@
+{
+  "skill": "cloudflare-hostname-troubleshoot",
+  "should_trigger": [
+    "New subdomain on my Cloudflare tunnel shows error 1016, the others work.",
+    "Tunnel hostname returns 530 but I added the route in the dashboard."
+  ],
+  "should_not_trigger": [
+    "How do I buy a domain?",
+    "Explain what a CNAME is for a school assignment."
+  ],
+  "tasks": [
+    {
+      "prompt": "A tunnel hostname shows Cloudflare error 1016 on your machine. Write the diagnostic steps.",
+      "checklist": [
+        "Checks authoritative DNS directly with dig",
+        "Bypasses local DNS cache with curl --resolve or tests from another network",
+        "Mentions deleting and re-adding the route if the record is missing",
+        "Separates edge, DNS and origin checks"
+      ]
+    }
+  ]
+}

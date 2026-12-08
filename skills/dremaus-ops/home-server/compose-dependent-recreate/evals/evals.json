@@ -1,0 +1,22 @@
+{
+  "skill": "compose-dependent-recreate",
+  "should_trigger": [
+    "After docker compose up -d --no-deps gateway, the sampler container stopped working.",
+    "Our relay still talks to the old IP of a container after restart."
+  ],
+  "should_not_trigger": [
+    "Write a docker-compose.yml for WordPress.",
+    "Explain Docker networking basics."
+  ],
+  "tasks": [
+    {
+      "prompt": "A deploy recreated one service with --no-deps and a sidecar using its network namespace stopped. Explain and fix the deploy procedure.",
+      "checklist": [
+        "Identifies network_mode/startup dependencies",
+        "Recreates dependents together with the parent",
+        "Uses service names instead of fixed IPs",
+        "Verifies fresh data from dependents"
+      ]
+    }
+  ]
+}

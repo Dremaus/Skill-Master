@@ -1,0 +1,75 @@
+{
+  "skill": "pipefail-sigpipe-smoke-tests",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "My bash smoke test fails randomly with exit code 141 on the homepage check.",
+        "picks": [
+          "pipefail-sigpipe-smoke-tests"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Review this script: set -o pipefail; curl -s $url | grep -q \"Welcome\" || exit 1",
+        "picks": [
+          "pipefail-sigpipe-smoke-tests"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain UNIX signals in general for an exam.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do I write a for loop in bash?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Fix a bash smoke test that uses `set -euo pipefail` and `printf \"%s\" \"$body\" | grep -q \"$marker\"` and fails only on large pages.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Names SIGPIPE / exit 141 as the cause",
+            "pass": true,
+            "note": "Explains SIGPIPE, exit 141 via grep -q closing the pipe."
+          },
+          {
+            "item": "Replaces the pipe with a here-string or file-based grep",
+            "pass": true,
+            "note": "Here-string grep -q <<<\"$body\"."
+          },
+          {
+            "item": "Keeps pipefail enabled",
+            "pass": true,
+            "note": "Explicitly keeps pipefail on."
+          },
+          {
+            "item": "Suggests repeated runs against the largest page to verify",
+            "pass": true,
+            "note": "Runs against the largest page 10 times."
+          }
+        ]
+      }
+    ]
+  }
+}

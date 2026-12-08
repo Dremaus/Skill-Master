@@ -336,6 +336,20 @@
       "upstreamPath": "skills/dremaus",
       "tags": ["dremaus", "versus", "assistant", "graph"],
       "enabled": true
+    },
+    {
+      "id": "dremaus-ops",
+      "name": "Dremaus ops skills",
+      "description": "Operational skills distilled from real Claude Code sessions: home server and Cloudflare edge, git/CI gates, agent orchestration, Windows dev pitfalls, web apps, reports, edge IoT, debugging and privacy. Each skill ships evals and tested helper scripts.",
+      "homepage": "https://github.com/Dremaus/Skill-Master",
+      "repo": "https://github.com/Dremaus/Skill-Master.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Dremaus/Skill-Master/blob/main/LICENSE",
+      "vendorPath": "skills/dremaus-ops",
+      "upstreamPath": "skills/dremaus-ops",
+      "tags": ["dremaus", "ops", "homelab", "git", "ci", "windows", "iot", "reports", "privacy"],
+      "enabled": true
     }
 
   ]

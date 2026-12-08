@@ -1,0 +1,22 @@
+{
+  "skill": "private-ghcr-images-on-server",
+  "should_trigger": [
+    "docker pull from ghcr.io says denied on my server, the repo is private.",
+    "Set up my home server so it can pull private images from GitHub Container Registry."
+  ],
+  "should_not_trigger": [
+    "Publish a Docker image to Docker Hub from my laptop.",
+    "Explain how OCI image layers work."
+  ],
+  "tasks": [
+    {
+      "prompt": "Write setup instructions for a server to pull private ghcr.io images, and what to do if the token is exposed.",
+      "checklist": [
+        "Uses a token limited to read:packages",
+        "Logs in with --password-stdin without echoing the token",
+        "Restricts credential file permissions",
+        "Covers revoke-and-replace when the token leaks"
+      ]
+    }
+  ]
+}

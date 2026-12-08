@@ -1,0 +1,75 @@
+{
+  "skill": "cloudflare-access-private-apps",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Put my admin app on the tunnel behind a login without changing its code.",
+        "picks": [
+          "cloudflare-access-private-apps"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Check that the outreach app and the demo are not publicly reachable behind Cloudflare.",
+        "picks": [
+          "cloudflare-access-private-apps"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "What is zero trust in general?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Implement OAuth login in my React app.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Protect two internal apps on a Cloudflare Tunnel and prove the protection works.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Creates an Access application per hostname with a restrictive allow policy",
+            "pass": true,
+            "note": "One Access app per hostname with named allow policy."
+          },
+          {
+            "item": "Keeps app-level auth as defense in depth",
+            "pass": true,
+            "note": "Keeps app-level auth."
+          },
+          {
+            "item": "Verifies with an unauthenticated request expecting a redirect to login",
+            "pass": true,
+            "note": "Unauthenticated curl expects 302 to Access."
+          },
+          {
+            "item": "Checks that sensitive paths are covered too",
+            "pass": true,
+            "note": "Checks /api/users path too."
+          }
+        ]
+      }
+    ]
+  }
+}

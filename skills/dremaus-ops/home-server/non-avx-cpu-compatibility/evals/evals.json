@@ -1,0 +1,22 @@
+{
+  "skill": "non-avx-cpu-compatibility",
+  "should_trigger": [
+    "The CLI crashes with Illegal instruction on my old Core i5 server, how do I fix it?",
+    "Will opencode and Node run on a 2011 laptop without AVX? Add a CI check for it."
+  ],
+  "should_not_trigger": [
+    "Optimize my C++ loop with AVX-512 intrinsics.",
+    "Which GPU should I buy for local LLMs?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Design a GitHub Actions job that proves a Linux x64 CLI binary runs on CPUs without AVX.",
+      "checklist": [
+        "Uses qemu user-mode with an old CPU model such as Westmere",
+        "Includes a negative control that must fail on the old CPU model",
+        "Asserts on the binary actually starting (version or real command)",
+        "Mentions baseline builds as the remedy when the probe fails"
+      ]
+    }
+  ]
+}

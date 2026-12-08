@@ -1,0 +1,22 @@
+{
+  "skill": "security-headers-after-domain-migration",
+  "should_trigger": [
+    "We moved the apps to a new domain and the sync feature stopped working, CSP maybe?",
+    "Check our proxy headers: HSTS appears twice on one site and nosniff is missing on another."
+  ],
+  "should_not_trigger": [
+    "Explain the history of HTTPS.",
+    "Set up DKIM for my mail domain."
+  ],
+  "tasks": [
+    {
+      "prompt": "After moving apps from old.example to new.example behind a new reverse proxy, audit headers and CSP.",
+      "checklist": [
+        "Fetches headers per host and removes duplicates",
+        "Defines a baseline of security headers",
+        "Scans built bundles for old-domain references and compares with CSP connect-src",
+        "Verifies in a browser console for CSP violations"
+      ]
+    }
+  ]
+}

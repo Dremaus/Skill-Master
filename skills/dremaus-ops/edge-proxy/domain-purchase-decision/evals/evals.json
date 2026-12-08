@@ -1,0 +1,22 @@
+{
+  "skill": "domain-purchase-decision",
+  "should_trigger": [
+    "Should I buy a .pl or .com domain for my home server apps and where?",
+    "Compare registrar prices for a .pl domain including renewal and VAT."
+  ],
+  "should_not_trigger": [
+    "Configure MX records for Google Workspace.",
+    "Explain how DNS resolution works step by step."
+  ],
+  "tasks": [
+    {
+      "prompt": "Help choose a domain and registrar for 7 small Polish-language web apps served through a CDN tunnel.",
+      "checklist": [
+        "Compares first-year and renewal prices and cites (or, when offline, names) the official price page for each",
+        "Distinguishes net and gross prices",
+        "Checks nameserver/CDN compatibility",
+        "Mentions registrar lock or 2FA and auto-renew"
+      ]
+    }
+  ]
+}

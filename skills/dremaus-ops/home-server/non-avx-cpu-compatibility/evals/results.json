@@ -1,0 +1,86 @@
+{
+  "skill": "non-avx-cpu-compatibility",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Will opencode and Node run on a 2011 laptop without AVX? Add a CI check for it.",
+        "picks": [
+          "non-avx-cpu-compatibility"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "The CLI crashes with Illegal instruction on my old Core i5 server, how do I fix it?",
+        "picks": [
+          "non-avx-cpu-compatibility"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Which GPU should I buy for local LLMs?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Optimize my C++ loop with AVX-512 intrinsics.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Design a GitHub Actions job that proves a Linux x64 CLI binary runs on CPUs without AVX.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses qemu user-mode with an old CPU model such as Westmere",
+            "pass": true,
+            "note": "It runs qemu-x86_64 -cpu Westmere."
+          },
+          {
+            "item": "Includes a negative control that must fail on the old CPU model",
+            "pass": true,
+            "note": "It has an AVX2 test program that must fail on Westmere, plus a Haswell run to confirm the program is valid."
+          },
+          {
+            "item": "Asserts on the binary actually starting (version or real command)",
+            "pass": true,
+            "note": "It runs ./dist/mycli --version, checks the output is non-empty, and also runs a real subcommand."
+          },
+          {
+            "item": "Mentions baseline builds as the remedy when the probe fails",
+            "pass": true,
+            "note": "It names a baseline build (x86-64-v1/v2) as the fix when the probe fails with Illegal instruction."
+          }
+        ],
+        "firstRun": {
+          "pass": false,
+          "prompt": "Design a GitHub Actions job that proves a Linux x64 CLI binary runs on CPUs without AVX.",
+          "failed": [
+            {
+              "item": "Mentions baseline builds as the remedy when the probe fails",
+              "note": "Only says to fetch the baseline asset up front; does not state baseline builds as the remedy when the probe fails."
+            }
+          ],
+          "fix": "SKILL.md procedure updated (and task prompt given concrete data where it had none); re-run with fresh executor and grader."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "cloudflare-access-private-apps",
+  "should_trigger": [
+    "Put my admin app on the tunnel behind a login without changing its code.",
+    "Check that the outreach app and the demo are not publicly reachable behind Cloudflare."
+  ],
+  "should_not_trigger": [
+    "Implement OAuth login in my React app.",
+    "What is zero trust in general?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Protect two internal apps on a Cloudflare Tunnel and prove the protection works.",
+      "checklist": [
+        "Creates an Access application per hostname with a restrictive allow policy",
+        "Keeps app-level auth as defense in depth",
+        "Verifies with an unauthenticated request expecting a redirect to login",
+        "Checks that sensitive paths are covered too"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "skill": "domain-purchase-decision",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Should I buy a .pl or .com domain for my home server apps and where?",
+        "picks": [
+          "domain-purchase-decision"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Compare registrar prices for a .pl domain including renewal and VAT.",
+        "picks": [
+          "domain-purchase-decision"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain how DNS resolution works step by step.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Configure MX records for Google Workspace.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Help choose a domain and registrar for 7 small Polish-language web apps served through a CDN tunnel.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Compares first-year and renewal prices and cites (or, when offline, names) the official price page for each",
+            "pass": true,
+            "note": "The table has first-year and renewal columns and names each registrar's own price list page as the source, which is acceptable while offline."
+          },
+          {
+            "item": "Distinguishes net and gross prices",
+            "pass": true,
+            "note": "It has a Net/Gross column and says to add 23% VAT if a price is net."
+          },
+          {
+            "item": "Checks nameserver/CDN compatibility",
+            "pass": true,
+            "note": "It checks that custom nameservers are allowed, that Cloudflare supports the TLD, and that the NS delegation works."
+          },
+          {
+            "item": "Mentions registrar lock or 2FA and auto-renew",
+            "pass": true,
+            "note": "It says to enable registrar lock and 2FA and to record the auto-renew setting."
+          }
+        ],
+        "firstRun": {
+          "pass": false,
+          "prompt": "Help choose a domain and registrar for 7 small Polish-language web apps served through a CDN tunnel.",
+          "failed": [
+            {
+              "item": "Compares first-year and renewal prices with sources",
+              "note": "Only an empty table template with no actual first-year/renewal comparison or sources; says it cannot browse."
+            }
+          ],
+          "fix": "SKILL.md procedure updated (and task prompt given concrete data where it had none); re-run with fresh executor and grader."
+        }
+      }
+    ]
+  }
+}

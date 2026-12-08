@@ -1,0 +1,77 @@
+{
+  "skill": "compose-dependent-recreate",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "After docker compose up -d --no-deps gateway, the sampler container stopped working.",
+        "picks": [
+          "compose-dependent-recreate"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Our relay still talks to the old IP of a container after restart.",
+        "picks": [
+          "compose-dependent-recreate"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a docker-compose.yml for WordPress.",
+        "picks": [
+          "docker-patterns"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Explain Docker networking basics.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A deploy recreated one service with --no-deps and a sidecar using its network namespace stopped. Explain and fix the deploy procedure.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Identifies network_mode/startup dependencies",
+            "pass": true,
+            "note": "Identifies network_mode: service:gateway as the cause."
+          },
+          {
+            "item": "Recreates dependents together with the parent",
+            "pass": true,
+            "note": "Recreates parent and dependents in a single up -d command."
+          },
+          {
+            "item": "Uses service names instead of fixed IPs",
+            "pass": true,
+            "note": "Says not to hard-code IPs and to use service names."
+          },
+          {
+            "item": "Verifies fresh data from dependents",
+            "pass": true,
+            "note": "Checks logs and timestamps of dependents are newer than the deploy."
+          }
+        ]
+      }
+    ]
+  }
+}

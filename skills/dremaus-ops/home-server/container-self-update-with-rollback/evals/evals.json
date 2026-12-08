@@ -1,0 +1,23 @@
+{
+  "skill": "container-self-update-with-rollback",
+  "should_trigger": [
+    "Build a nightly docker compose updater for my home server that rolls back if health checks fail.",
+    "Our fleet-update script rolls back every night even though the new image looks fine. Why?"
+  ],
+  "should_not_trigger": [
+    "Explain Kubernetes rolling updates.",
+    "Write a GitHub Actions workflow to publish an npm package."
+  ],
+  "tasks": [
+    {
+      "prompt": "Write the design (steps and gates) for a systemd-timer updater for 8 containers on one server, including rollback.",
+      "checklist": [
+        "Records previous image digests before pulling",
+        "Backs up data and compares row counts",
+        "Gates on health status and an HTTP smoke test",
+        "Rolls back automatically and logs the reason",
+        "Uses a lock to prevent overlapping runs"
+      ]
+    }
+  ]
+}

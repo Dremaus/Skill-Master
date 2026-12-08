@@ -1,0 +1,80 @@
+{
+  "skill": "user-run-command-handoff",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "I am at the server console, give me the command to install the backup script, I will type it.",
+        "picks": [
+          "user-run-command-handoff"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Daj mi skrypt do wklejenia w konsoli urządzenia, nie masz tam dostępu.",
+        "picks": [
+          "user-run-command-handoff"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain what curl -L does.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Refactor this Python function to be faster.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Prepare instructions for a user to install a monitoring agent on a Linux box you cannot access; they will paste commands from a phone.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Downloads the script to a file instead of piping curl to bash",
+            "pass": true,
+            "note": "curl -o to file, inspect, then run."
+          },
+          {
+            "item": "Splits work into short numbered steps",
+            "pass": true,
+            "note": "Short numbered steps."
+          },
+          {
+            "item": "Captures output to a file and asks for a short tail",
+            "pass": true,
+            "note": "tee to result file and tail -n 30 on failure."
+          },
+          {
+            "item": "States the expected success line",
+            "pass": true,
+            "note": "Expected 'OK step N' and 'active' lines."
+          },
+          {
+            "item": "Keeps secrets out of the command",
+            "pass": true,
+            "note": "Key not in command; hidden prompt."
+          }
+        ]
+      }
+    ]
+  }
+}

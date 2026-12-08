@@ -1,0 +1,22 @@
+{
+  "skill": "offline-apt-dependency-bundle",
+  "should_trigger": [
+    "Bundle docker and wpasupplicant .deb packages into my ISO for an offline install.",
+    "Offline install fails: PreDepends systemd-sysv but it is not going to be installed."
+  ],
+  "should_not_trigger": [
+    "Create a Python wheel for my package.",
+    "How does apt pinning work?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Prepare an offline package set for an Ubuntu Server autoinstall target without network.",
+      "checklist": [
+        "Resolves dependencies in the same release and base as the target",
+        "Builds a local apt repository",
+        "Tests in a VM without network",
+        "Names a fallback such as tethering if offline fails"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "skill": "sqlite-row-count-guard",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Before I run this migration on the production SQLite db, how do I make sure no rows are lost?",
+        "picks": [
+          "sqlite-row-count-guard"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Add a data-loss gate to the deploy: compare table counts before and after.",
+        "picks": [
+          "sqlite-row-count-guard"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Design a PostgreSQL sharding strategy.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "What is the difference between SQL JOIN types?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Write the safe procedure for deploying a schema migration to an app that stores data in a single SQLite file.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Takes a consistent backup using the SQLite backup API or with writers stopped",
+            "pass": true,
+            "note": ".backup API or stopped writers."
+          },
+          {
+            "item": "Records row counts before and after",
+            "pass": true,
+            "note": "Snapshots counts before and after."
+          },
+          {
+            "item": "Fails or rolls back if a count decreases unexpectedly",
+            "pass": true,
+            "note": "compare exits 1 on shrink; restore from backup."
+          },
+          {
+            "item": "Verifies the backup can be opened or restored",
+            "pass": true,
+            "note": "integrity_check and restore into scratch."
+          }
+        ]
+      }
+    ]
+  }
+}

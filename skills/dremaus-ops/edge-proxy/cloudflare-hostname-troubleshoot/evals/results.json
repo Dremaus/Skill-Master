@@ -1,0 +1,77 @@
+{
+  "skill": "cloudflare-hostname-troubleshoot",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "New subdomain on my Cloudflare tunnel shows error 1016, the others work.",
+        "picks": [
+          "cloudflare-hostname-troubleshoot"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Tunnel hostname returns 530 but I added the route in the dashboard.",
+        "picks": [
+          "cloudflare-hostname-troubleshoot"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain what a CNAME is for a school assignment.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do I buy a domain?",
+        "picks": [
+          "domain-purchase-decision"
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A tunnel hostname shows Cloudflare error 1016 on your machine. Write the diagnostic steps.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Checks authoritative DNS directly with dig",
+            "pass": true,
+            "note": "dig against authoritative NS."
+          },
+          {
+            "item": "Bypasses local DNS cache with curl --resolve or tests from another network",
+            "pass": true,
+            "note": "curl --resolve and test from server."
+          },
+          {
+            "item": "Mentions deleting and re-adding the route if the record is missing",
+            "pass": true,
+            "note": "Delete and re-add public hostname route."
+          },
+          {
+            "item": "Separates edge, DNS and origin checks",
+            "pass": true,
+            "note": "Separates DNS, edge, origin checks."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "caddy-config-validate-before-reload",
+  "should_trigger": [
+    "caddy validate says EOF when I pipe the Caddyfile into docker exec.",
+    "How do I safely change the Caddyfile on the server without breaking the sites?"
+  ],
+  "should_not_trigger": [
+    "Write Apache rewrite rules.",
+    "Generate a self-signed certificate with OpenSSL."
+  ],
+  "tasks": [
+    {
+      "prompt": "Describe a safe procedure to change a Caddyfile used by a Docker container on a live server.",
+      "checklist": [
+        "Validates with the production container binary",
+        "Redirects the file into docker exec -i stdin",
+        "Handles imports/env placeholders with the same mounts and values",
+        "Keeps a backup and restores on failure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "skill": "security-headers-after-domain-migration",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Check our proxy headers: HSTS appears twice on one site and nosniff is missing on another.",
+        "picks": [
+          "security-headers-after-domain-migration"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "We moved the apps to a new domain and the sync feature stopped working, CSP maybe?",
+        "picks": [
+          "security-headers-after-domain-migration"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain the history of HTTPS.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Set up DKIM for my mail domain.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "After moving apps from old.example to new.example behind a new reverse proxy, audit headers and CSP.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Fetches headers per host and removes duplicates",
+            "pass": true,
+            "note": "Curl per host and removes duplicates."
+          },
+          {
+            "item": "Defines a baseline of security headers",
+            "pass": true,
+            "note": "Baseline headers defined."
+          },
+          {
+            "item": "Scans built bundles for old-domain references and compares with CSP connect-src",
+            "pass": true,
+            "note": "Scanner for old domain with CSP connect-src comparison."
+          },
+          {
+            "item": "Verifies in a browser console for CSP violations",
+            "pass": true,
+            "note": "Browser console CSP violation check."
+          }
+        ]
+      }
+    ]
+  }
+}

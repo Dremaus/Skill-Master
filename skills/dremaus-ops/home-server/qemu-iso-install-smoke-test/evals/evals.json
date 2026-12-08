@@ -1,0 +1,22 @@
+{
+  "skill": "qemu-iso-install-smoke-test",
+  "should_trigger": [
+    "Test my autoinstall ISO in QEMU before I write it to the pendrive.",
+    "The QEMU install test timed out on docker compose up --wait, is the ISO broken?"
+  ],
+  "should_not_trigger": [
+    "Set up KVM GPU passthrough for gaming.",
+    "Explain the difference between QEMU and VirtualBox licensing."
+  ],
+  "tasks": [
+    {
+      "prompt": "Two QEMU VMs (TCG, 4 vCPU each) on an 8-core host both ran the server ISO install; smoke test shows PASS=0 FAIL=27 and no first-boot marker. Decide what to do next.",
+      "checklist": [
+        "Identifies parallel TCG CPU contention as a likely artifact",
+        "Asks to read serial/journal evidence before blaming the payload",
+        "Recommends re-running a single VM or raising timeouts once",
+        "Keeps the same smoke test as the real server"
+      ]
+    }
+  ]
+}

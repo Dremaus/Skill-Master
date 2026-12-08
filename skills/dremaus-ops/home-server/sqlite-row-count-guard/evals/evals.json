@@ -1,0 +1,22 @@
+{
+  "skill": "sqlite-row-count-guard",
+  "should_trigger": [
+    "Before I run this migration on the production SQLite db, how do I make sure no rows are lost?",
+    "Add a data-loss gate to the deploy: compare table counts before and after."
+  ],
+  "should_not_trigger": [
+    "Design a PostgreSQL sharding strategy.",
+    "What is the difference between SQL JOIN types?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Write the safe procedure for deploying a schema migration to an app that stores data in a single SQLite file.",
+      "checklist": [
+        "Takes a consistent backup using the SQLite backup API or with writers stopped",
+        "Records row counts before and after",
+        "Fails or rolls back if a count decreases unexpectedly",
+        "Verifies the backup can be opened or restored"
+      ]
+    }
+  ]
+}

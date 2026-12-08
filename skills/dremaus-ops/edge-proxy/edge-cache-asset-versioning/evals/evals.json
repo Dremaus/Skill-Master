@@ -1,0 +1,22 @@
+{
+  "skill": "edge-cache-asset-versioning",
+  "should_trigger": [
+    "After deploy Cloudflare still serves the old site.css, users see the old design.",
+    "Add cache busting to my static portfolio so assets update when they change."
+  ],
+  "should_not_trigger": [
+    "How do I configure Redis caching for my API?",
+    "Explain HTTP/3 to me."
+  ],
+  "tasks": [
+    {
+      "prompt": "Make a static site behind Cloudflare always load fresh CSS/JS after deploy, working the same on Windows and Linux builds.",
+      "checklist": [
+        "Uses content hashes in asset URLs",
+        "Normalizes line endings before hashing",
+        "Keeps HTML short-cached",
+        "Verifies with response headers or a check mode"
+      ]
+    }
+  ]
+}

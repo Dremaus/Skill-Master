@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T17:40:09.071Z",
-  "totalSkills": 2110,
+  "generatedAt": "2026-12-07T22:42:36.267Z",
+  "totalSkills": 2135,
   "sources": [
     {
       "id": "nvidia",
@@ -149,6 +149,34 @@
       "skillCount": 28,
       "sizeBytes": 736742,
       "withScripts": 27,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "dremaus-ops",
+      "name": "Dremaus ops skills",
+      "description": "Operational skills distilled from real Claude Code sessions: home server and Cloudflare edge, git/CI gates, agent orchestration, Windows dev pitfalls, web apps, reports, edge IoT, debugging and privacy. Each skill ships evals and tested helper scripts.",
+      "homepage": "https://github.com/Dremaus/Skill-Master",
+      "repo": "https://github.com/Dremaus/Skill-Master.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Dremaus/Skill-Master/blob/main/LICENSE",
+      "tags": [
+        "dremaus",
+        "ops",
+        "homelab",
+        "git",
+        "ci",
+        "windows",
+        "iot",
+        "reports",
+        "privacy"
+      ],
+      "vendored": true,
+      "vendorPath": "skills/dremaus-ops",
+      "skillCount": 25,
+      "sizeBytes": 161356,
+      "withScripts": 6,
       "status": "active",
       "enabled": true
     },

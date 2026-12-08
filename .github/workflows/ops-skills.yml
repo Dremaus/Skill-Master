@@ -1,0 +1,87 @@
+name: ops-skills
+
+# Checks for the dremaus-ops skill pack (skills distilled from chat history).
+# Separate from validate.yml on purpose: lint, script tests on Linux and
+# Windows, the privacy scan and gitleaks over the pack.
+
+on:
+  pull_request:
+    paths:
+      - 'skills/dremaus-ops/**'
+      - 'scripts/ops-skills/**'
+      - 'tests/ops-skills-tooling.test.mjs'
+      - 'docs/OPS-SKILLS.md'
+      - '.github/workflows/ops-skills.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'skills/dremaus-ops/**'
+      - 'scripts/ops-skills/**'
+      - 'tests/ops-skills-tooling.test.mjs'
+      - 'docs/OPS-SKILLS.md'
+      - '.github/workflows/ops-skills.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint-and-test:
+    name: lint + script tests (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Keep LF line endings on Windows
+        run: git config --global core.autocrlf false
+
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Lint skills (frontmatter, triggers, sections, links, evals, duplicates)
+        run: node scripts/ops-skills/lint.mjs
+
+      - name: Pack catalog is up to date
+        run: node scripts/ops-skills/pack-readme.mjs --check
+
+      - name: Tooling tests
+        run: node --test tests/ops-skills-tooling.test.mjs
+
+      - name: Script tests
+        run: node scripts/ops-skills/run-script-tests.mjs
+
+  privacy:
+    name: privacy scan + gitleaks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Privacy scan (files)
+        run: node scripts/ops-skills/privacy-scan.mjs
+
+      - name: Privacy scan (commit e-mails in this PR)
+        if: github.event_name == 'pull_request'
+        run: node scripts/ops-skills/privacy-scan.mjs --git-range "${{ github.event.pull_request.base.sha }}..${{ github.event.pull_request.head.sha }}"
+
+      - name: gitleaks (pinned image)
+        run: |
+          for p in skills/dremaus-ops scripts/ops-skills tests/ops-skills-tooling.test.mjs; do
+            docker run --rm -v "$PWD:/repo" ghcr.io/gitleaks/gitleaks:v8.21.2 dir "/repo/$p" --redact --no-banner --exit-code 1
+          done

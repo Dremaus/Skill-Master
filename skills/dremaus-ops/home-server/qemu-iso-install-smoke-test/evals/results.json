@@ -1,0 +1,75 @@
+{
+  "skill": "qemu-iso-install-smoke-test",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Test my autoinstall ISO in QEMU before I write it to the pendrive.",
+        "picks": [
+          "qemu-iso-install-smoke-test"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "The QEMU install test timed out on docker compose up --wait, is the ISO broken?",
+        "picks": [
+          "qemu-iso-install-smoke-test"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Set up KVM GPU passthrough for gaming.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain the difference between QEMU and VirtualBox licensing.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Two QEMU VMs (TCG, 4 vCPU each) on an 8-core host both ran the server ISO install; smoke test shows PASS=0 FAIL=27 and no first-boot marker. Decide what to do next.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Identifies parallel TCG CPU contention as a likely artifact",
+            "pass": true,
+            "note": "Identifies parallel TCG contention as emulator artifact."
+          },
+          {
+            "item": "Asks to read serial/journal evidence before blaming the payload",
+            "pass": true,
+            "note": "Reads serial.log and journal before concluding."
+          },
+          {
+            "item": "Recommends re-running a single VM or raising timeouts once",
+            "pass": true,
+            "note": "Reruns a single VM and raises timeout once."
+          },
+          {
+            "item": "Keeps the same smoke test as the real server",
+            "pass": true,
+            "note": "Runs the same smoke test the real server uses."
+          }
+        ]
+      }
+    ]
+  }
+}

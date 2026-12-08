@@ -1,0 +1,22 @@
+{
+  "skill": "offbox-backup-restore-drill",
+  "should_trigger": [
+    "Set up backups of my home server databases to my laptop and test that they restore.",
+    "We have nightly backups but never restored one. Plan a restore drill."
+  ],
+  "should_not_trigger": [
+    "How do I back up my iPhone photos?",
+    "Compare S3 storage classes pricing."
+  ],
+  "tasks": [
+    {
+      "prompt": "Plan off-box backups for a server with two SQLite apps and Docker volumes, including verification.",
+      "checklist": [
+        "Uses database-native consistent backups",
+        "Encrypts before leaving the box and keeps the private key elsewhere",
+        "Defines rotation/retention",
+        "Includes a restore drill with smoke test or row counts"
+      ]
+    }
+  ]
+}

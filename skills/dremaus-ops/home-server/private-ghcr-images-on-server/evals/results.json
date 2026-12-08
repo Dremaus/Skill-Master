@@ -1,0 +1,75 @@
+{
+  "skill": "private-ghcr-images-on-server",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Set up my home server so it can pull private images from GitHub Container Registry.",
+        "picks": [
+          "private-ghcr-images-on-server"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "docker pull from ghcr.io says denied on my server, the repo is private.",
+        "picks": [
+          "private-ghcr-images-on-server"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain how OCI image layers work.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Publish a Docker image to Docker Hub from my laptop.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Write setup instructions for a server to pull private ghcr.io images, and what to do if the token is exposed.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses a token limited to read:packages",
+            "pass": true,
+            "note": "Token with only read:packages."
+          },
+          {
+            "item": "Logs in with --password-stdin without echoing the token",
+            "pass": true,
+            "note": "Silent read and docker login --password-stdin."
+          },
+          {
+            "item": "Restricts credential file permissions",
+            "pass": true,
+            "note": "chmod 600 ~/.docker/config.json."
+          },
+          {
+            "item": "Covers revoke-and-replace when the token leaks",
+            "pass": true,
+            "note": "Revoke, create new token, re-login, clean history."
+          }
+        ]
+      }
+    ]
+  }
+}

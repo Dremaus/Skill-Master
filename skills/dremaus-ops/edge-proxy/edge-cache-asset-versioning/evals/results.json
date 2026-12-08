@@ -1,0 +1,75 @@
+{
+  "skill": "edge-cache-asset-versioning",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "After deploy Cloudflare still serves the old site.css, users see the old design.",
+        "picks": [
+          "edge-cache-asset-versioning"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Add cache busting to my static portfolio so assets update when they change.",
+        "picks": [
+          "edge-cache-asset-versioning"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain HTTP/3 to me.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do I configure Redis caching for my API?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Make a static site behind Cloudflare always load fresh CSS/JS after deploy, working the same on Windows and Linux builds.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses content hashes in asset URLs",
+            "pass": true,
+            "note": "Content-hash ?v= in asset URLs."
+          },
+          {
+            "item": "Normalizes line endings before hashing",
+            "pass": true,
+            "note": "LF normalization before hashing."
+          },
+          {
+            "item": "Keeps HTML short-cached",
+            "pass": true,
+            "note": "HTML short-cached/no-cache."
+          },
+          {
+            "item": "Verifies with response headers or a check mode",
+            "pass": true,
+            "note": "--check mode and curl header verification."
+          }
+        ]
+      }
+    ]
+  }
+}

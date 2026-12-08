@@ -1,0 +1,23 @@
+{
+  "skill": "ubuntu-autoinstall-iso-debug",
+  "should_trigger": [
+    "My autoinstall ISO says checksum verification failed on the old laptop, works in QEMU. What now?",
+    "The Ubuntu installer crashes with apt exit 100 while running late-commands on the target laptop.",
+    "Install_fail during subiquity on legacy BIOS laptop, I only have photos of the screen."
+  ],
+  "should_not_trigger": [
+    "Write a Dockerfile for a Node.js app.",
+    "How do I partition a disk for dual boot with Windows 11?"
+  ],
+  "tasks": [
+    {
+      "prompt": "A remastered Ubuntu 24.04 autoinstall ISO fails on an old laptop with \"checksum verification failed\" and later apt exit 100 in late-commands. The laptop has no Ethernet cable. Give a fix plan.",
+      "checklist": [
+        "Explains regenerating md5sum.txt after modifying the ISO",
+        "Identifies missing installer network as cause of apt exit 100 and offers USB tethering or offline packages",
+        "Asks for or names specific installer log files instead of guessing",
+        "Includes a QEMU re-test before rewriting the USB stick"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "skill": "cloudflare-tunnel-home-exposure",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "How should I expose 7 small web apps from my home laptop server to the internet? No port forwarding if possible.",
+        "picks": [
+          "cloudflare-tunnel-home-exposure"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Set up cloudflared for my home server and move the sites from the VPS.",
+        "picks": [
+          "cloudflare-tunnel-home-exposure"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Configure an AWS Application Load Balancer.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do I speed up my home Wi-Fi?",
+        "picks": [
+          "homelab-network-setup"
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Plan exposing a home server with 5 static sites and 2 private admin apps to the internet.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Recommends a tunnel instead of port forwarding and names the TLS-termination trade-off",
+            "pass": true,
+            "note": "Tunnel over port forwarding; notes Cloudflare terminates TLS."
+          },
+          {
+            "item": "Protects private apps with an access layer (e.g., Cloudflare Access)",
+            "pass": true,
+            "note": "Cloudflare Access for admin apps."
+          },
+          {
+            "item": "Treats the tunnel token as a secret and covers rotation on leak",
+            "pass": true,
+            "note": "Token secret; delete/recreate on leak."
+          },
+          {
+            "item": "Keeps old hosting as rollback and cuts over incrementally",
+            "pass": true,
+            "note": "Old hosting as rollback; incremental cutover."
+          }
+        ]
+      }
+    ]
+  }
+}

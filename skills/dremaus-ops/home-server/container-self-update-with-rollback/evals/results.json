@@ -1,0 +1,80 @@
+{
+  "skill": "container-self-update-with-rollback",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Our fleet-update script rolls back every night even though the new image looks fine. Why?",
+        "picks": [
+          "container-self-update-with-rollback"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Build a nightly docker compose updater for my home server that rolls back if health checks fail.",
+        "picks": [
+          "container-self-update-with-rollback"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain Kubernetes rolling updates.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Write a GitHub Actions workflow to publish an npm package.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Write the design (steps and gates) for a systemd-timer updater for 8 containers on one server, including rollback.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Records previous image digests before pulling",
+            "pass": true,
+            "note": "Snapshots digests before pulling."
+          },
+          {
+            "item": "Backs up data and compares row counts",
+            "pass": true,
+            "note": "Backs up SQLite or pg_dump and compares row counts."
+          },
+          {
+            "item": "Gates on health status and an HTTP smoke test",
+            "pass": true,
+            "note": "Health gate plus HTTP smoke test gate."
+          },
+          {
+            "item": "Rolls back automatically and logs the reason",
+            "pass": true,
+            "note": "Restores previous digests on any gate failure and logs ROLLBACK reason."
+          },
+          {
+            "item": "Uses a lock to prevent overlapping runs",
+            "pass": true,
+            "note": "flock -n lock in the service."
+          }
+        ]
+      }
+    ]
+  }
+}

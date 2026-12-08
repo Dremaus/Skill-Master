@@ -1,0 +1,75 @@
+{
+  "skill": "offbox-backup-restore-drill",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Set up backups of my home server databases to my laptop and test that they restore.",
+        "picks": [
+          "offbox-backup-restore-drill"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "We have nightly backups but never restored one. Plan a restore drill.",
+        "picks": [
+          "offbox-backup-restore-drill"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "How do I back up my iPhone photos?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Compare S3 storage classes pricing.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Plan off-box backups for a server with two SQLite apps and Docker volumes, including verification.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses database-native consistent backups",
+            "pass": true,
+            "note": "sqlite3 .backup used, not cp."
+          },
+          {
+            "item": "Encrypts before leaving the box and keeps the private key elsewhere",
+            "pass": true,
+            "note": "age encryption with public key; private key kept off the server."
+          },
+          {
+            "item": "Defines rotation/retention",
+            "pass": true,
+            "note": "7 daily and 4 weekly retention."
+          },
+          {
+            "item": "Includes a restore drill with smoke test or row counts",
+            "pass": true,
+            "note": "Restore drill with smoke test and row count comparison."
+          }
+        ]
+      }
+    ]
+  }
+}

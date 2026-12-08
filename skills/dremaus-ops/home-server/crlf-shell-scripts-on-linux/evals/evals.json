@@ -1,0 +1,22 @@
+{
+  "skill": "crlf-shell-scripts-on-linux",
+  "should_trigger": [
+    "My deploy script fails on the VPS with $'\\r': command not found.",
+    "Check the repo for CRLF in shell scripts before I upload them to the server."
+  ],
+  "should_not_trigger": [
+    "Explain Unicode normalization.",
+    "Configure VS Code tabs vs spaces."
+  ],
+  "tasks": [
+    {
+      "prompt": "Shell scripts written on Windows fail on Linux. Fix the cause permanently and the current files.",
+      "checklist": [
+        "Adds .gitattributes eol=lf rules",
+        "Detects and converts CRLF before upload",
+        "Verifies with hashes on the server",
+        "Avoids editing on the server through fragile quoting"
+      ]
+    }
+  ]
+}

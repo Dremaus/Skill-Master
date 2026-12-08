@@ -1,0 +1,76 @@
+{
+  "skill": "caddy-path-prefix-hosting",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Under /en/ my site loads but CSS returns 404 in Caddy. handle or handle_path?",
+        "picks": [
+          "caddy-path-prefix-hosting"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Serve a Vite app built with base /app/ behind Caddy on the same domain as the landing page.",
+        "picks": [
+          "caddy-path-prefix-hosting",
+          "pwa-base-path-build"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write an nginx config for PHP-FPM.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain what a CDN is.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Write Caddy config for example.com serving a Polish site at /pl/ (files at /srv/site), English at /en/ (files at /srv/site/en) and redirecting / to /pl/.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses handle_path for the stripped prefix and handle where files keep the prefix",
+            "pass": true,
+            "note": "handle_path for /pl, handle for /en."
+          },
+          {
+            "item": "Adds trailing-slash redirect for the bare prefix",
+            "pass": true,
+            "note": "redir /pl and /en to trailing slash."
+          },
+          {
+            "item": "Redirects root to the default language",
+            "pass": true,
+            "note": "redir / to /pl/."
+          },
+          {
+            "item": "Includes curl-based checks",
+            "pass": true,
+            "note": "curl checks listed."
+          }
+        ]
+      }
+    ]
+  }
+}
