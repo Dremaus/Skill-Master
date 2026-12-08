@@ -5,7 +5,7 @@
       "repo": "https://github.com/anthropics/skills.git",
       "ref": "main",
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-      "syncedAt": "2026-12-07T17:36:51.230Z",
+      "syncedAt": "2026-12-08T20:26:24.489Z",
       "license": "NOASSERTION",
       "sparse": [
         "skills/**"
@@ -14,8 +14,8 @@
     "knowledge-work": {
       "repo": "https://github.com/anthropics/knowledge-work-plugins.git",
       "ref": "main",
-      "commit": "93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6",
-      "syncedAt": "2026-12-07T17:36:52.587Z",
+      "commit": "dd766e19e97d2aec04c83df34fbde08760e13171",
+      "syncedAt": "2026-12-08T20:26:26.092Z",
       "license": "Apache-2.0",
       "sparse": [
         "*/skills/**",
@@ -26,7 +26,7 @@
       "repo": "https://github.com/vercel-labs/agent-skills.git",
       "ref": "main",
       "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "syncedAt": "2026-12-07T17:36:53.782Z",
+      "syncedAt": "2026-12-08T20:26:27.316Z",
       "license": "NOASSERTION",
       "sparse": [
         "skills/**"
@@ -36,7 +36,7 @@
       "repo": "https://github.com/huggingface/skills.git",
       "ref": "main",
       "commit": "8ab9f63527603e0422cbc81aa275a1c11dcffa64",
-      "syncedAt": "2026-12-07T17:36:56.671Z",
+      "syncedAt": "2026-12-08T20:26:28.715Z",
       "license": "Apache-2.0",
       "sparse": [
         "skills/**"
@@ -46,7 +46,7 @@
       "repo": "https://github.com/openai/plugins.git",
       "ref": "main",
       "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
-      "syncedAt": "2026-12-07T17:36:58.735Z",
+      "syncedAt": "2026-12-08T20:26:31.741Z",
       "license": "NOASSERTION",
       "sparse": [
         "plugins/*/skills/**",
@@ -56,8 +56,8 @@
     "nvidia": {
       "repo": "https://github.com/NVIDIA/skills.git",
       "ref": "main",
-      "commit": "2fca8df46d0a5b087d05318115c1c95491243853",
-      "syncedAt": "2026-12-07T17:38:56.846Z",
+      "commit": "27b6f9cdf524edaaabdd6a35a7eba42aecd76421",
+      "syncedAt": "2026-12-08T20:27:16.537Z",
       "license": "Apache-2.0",
       "sparse": [
         "skills/**",
@@ -67,8 +67,8 @@
     "cloudflare": {
       "repo": "https://github.com/cloudflare/skills.git",
       "ref": "main",
-      "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
-      "syncedAt": "2026-12-07T17:38:58.540Z",
+      "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "syncedAt": "2026-12-08T20:27:31.210Z",
       "license": "Apache-2.0",
       "sparse": [
         "skills/**"
@@ -77,8 +77,8 @@
     "microsoft": {
       "repo": "https://github.com/microsoft/skills.git",
       "ref": "main",
-      "commit": "47eb3888eb42aef074fcb617931bf6e5934e45d9",
-      "syncedAt": "2026-12-07T17:39:12.831Z",
+      "commit": "97ff865966d669c47be27703977f30df64d3533b",
+      "syncedAt": "2026-12-08T20:28:00.127Z",
       "license": "MIT",
       "sparse": [
         ".github/plugins/*/skills/**"
@@ -87,8 +87,8 @@
     "aws-cao": {
       "repo": "https://github.com/awslabs/cli-agent-orchestrator.git",
       "ref": "main",
-      "commit": "141e35b75910a541c973100784ba7a747254025d",
-      "syncedAt": "2026-12-07T17:39:17.216Z",
+      "commit": "452fae8f69a4e5ccf6bd7b2140f69e10ef76c5ad",
+      "syncedAt": "2026-12-08T20:28:03.273Z",
       "license": "Apache-2.0",
       "sparse": [
         "skills/**",
@@ -98,8 +98,8 @@
     "chrome-devtools": {
       "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
       "ref": "main",
-      "commit": "f5ca95af0bbf0a909f0d5a142c591f598399d58a",
-      "syncedAt": "2026-12-07T17:39:20.818Z",
+      "commit": "df9c2410fd016eb67514afb07f5b2d8c548b6cc7",
+      "syncedAt": "2026-12-08T20:28:08.813Z",
       "license": "Apache-2.0",
       "sparse": [
         "skills/**"
@@ -108,8 +108,8 @@
     "graphify": {
       "repo": "https://github.com/Graphify-Labs/graphify.git",
       "ref": "v8",
-      "commit": "da1245e367935c31d41d6ec99d9d9b6f6f213134",
-      "syncedAt": "2026-12-07T17:39:26.740Z",
+      "commit": "b2d70c5cfb1c125f26d323da933844a23802487d",
+      "syncedAt": "2026-12-08T20:28:24.542Z",
       "license": "Apache-2.0",
       "sparse": [
         "skills/graphify/**"
@@ -118,8 +118,8 @@
     "plannotator": {
       "repo": "https://github.com/backnotprop/plannotator.git",
       "ref": "main",
-      "commit": "6eae5f344fb0910e41af0d005aee03fca40db951",
-      "syncedAt": "2026-12-07T17:39:30.831Z",
+      "commit": "c7c081a7762c7b7e35ccf31bed4c54900bc5feec",
+      "syncedAt": "2026-12-08T20:28:27.004Z",
       "license": "Apache-2.0",
       "sparse": [
         ".agents/skills/**",
@@ -133,7 +133,7 @@
       "repo": "https://github.com/plannotator/effective-html.git",
       "ref": "main",
       "commit": "5ce160a3e76dc1c0f9301f8a1903704ec607636a",
-      "syncedAt": "2026-12-07T17:39:32.302Z",
+      "syncedAt": "2026-12-08T20:28:28.206Z",
       "license": "MIT",
       "sparse": [
         "skills/**"
@@ -143,7 +143,7 @@
       "repo": "https://github.com/plannotator/write-better.git",
       "ref": "main",
       "commit": "8f0ed399053508e3f4abda0a58b91c5393f9c871",
-      "syncedAt": "2026-12-07T17:39:34.628Z",
+      "syncedAt": "2026-12-08T20:28:29.400Z",
       "license": "MIT",
       "sparse": [
         "skills/**"
@@ -153,7 +153,7 @@
       "repo": "https://github.com/Aaryan-Kapoor/it.git",
       "ref": "master",
       "commit": "03c6c9b69147dee90a424e235df8fa9e40c7870e",
-      "syncedAt": "2026-12-07T17:39:38.423Z",
+      "syncedAt": "2026-12-08T20:28:30.879Z",
       "license": "NOASSERTION",
       "sparse": [
         "addons/skill/**"
@@ -162,8 +162,8 @@
     "home-assistant": {
       "repo": "https://github.com/home-assistant/core.git",
       "ref": "dev",
-      "commit": "862a1b760eadbb2693b34d615385d23a9e1ad0a5",
-      "syncedAt": "2026-12-07T17:39:46.840Z",
+      "commit": "f9c197a437952dcede7d6f16364c77baef666d70",
+      "syncedAt": "2026-12-08T20:28:32.771Z",
       "license": "Apache-2.0",
       "sparse": [
         ".claude/skills/**"
@@ -173,7 +173,7 @@
       "repo": "https://github.com/obra/superpowers.git",
       "ref": "main",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "syncedAt": "2026-12-07T17:39:49.225Z",
+      "syncedAt": "2026-12-08T20:28:36.735Z",
       "license": "MIT",
       "sparse": [
         "skills/**"
@@ -182,13 +182,38 @@
     "blender-skills": {
       "repo": "https://github.com/el4cteo/blender-skills.git",
       "ref": "main",
-      "commit": "9e2c3aa216bafc7561287b1dcd3a40a09e69f508",
-      "syncedAt": "2026-12-07T17:39:51.773Z",
+      "commit": "6a3a46fe136f07a00f27ac961d6cb3762057e7a0",
+      "syncedAt": "2026-12-08T20:29:00.230Z",
       "license": "MIT",
       "sparse": [
         "skills/**"
       ]
+    },
+    "claudekit-ui": {
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "ref": "dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7",
+      "commit": "dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7",
+      "syncedAt": "2026-12-08T20:33:16.845Z",
+      "license": "Apache-2.0",
+      "sparse": [
+        ".claude/skills/ui-styling/**"
+      ]
+    },
+    "claudekit": {
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "ref": "dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7",
+      "commit": "dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7",
+      "syncedAt": "2026-12-08T20:33:09.127Z",
+      "license": "MIT",
+      "sparse": [
+        ".claude/skills/design/**",
+        ".claude/skills/design-system/**",
+        ".claude/skills/brand/**",
+        ".claude/skills/banner-design/**",
+        ".claude/skills/slides/**",
+        ".claude/skills/ui-ux-pro-max/**"
+      ]
     }
   },
-  "generatedAt": "2026-12-07T17:39:51.775Z"
+  "generatedAt": "2026-12-08T20:33:16.848Z"
 }

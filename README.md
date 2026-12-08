@@ -37,30 +37,30 @@ Wszystkie zdalne źródła są przypięte do konkretnych commitów w `sources.lo
 ## What is inside
 
 <!-- STATS:START -->
-**2,218 skills** from **25 active sources**.
+**2,235 skills** from **27 active sources**.
 
 | Metric | Value |
 |---|---:|
-| Skills | 2,218 |
-| Active sources | 25 |
-| Vendored (offline) | 499 |
-| Pinned / fetched | 1,719 |
-| Skills with scripts | 488 |
-| Skills with references | 858 |
-| Indexed size | 190 MB |
-| Catalog generated | 2026-12-07T22:43:55.514Z |
+| Skills | 2,235 |
+| Active sources | 27 |
+| Vendored (offline) | 501 |
+| Pinned / fetched | 1,734 |
+| Skills with scripts | 497 |
+| Skills with references | 869 |
+| Indexed size | 202 MB |
+| Catalog generated | 2026-12-08T20:33:38.996Z |
 
 | Top sources | Skills |
 |---|---:|
-| NVIDIA Skills | 551 |
+| NVIDIA Skills | 557 |
 | OpenAI Plugins | 536 |
 | Everything Claude Code (ECC) | 328 |
 | Anthropic Knowledge Work Plugins | 252 |
-| Microsoft Skills | 202 |
-| Dremaus ops skills | 108 |
+| Microsoft Skills | 203 |
+| Dremaus ops skills | 110 |
 | Dremaus assistant skills | 54 |
 | Blender Skills | 28 |
-| Cloudflare Skills | 24 |
+| Cloudflare Skills | 25 |
 | AWS CLI Agent Orchestrator | 20 |
 <!-- STATS:END -->
 
@@ -149,15 +149,15 @@ Every command supports `--json` for scripting.
 <!-- SOURCES:START -->
 | Source | Skills | License | Mode | Upstream |
 |---|---:|---|---|---|
-| NVIDIA Skills | 551 | Apache-2.0 | pinned fetch | [nvidia](https://github.com/NVIDIA/skills) |
+| NVIDIA Skills | 557 | Apache-2.0 | pinned fetch | [nvidia](https://github.com/NVIDIA/skills) |
 | OpenAI Plugins | 536 | NOASSERTION | pinned fetch | [openai](https://github.com/openai/plugins) |
 | Everything Claude Code (ECC) | 328 | MIT | vendored | [ecc](https://github.com/affaan-m/ECC) |
 | Anthropic Knowledge Work Plugins | 252 | Apache-2.0 | pinned fetch | [knowledge-work](https://github.com/anthropics/knowledge-work-plugins) |
-| Microsoft Skills | 202 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
-| Dremaus ops skills | 108 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
+| Microsoft Skills | 203 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
+| Dremaus ops skills | 110 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
 | Dremaus assistant skills | 54 | MIT | vendored | [dremaus](https://github.com/Dremaus/Skill-Master) |
 | Blender Skills | 28 | MIT | pinned fetch | [blender-skills](https://github.com/el4cteo/blender-skills) |
-| Cloudflare Skills | 24 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
+| Cloudflare Skills | 25 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
 | AWS CLI Agent Orchestrator | 20 | Apache-2.0 | pinned fetch | [aws-cao](https://github.com/awslabs/cli-agent-orchestrator) |
 | Anthropic Skills | 19 | NOASSERTION | pinned fetch | [anthropic-skills](https://github.com/anthropics/skills) |
 | Hugging Face Skills | 18 | Apache-2.0 | pinned fetch | [huggingface](https://github.com/huggingface/skills) |
@@ -167,10 +167,12 @@ Every command supports `--json` for scripting.
 | Vercel Agent Skills | 9 | NOASSERTION | pinned fetch | [vercel](https://github.com/vercel-labs/agent-skills) |
 | Chrome DevTools MCP Skills | 8 | Apache-2.0 | pinned fetch | [chrome-devtools](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | Plannotator Effective HTML | 8 | MIT | pinned fetch | [effective-html](https://github.com/plannotator/effective-html) |
+| ClaudeKit design skills | 6 | MIT | pinned fetch | [claudekit](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 | REA - Reverse Engineer Anything | 6 | MIT | vendored | [rea](https://github.com/morluto/rea) |
 | Plannotator Write Better | 2 | MIT | pinned fetch | [write-better](https://github.com/plannotator/write-better) |
 | Anatomy | 1 | MIT | vendored | [anatomy](https://github.com/wheresryan22/anatomy) |
 | book-to-skill | 1 | MIT | vendored | [book-to-skill](https://github.com/virgiliojr94/book-to-skill) |
+| ClaudeKit UI styling | 1 | Apache-2.0 | pinned fetch | [claudekit-ui](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 | Graphify | 1 | Apache-2.0 | pinned fetch | [graphify](https://github.com/Graphify-Labs/graphify) |
 | It — agent as an app | 1 | NOASSERTION | pinned fetch | [itcan-do](https://github.com/Aaryan-Kapoor/it) |
 | unslop-anything | 1 | MIT | vendored | [unslop](https://github.com/erkamyaman/unslop-anything) |

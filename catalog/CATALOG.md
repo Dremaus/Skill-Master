@@ -1,8 +1,8 @@
 # Skill Master Catalog
 
-Generated: 2026-12-07T22:43:55.514Z
+Generated: 2026-12-08T20:33:38.996Z
 
-**2218 skills** from **25 active sources**. 499 are vendored in this repository; 1719 are fetched from pinned upstream commits.
+**2235 skills** from **27 active sources**. 501 are vendored in this repository; 1734 are fetched from pinned upstream commits.
 
 Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 
@@ -10,15 +10,15 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 
 | Source | Skills | License | Mode | Upstream |
 |---|---:|---|---|---|
-| NVIDIA Skills | 551 | Apache-2.0 | pinned fetch | [nvidia](https://github.com/NVIDIA/skills) |
+| NVIDIA Skills | 557 | Apache-2.0 | pinned fetch | [nvidia](https://github.com/NVIDIA/skills) |
 | OpenAI Plugins | 536 | NOASSERTION | pinned fetch | [openai](https://github.com/openai/plugins) |
 | Everything Claude Code (ECC) | 328 | MIT | vendored | [ecc](https://github.com/affaan-m/ECC) |
 | Anthropic Knowledge Work Plugins | 252 | Apache-2.0 | pinned fetch | [knowledge-work](https://github.com/anthropics/knowledge-work-plugins) |
-| Microsoft Skills | 202 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
-| Dremaus ops skills | 108 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
+| Microsoft Skills | 203 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
+| Dremaus ops skills | 110 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
 | Dremaus assistant skills | 54 | MIT | vendored | [dremaus](https://github.com/Dremaus/Skill-Master) |
 | Blender Skills | 28 | MIT | pinned fetch | [blender-skills](https://github.com/el4cteo/blender-skills) |
-| Cloudflare Skills | 24 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
+| Cloudflare Skills | 25 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
 | AWS CLI Agent Orchestrator | 20 | Apache-2.0 | pinned fetch | [aws-cao](https://github.com/awslabs/cli-agent-orchestrator) |
 | Anthropic Skills | 19 | NOASSERTION | pinned fetch | [anthropic-skills](https://github.com/anthropics/skills) |
 | Hugging Face Skills | 18 | Apache-2.0 | pinned fetch | [huggingface](https://github.com/huggingface/skills) |
@@ -28,16 +28,18 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | Vercel Agent Skills | 9 | NOASSERTION | pinned fetch | [vercel](https://github.com/vercel-labs/agent-skills) |
 | Chrome DevTools MCP Skills | 8 | Apache-2.0 | pinned fetch | [chrome-devtools](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | Plannotator Effective HTML | 8 | MIT | pinned fetch | [effective-html](https://github.com/plannotator/effective-html) |
+| ClaudeKit design skills | 6 | MIT | pinned fetch | [claudekit](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 | REA - Reverse Engineer Anything | 6 | MIT | vendored | [rea](https://github.com/morluto/rea) |
 | Plannotator Write Better | 2 | MIT | pinned fetch | [write-better](https://github.com/plannotator/write-better) |
 | Anatomy | 1 | MIT | vendored | [anatomy](https://github.com/wheresryan22/anatomy) |
 | book-to-skill | 1 | MIT | vendored | [book-to-skill](https://github.com/virgiliojr94/book-to-skill) |
+| ClaudeKit UI styling | 1 | Apache-2.0 | pinned fetch | [claudekit-ui](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 | Graphify | 1 | Apache-2.0 | pinned fetch | [graphify](https://github.com/Graphify-Labs/graphify) |
 | It — agent as an app | 1 | NOASSERTION | pinned fetch | [itcan-do](https://github.com/Aaryan-Kapoor/it) |
 | unslop-anything | 1 | MIT | vendored | [unslop](https://github.com/erkamyaman/unslop-anything) |
 | Scraping APIs for Developers | 0 | NOASSERTION | pinned fetch | [scraping-apis](https://github.com/cporter202/scraping-apis-for-dev) |
 
-## NVIDIA Skills (551)
+## NVIDIA Skills (557)
 
 > Hundreds of NVIDIA skills sourced from product repositories: CUDA, DOCA, NIM, NeMo, Omniverse, RAPIDS, networking and AI infrastructure.
 
@@ -143,6 +145,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `nvidia/deepstream-profile-pipeline` | deepstream-profile-pipeline | Profile a DeepStream pipeline with Nsight Systems and derive its configs from the measurement. Use when the user asks for an efficient, performant, o… | data, nvidia, sales |
 | `nvidia/deepstream-run-mv3dt` | deepstream-run-mv3dt | Run and operate the DeepStream Multi-View 3D Tracking reference app, also known as MV3DT. Use when the user asks to set up prerequisites, run shipped… | design, nvidia |
 | `nvidia/deepstream-sop` | deepstream-sop | Use this skill when building, deploying, evaluating, debugging, or measuring latency for the DeepStream SOP Inference Microservice — a GPU-accelerate… | data, docker, gpu, legal, ml, nvidia |
+| `nvidia/deploy-dynamo-recipe` | deploy-dynamo-recipe | Deploy one DynamoGraphDeployment (DGD) manifest on Kubernetes and prove it with a gated OpenAI-compatible smoke test. Supports standalone deployment … | devops, kubernetes, nvidia, testing |
 | `nvidia/dgx-spark-skills` | dgx-spark-skills | Use for NVIDIA DGX Spark and related GB10 system identification, capacity, troubleshooting, known issues, updates, recovery, playbooks, examples, NVI… | gpu, nvidia |
 | `nvidia/dicom-metadata-extract` | dicom-metadata-extract | Used for extracting selected metadata from one DICOM file and flagging standard-tag PHI presence. Not for anonymization or clinical use. | nvidia |
 | `nvidia/dicom-series-preflight` | dicom-series-preflight | Used for header-only preflight of one DICOM series folder before conversion or inference. Not for de-identification or clinical clearance. | ml, nvidia |
@@ -204,10 +207,10 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `nvidia/doca-urom-svc` | doca-urom-svc | Operate the DOCA UROM Service container on BlueField Arm for remote memory operations (puts, gets, atomics, collectives) enqueued by a paired host us… | design, docker, nvidia, security |
 | `nvidia/doca-verbs` | doca-verbs | Raw verbs inside DOCA Core (doca-verbs): direct control of QP, CQ, PD, SRQ and address-handle objects through doca_verbs_context and doca_verbs_qp_cr… | nvidia |
 | `nvidia/doca-version` | doca-version | DOCA version handling: detect the installed release and validate the four-way match across pkg-config doca-common, applications/VERSION, doca_caps --… | nvidia, orchestration |
+| `nvidia/dynamo-agent-harness` | dynamo-agent-harness | Drives persistent Claude Code, Codex, or OpenCode agent sessions through a Dynamo OpenAI/Anthropic-compatible endpoint over Agent Client Protocol (AC… | frontend, llm, ml, nvidia |
+| `nvidia/dynamo-frontend-benchmark` | dynamo-frontend-benchmark | Benchmark and profile the Dynamo frontend (dynamo.frontend HTTP + tokenizer + KV router) against mock workers (dynamo.mocker). Use when measuring fro… | frontend, gpu, kubernetes, nvidia, performance, testing |
 | `nvidia/dynamo-interconnect-check` | dynamo-interconnect-check | Validate that a Dynamo disaggregated deployment's NIXL/UCX/NCCL interconnect is ready for RDMA/NVLink serving by inspecting manifest transport enviro… | devops, nvidia |
-| `nvidia/dynamo-recipe-runner` | dynamo-recipe-runner | Select, validate, patch, and deploy existing NVIDIA Dynamo Kubernetes recipes. Use for model/backend/GPU/deployment-mode recipe bring-up; use router-… | devops, gpu, kubernetes, ml, nvidia |
 | `nvidia/dynamo-router-starter` | dynamo-router-starter | Configure or patch Dynamo frontend router modes (round-robin, KV-aware, least-loaded, device-aware-weighted) via CLI flags or Kubernetes manifests, a… | devops, frontend, kubernetes, nvidia |
-| `nvidia/dynamo-troubleshoot` | dynamo-troubleshoot | Diagnose failed or unhealthy Dynamo deployments. Use when pods, model-cache jobs, PVCs, workers, frontend/router health, endpoints, or benchmark jobs… | devops, frontend, ml, nvidia |
 | `nvidia/earth2studio-create-datasource` | earth2studio-create-datasource | Create and validate Earth2Studio data source wrappers (DataSource, ForecastSource, DataFrameSource, ForecastFrameSource) from remote stores. Do NOT u… | data, ml, nvidia |
 | `nvidia/earth2studio-create-diagnostic` | earth2studio-create-diagnostic | Create Earth2Studio diagnostic model wrappers for single-step data transformations, including simple derived diagnostics, packaged AutoModel diagnost… | data, ml, nvidia |
 | `nvidia/earth2studio-create-prognostic` | earth2studio-create-prognostic | Create Earth2Studio prognostic (time-stepping forecast) model wrappers. Do NOT use for diagnostic models, data sources, or installation. | data, ml, nvidia |
@@ -234,6 +237,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `nvidia/fastgen-setup` | fastgen-setup | Set up or repair an NVIDIA FastGen environment for a chosen task: Docker or Conda installation, credentials and model access, weight and dataset down… | docker, gpu, ml, nvidia, testing |
 | `nvidia/fastgen-train` | fastgen-train | Run, resume or troubleshoot NVIDIA FastGen training: SFT or distillation with train.py, bounded smoke tests, distributed launches, checkpoints, valid… | gpu, ml, nvidia, testing |
 | `nvidia/fastgen-validate` | fastgen-validate | Validate NVIDIA FastGen integrations and training quality: numerical parity against reference implementations, seeded side-by-side media, gradient an… | gpu, ml, nvidia, testing |
+| `nvidia/find-serving-recipe` | find-serving-recipe | Answers "for this model, this hardware, this GPU budget and this workload, what is the best known serving configuration, and how much do I trust it?"… | gpu, ml, nvidia |
 | `nvidia/foundationpose-pipeline` | foundationpose-pipeline | Adapt BOP datasets, run the FoundationPose perception pipeline with TAO depth, and evaluate or re-score pose results. Use for dataset runs and result… | data, nvidia, sales |
 | `nvidia/foundationpose-setup` | foundationpose-setup | Install or repair the FoundationPose perception pipeline and build its FoundationStereo TensorRT engines. Use for SAM3/TAO dependency conflicts, CUDA… | data, gpu, nvidia, sales |
 | `nvidia/g-assist-mcp-skill` | g-assist-mcp-skill | Use this skill to check or change this machine's NVIDIA display and GPU settings, such as resolution, refresh rate, V-Sync, G-SYNC, brightness, color… | gpu, mcp, nvidia, performance |
@@ -241,8 +245,8 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `nvidia/holoscan-install-conda` | holoscan-install-conda | Handle Holoscan SDK 5.x Conda installation requests: explain 5.0 package unavailability, check later releases, and select a supported installation me… | nvidia |
 | `nvidia/holoscan-install-container` | holoscan-install-container | Install and verify the Holoscan SDK 5.x CUDA 13 development container after checking release availability and host compatibility. | docker, gpu, nvidia |
 | `nvidia/holoscan-install-debian` | holoscan-install-debian | Install Holoscan SDK 5.x native C++ Debian packages on Ubuntu 24.04, choosing the full SDK or matching modular packages. | nvidia |
-| `nvidia/holoscan-install-source` | holoscan-install-source | Build and verify Holoscan SDK 5.x from an explicit source ref with the repository run wrapper; use for Early Access or SDK development. | nvidia |
-| `nvidia/holoscan-install-wheel` | holoscan-install-wheel | Install Holoscan SDK 5.x CUDA 13 Python wheels in an isolated environment, choosing the full stack or version-matched components. | gpu, nvidia, python |
+| `nvidia/holoscan-install-source` | holoscan-install-source | Build Holoscan SDK 5.x or compatible Camera and Multimedia companion modules from explicit source refs using each repository's build instructions. | nvidia |
+| `nvidia/holoscan-install-wheel` | holoscan-install-wheel | Install Holoscan SDK 5.x or compatible Holoscan Camera CUDA 13 Python wheels in an isolated environment, selecting published versions and supported b… | gpu, nvidia, python |
 | `nvidia/holoscan-module-lifecycle` | holoscan-module-lifecycle | Develop external Holoscan Modules with the Holoscan CLI and use them in Holoscan applications: scaffold, test, Python bindings, DEB/WHEEL packaging, … | nvidia, python, testing |
 | `nvidia/holoscan-setup` | holoscan-setup | Assess a host and choose a Holoscan SDK 5.x installation method using release availability, CUDA 13 compatibility, and component needs. | gpu, nvidia |
 | `nvidia/hsb-app` | hsb-app | Discover and run Holoscan Sensor Bridge example applications on a connected devkit. Filters available apps by the user's platform, HSB software versi… | nvidia, research |
@@ -469,6 +473,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `nvidia/physicsnemo-discover` | physicsnemo-discover | Official NVIDIA-authored guidance for navigating PhysicsNeMo — pick the model, datapipe, or example for a SciML/AI4Science task (surrogates, forecast… | gpu, ml, nvidia |
 | `nvidia/physicsnemo-shard-tensor` | physicsnemo-shard-tensor | Official NVIDIA-authored guidance for PhysicsNeMo ShardTensor domain parallelism — integrate domain parallelism into training/inference scripts (new … | gpu, ml, nvidia, testing |
 | `nvidia/portfolio-optimization` | portfolio-optimization | Use when a user asks to build, optimize, backtest, rebalance, or analyze a stock portfolio with Mean-CVaR, Mean-Variance/SOCP variance caps, efficien… | gpu, nvidia, performance |
+| `nvidia/profile-with-nsight-operator` | profile-with-nsight-operator | Use to profile, trace, or run Nsight Systems (nsys) on a Dynamo frontend, router, or worker on Kubernetes. Inspect pod labels with kubectl, configure… | devops, frontend, kubernetes, nvidia, testing |
 | `nvidia/pva-build-test` | pva-build-test | Build and verify an NVIDIA PVA operator with the public PVA SDK. Use alone or from OpGen. Run optional EMU correctness, a fresh L4T build with the NV… | gpu, nvidia, performance, testing |
 | `nvidia/pva-debug` | pva-debug | Diagnose and narrowly repair one reproduced NVIDIA PVA operator failure. Use from OpGen or manually for compile, link, cuPVA lifecycle, dataflow, DMA… | gpu, nvidia, performance, testing |
 | `nvidia/pva-doctor` | pva-doctor | Check whether a host is ready for requested NVIDIA PVA work. Use before Spec, OpGen, Build-Test, or Debug. Verify references to the installed SDK doc… | gpu, nvidia, testing, writing |
@@ -583,7 +588,10 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `nvidia/tilegym-monkey-patch-kernels-to-transformers` | tilegym-monkey-patch-kernels-to-transformers | Integrate TileGym kernels into Hugging Face `transformers` models by replacing the library's submodule(s) and certain class(es)' implementations, and… | ml, nvidia |
 | `nvidia/triton-onnx-model-repository` | triton-onnx-model-repository | Deploy a user's ONNX file as a working Triton Inference Server endpoint, end to end. Use when the user has a .onnx file and wants it served, wants a … | ml, nvidia |
 | `nvidia/triton-pytorch-model-repository` | triton-pytorch-model-repository | Deploy a user's PyTorch model as a working Triton Inference Server endpoint, end to end. Use when the user has a TorchScript .pt file or a PT2 archiv… | ml, nvidia |
+| `nvidia/troubleshoot-dynamo` | troubleshoot-dynamo | Diagnose failed or unhealthy Dynamo deployments using read-only evidence collection. Use when pods, model-cache jobs, PVCs, workers, frontend/router … | devops, frontend, ml, nvidia |
 | `nvidia/trtllm-serve-config-guide` | trtllm-serve-config-guide | Generate a source-backed starting `trtllm-serve --config` YAML for basic aggregate single-node PyTorch serving, aligned with checked-in TensorRT-LLM … | devops, llm, nvidia, performance |
+| `nvidia/ue-profile-gpu` | ue-profile-gpu | Measure and investigate Unreal Engine GPU cost, regressions and hitches. Use profilegpu_log.py for a single frame or a saved ProfileGPU log, and utra… | gpu, nvidia, orchestration, performance, research |
+| `nvidia/ue-run` | ue-run | Launch and drive Unreal Engine sessions on Windows. Use preflight to resolve projects, maps and binaries and check module and plugin manifests before… | gpu, nvidia, orchestration |
 | `nvidia/vss-ask-video` | vss-ask-video | Use this skill when answering a question about previously analyzed or freshly scoped VSS video, or when reading a stored VSS memory job or record by … | llm, nvidia |
 | `nvidia/vss-build-vision-ai` | vss-build-vision-ai | Add agent-ready vision capabilities — dense captioning, detection, search, alerting, summarization — to an agent or application through a customizabl… | devops, gpu, llm, nvidia |
 | `nvidia/vss-generate-video-report` | vss-generate-video-report | Use this skill when producing a VSS analysis report — Mode A per-clip VLM, Mode B incident-range via video-analytics, Mode C SOP compliance via the S… | data, legal, nvidia, research |
@@ -1732,7 +1740,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `knowledge-work/small-business/tax-season-organizer` | tax-season-organizer | Prepares tax-season materials for the owner's accountant, not tax advice. US federal tax; a non-US business gets its closed-books packet instead. Two… | knowledge-work, legal, official |
 | `knowledge-work/small-business/ticket-deflector` | ticket-deflector | Reads a forwarded customer email or ticket, pulls order and refund status from a payments connector (PayPal, Square, or Stripe) or Shopify, account h… | knowledge-work, official, sales, writing |
 
-## Microsoft Skills (202)
+## Microsoft Skills (203)
 
 > 175+ Azure and Microsoft skills plus agent plugin bundles: AKS, observability, cost optimization, identity, storage, databases and more.
 
@@ -1890,10 +1898,11 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `microsoft/azure-sdk-typescript/zustand-store-ts` | zustand-store-ts | Create Zustand stores with TypeScript, subscribeWithSelector middleware, and proper state/action separation. Use when building React state management… | cloud, microsoft, react, typescript |
 | `microsoft/azure-skills/airunway-aks-setup` | airunway-aks-setup | Set up AI Runway on AKS — from bare cluster to running model. Covers cluster verification, controller install, GPU assessment, provider setup, and fi… | cloud, devops, gpu, llm, microsoft, ml |
 | `microsoft/azure-skills/appinsights-instrumentation` | appinsights-instrumentation | Guidance for instrumenting webapps with Azure Application Insights. Provides telemetry patterns, SDK setup, and configuration references. WHEN: how t… | cloud, microsoft |
-| `microsoft/azure-skills/azure-ai` | azure-ai | Build and troubleshoot Azure AI Search, Speech, Document Intelligence, Content Understanding, Translator, Content Safety, and OpenAI apps. WHEN: AI S… | cloud, microsoft, writing |
+| `microsoft/azure-skills/azure-ai` | azure-ai | Build and troubleshoot Azure AI Search, Speech, Document Intelligence, Content Understanding, Translator, Language, Vision, Face, Content Safety, and… | cloud, microsoft, research, writing |
 | `microsoft/azure-skills/azure-aigateway` | azure-aigateway | Configure Azure API Management as an AI Gateway for AI models, MCP tools, and agents. WHEN: semantic caching, token limit, content safety, load balan… | cloud, llm, mcp, microsoft, ml, testing |
 | `microsoft/azure-skills/azure-app-onboard` | azure-app-onboard | End-to-end orchestrator: from a business idea, app idea, or existing app to running Azure deployment with cost estimates and pre-deploy approval. Ana… | cloud, devops, microsoft, orchestration |
 | `microsoft/azure-skills/azure-app-onboard-prereq` | azure-app-onboard-prereq | Assess whether source code is ready to deploy to Azure — the check BEFORE infrastructure work. Evaluates build health, app completeness, dependencies… | cloud, devops, microsoft |
+| `microsoft/azure-skills/azure-appservice-deploy` | azure-appservice-deploy | Code-only deploy to Linux Azure App Service: Python, Node.js, .NET, Java, PHP. WHEN: Flask, Django, FastAPI, Express, ASP.NET Core, Spring Boot, Lara… | cloud, java, microsoft, python |
 | `microsoft/azure-skills/azure-cloud-migrate` | azure-cloud-migrate | Assess and migrate cross-cloud workloads to Azure with reports and code conversion. Supports Lambda→Functions, Beanstalk/Heroku/App Engine→App Servic… | cloud, docker, java, kubernetes, microsoft |
 | `microsoft/azure-skills/azure-compliance` | azure-compliance | Run Azure compliance and security audits with azqr plus Key Vault expiration checks. Covers best-practice assessment, resource review, policy/complia… | cloud, legal, microsoft, security |
 | `microsoft/azure-skills/azure-compute` | azure-compute | Azure VM/VMSS router. WHEN: create / provision / deploy / spin-up VM, recommend VM size, compare VM pricing, VMSS, scale set, autoscale, burstable, l… | cloud, gpu, microsoft, ml, orchestration, testing |
@@ -1905,7 +1914,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `microsoft/azure-skills/azure-kubernetes/azure-kubernetes-automatic-readiness` | azure-kubernetes-automatic-readiness | Assess Kubernetes workloads and cluster configuration for AKS Automatic compatibility. Identifies incompatibilities, generates fixes, and guides migr… | cloud, devops, kubernetes, microsoft |
 | `microsoft/azure-skills/azure-kusto` | azure-kusto | Query and analyze data in Azure Data Explorer (Kusto/ADX) using KQL for log analytics, telemetry, and time series analysis. WHEN: KQL queries, Kusto … | cloud, data, database, microsoft, research |
 | `microsoft/azure-skills/azure-messaging` | azure-messaging | Troubleshoot and resolve issues with Azure Messaging SDKs for Event Hubs and Service Bus. Covers connection failures, authentication errors, message … | cloud, java, microsoft, python |
-| `microsoft/azure-skills/azure-prepare` | azure-prepare | Prepare azd-based Azure projects for deployment: generates azure.yaml, infrastructure (Bicep/Terraform), and Dockerfiles for the Azure Developer CLI … | cloud, devops, microsoft, orchestration, python |
+| `microsoft/azure-skills/azure-prepare` | azure-prepare | Prepare azd-based Azure projects for deployment: generates azure.yaml, infrastructure (Bicep/Terraform), and Dockerfiles for the Azure Developer CLI … | cloud, devops, microsoft, orchestration |
 | `microsoft/azure-skills/azure-quotas` | azure-quotas | Check/manage Azure quotas and usage across providers. For deployment planning, capacity validation, region selection. WHEN: "check quotas", "service … | cloud, devops, microsoft |
 | `microsoft/azure-skills/azure-reliability` | azure-reliability | Assess and improve the reliability posture of PaaS Applications (Azure Functions and Azure App Service). Scans deployed resources for zone redundancy… | cloud, microsoft |
 | `microsoft/azure-skills/azure-resource-lookup` | azure-resource-lookup | List, find, and show Azure resources across subscriptions or resource groups. Handles prompts like "list the websites in my subscription", "list my w… | cloud, docker, llm, microsoft, research |
@@ -1922,7 +1931,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `microsoft/azure-skills/microsoft-foundry/models/deploy-model/capacity` | capacity | Discovers available Azure OpenAI model capacity across regions and projects. Analyzes quota limits, compares availability, and recommends optimal dep… | cloud, devops, microsoft, ml, research |
 | `microsoft/azure-skills/microsoft-foundry/models/deploy-model/customize` | customize | Interactive guided deployment flow for Azure OpenAI models with full customization control. Step-by-step selection of model version, SKU (GlobalStand… | cloud, devops, microsoft, ml, writing |
 | `microsoft/azure-skills/microsoft-foundry/models/deploy-model/preset` | preset | Intelligently deploys Azure OpenAI models to optimal regions by analyzing capacity across all available regions. Automatically checks current region … | cloud, devops, microsoft, ml |
-| `microsoft/azure-skills/python-appservice-deploy` | python-appservice-deploy | Deploy Python (Flask/Django/FastAPI) code to Azure App Service Linux. WHEN: "Flask App Service", "Django App Service", "FastAPI App Service", "deploy… | cloud, docker, microsoft, python |
+| `microsoft/azure-support/azure-support` | azure-support | Run a structured Azure support session: check Service Health and Resource Health for outages, hand off diagnosis to azure-diagnostics and azure-quota… | cloud, microsoft |
 | `microsoft/deep-wiki/wiki-ado-convert` | wiki-ado-convert | Converts VitePress/GFM wiki markdown to Azure DevOps Wiki-compatible format. Generates a Node.js build script that transforms Mermaid syntax, strips … | cloud, devops, microsoft |
 | `microsoft/deep-wiki/wiki-agents-md` | wiki-agents-md | Generates AGENTS.md files for repository folders — coding agent context files with build commands, testing instructions, code style, project structur… | llm, microsoft, testing |
 | `microsoft/deep-wiki/wiki-architect` | wiki-architect | Analyzes code repositories and generates hierarchical documentation structures with onboarding guides. Use when the user wants to create a wiki, gene… | architecture, microsoft, writing |
@@ -1941,7 +1950,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `microsoft/microsoft-365-agents-toolkit/teams-app-developer/slack-to-teams` | slack-to-teams | Sub-skill of microsoft-365-agents-toolkit. Routed expert system with 100+ micro-expert files for migrating Slack bots to Teams, cross-platform bridgi… | cloud, llm, microsoft, ml |
 | `microsoft/microsoft-365-agents-toolkit/ui-widget-developer` | ui-widget-developer | Build MCP servers for Copilot Chat using the OpenAI Apps SDK or MCP Apps SDK widget rendering support (any language). Use this skill when: - Creating… | devops, llm, mcp, microsoft, react, writing |
 
-## Dremaus ops skills (108)
+## Dremaus ops skills (110)
 
 > Operational skills distilled from real Claude Code sessions: home server and Cloudflare edge, git/CI gates, agent orchestration, Windows dev pitfalls, web apps, reports, edge IoT, debugging and privacy. Each skill ships evals and tested helper scripts.
 
@@ -1966,6 +1975,8 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `dremaus-ops/debugging/ground-truth-visual-verification` | ground-truth-visual-verification | Before concluding that a rendering, UI or graphics fix works, verify the visible output (frame dumps, screenshots) instead of internal counters such … | ci, cloud, data, design, dremaus, git |
 | `dremaus-ops/debugging/hypothesis-ledger-debugging` | hypothesis-ledger-debugging | Track debugging hypotheses with their status (open, supported, refuted), the evidence for each and the run that decided it, so the team does not circ… | ci, dremaus, git, homelab, iot, llm |
 | `dremaus-ops/debugging/memory-budget-attribution` | memory-budget-attribution | Decide whether out-of-memory, device removal or slowdowns are caused by a leak in your component or by the workload exceeding the machine, by measuri… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/debugging/xbox-30fps-performance-loop` | xbox-30fps-performance-loop | Structured diagnostic loop for Xbox Series compatibility layers and heavy 30 fps workloads: frame-time breakdown, CPU/GPU classification, shader/PSO … | ci, dremaus, git, gpu, homelab, iot |
+| `dremaus-ops/debugging/xbox-series-gdk-translation-expert` | xbox-series-gdk-translation-expert | Domain skill for reverse engineering Xbox Series X and S (Scarlett) GDK binaries and building HLE compatibility layers on Windows and Linux: PE/GDK l… | ci, dremaus, git, homelab, iot, ops |
 | `dremaus-ops/edge-iot/busybox-command-compat` | busybox-command-compat | Write shell commands for embedded Linux devices with BusyBox (controllers, routers, gateways) where GNU flags are missing or behave differently: head… | ci, dremaus, git, homelab, iot, ops |
 | `dremaus-ops/edge-iot/connection-flap-hysteresis` | connection-flap-hysteresis | Stop UI and alerts from flapping between online and offline when a link has short drops: require N consecutive failures to go offline and M successes… | ci, dremaus, git, go, homelab, iot |
 | `dremaus-ops/edge-iot/device-config-validate-before-restart` | device-config-validate-before-restart | Change per-device configuration files (YAML point maps, unit files) on a server safely: validate against the schema first, back up with a date suffix… | ci, dremaus, git, homelab, iot, ops |
@@ -2152,7 +2163,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `blender-skills/blender-weather-fx` | blender-weather-fx | Weather effects in Blender 5.3 - looping Geometry Nodes rain, snow, dust, ash and embers with ground hits and splashes, wet surfaces, puddles with an… | 3d, animation, blender, game-assets, modeling, rendering |
 | `blender-skills/blender-workflow-recipes` | blender-workflow-recipes | End-to-end Blender 5.3 playbooks chaining the blender-* skills with QA gates - game props (mid-poly, high-to-low), game characters (sculpt/AI mesh to… | 3d, animation, blender, game-assets, modeling, orchestration |
 
-## Cloudflare Skills (24)
+## Cloudflare Skills (25)
 
 > Build and ship on Workers, Pages, D1, R2, Workers AI, Agents SDK, Wrangler, Cloudflare One and more.
 
@@ -2173,6 +2184,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `cloudflare/gateway-workers` | gateway-workers | Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gatewa… | cloud, cloudflare |
 | `cloudflare/k2` | k2 | Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. Use for stream setup, producing from Workers or HTTP, configuring retention and inpu… | cloud, cloudflare |
 | `cloudflare/nextjs-on-cloudflare` | nextjs-on-cloudflare | Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Cloudflare, moving an existing app … | cloud, cloudflare, devops, react |
+| `cloudflare/programmable-flow-protection` | programmable-flow-protection | Write, verify, test, debug, review, or deploy Cloudflare Programmable Flow Protection (PFP) programs, C compiled to eBPF that passes or drops UDP pac… | cloud, cloudflare, testing |
 | `cloudflare/sandbox-migrate-to-next` | sandbox-migrate-to-next | Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-next for apps already on t… | cloud, cloudflare |
 | `cloudflare/sandbox-next` | sandbox-next | Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-migrate-to-next when porting a stable app. | cloud, cloudflare |
 | `cloudflare/sandbox-stable` | sandbox-stable | Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. Use sandbox-next for preview apps and sandbox-migrate-to-next fo… | cloud, cloudflare |
@@ -2368,6 +2380,19 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `effective-html/html-wireframe` | html-wireframe | Direct-invocation specialist for low-fidelity, self-contained HTML wireframes that test information hierarchy, content, navigation, task flow, and re… | design, html, prototype, testing, wireframe, writing |
 | `effective-html/one-pager` | one-pager | Make a one-pager: one HTML page that shares an idea with teammates early, or recaps work for them, with big pictures and little words. | design, html, prototype, wireframe |
 
+## ClaudeKit design skills (6)
+
+> The upstream ClaudeKit design skills: design, design-system, brand, banner-design, slides and ui-ux-pro-max. MIT licensed, remote-only.
+
+| ID | Name | Description | Tags |
+|---|---|---|---|
+| `claudekit/banner-design` | banner-design | Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied … | brand, claudekit, design, slides, ui |
+| `claudekit/brand` | brand | Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing asset… | brand, claudekit, design, legal, marketing, slides |
+| `claudekit/design` | design | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corpor… | brand, claudekit, cloud, design, pptx, slides |
+| `claudekit/design-system` | design-system | Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typogra… | architecture, brand, claudekit, design, frontend, pptx |
+| `claudekit/slides` | slides | Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. | brand, claudekit, design, pptx, slides, ui |
+| `claudekit/ui-ux-pro-max` | ui-ux-pro-max | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, includin… | accessibility, brand, claudekit, data, design, mobile |
+
 ## REA - Reverse Engineer Anything (6)
 
 > Reverse engineering and analysis skills for native, managed, Electron, firmware, Android, browser and packaged targets, plus REA maintenance workflows.
@@ -2405,6 +2430,14 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | ID | Name | Description | Tags |
 |---|---|---|---|
 | `book-to-skill/book-to-skill` | book-to-skill | Converts books and documents into structured agent skills from local files (PDF, EPUB, DOCX, HTML, Markdown, TXT, RTF, MOBI/AZW) or remote MCP book s… | book-to-skill, docx, llm, mcp, ml, pdf |
+
+## ClaudeKit UI styling (1)
+
+> ClaudeKit's UI styling skill: shadcn/ui, Tailwind, canvas design systems and accessible theming. Apache-2.0 per the LICENSE.txt bundled with the skill.
+
+| ID | Name | Description | Tags |
+|---|---|---|---|
+| `claudekit-ui/ui-styling` | ui-styling | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas… | claudekit, design, frontend, tailwind, ui |
 
 ## Graphify (1)
 

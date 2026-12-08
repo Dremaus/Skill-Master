@@ -944,14 +944,14 @@
     "sourceRoot": ".cache/sources/aws-cao",
     "path": "skills/cao-memory",
     "skillFile": "skills/cao-memory/SKILL.md",
-    "hash": "5cc8c5b4def7da0e3b163ea4e23046198c90c2dd49cf55c656e731c607907eec",
+    "hash": "75ef13eec14f88e7affb9c4416d61e405b1abe515163a2c3624e9e823d14f10f",
     "license": "Apache-2.0",
     "version": null,
     "tags": [
       "aws",
       "llm"
     ],
-    "sizeBytes": 6058,
+    "sizeBytes": 6314,
     "fileCount": 1,
     "hasScripts": false,
     "hasReferences": false,
@@ -1416,7 +1416,7 @@
       "modeling",
       "rendering"
     ],
-    "sizeBytes": 36774,
+    "sizeBytes": 37401,
     "fileCount": 4,
     "hasScripts": true,
     "hasReferences": false,
@@ -1611,7 +1611,7 @@
       "rendering",
       "sales"
     ],
-    "sizeBytes": 32671,
+    "sizeBytes": 34744,
     "fileCount": 7,
     "hasScripts": true,
     "hasReferences": true,
@@ -1676,7 +1676,7 @@
     "sourceRoot": ".cache/sources/blender-skills",
     "path": "skills/blender-game-optimization",
     "skillFile": "skills/blender-game-optimization/SKILL.md",
-    "hash": "15c900a72556e1a638c95ff78e03021601affa315d710bbdb55429247ffd9b96",
+    "hash": "c9ba3e5831f5d02e5656820d61640079ef5fc8ffd482c3ff985ecc3ab28e5bb2",
     "license": "MIT",
     "version": "1.2.0",
     "tags": [
@@ -1689,7 +1689,7 @@
       "performance",
       "rendering"
     ],
-    "sizeBytes": 18378,
+    "sizeBytes": 22234,
     "fileCount": 4,
     "hasScripts": true,
     "hasReferences": false,
@@ -2187,7 +2187,7 @@
     "sourceRoot": ".cache/sources/blender-skills",
     "path": "skills/blender-texture-baking",
     "skillFile": "skills/blender-texture-baking/SKILL.md",
-    "hash": "bf94f8054b6a9483214d2ceb3e160e44d2593b51154c553defa190272431ccb4",
+    "hash": "d39dddf091a48d7c1337a9b1e5999ba4c31a1c26574cb33a79ebf80a1404c948",
     "license": "MIT",
     "version": "1.2.0",
     "tags": [
@@ -2199,7 +2199,7 @@
       "modeling",
       "rendering"
     ],
-    "sizeBytes": 21490,
+    "sizeBytes": 27023,
     "fileCount": 3,
     "hasScripts": true,
     "hasReferences": false,
@@ -2238,7 +2238,7 @@
       "rendering",
       "rust"
     ],
-    "sizeBytes": 36522,
+    "sizeBytes": 36744,
     "fileCount": 5,
     "hasScripts": true,
     "hasReferences": true,
@@ -2710,6 +2710,275 @@
     }
   },
   {
+    "id": "claudekit-ui/ui-styling",
+    "name": "ui-styling",
+    "installName": "ui-styling",
+    "description": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.",
+    "source": "claudekit-ui",
+    "sourceName": "ClaudeKit UI styling",
+    "sourceRoot": ".cache/sources/claudekit-ui",
+    "path": ".claude/skills/ui-styling",
+    "skillFile": ".claude/skills/ui-styling/SKILL.md",
+    "hash": "625e302c60ee8f2e22d56cbe638c4a739e2657f566dae42689503ad517c30f1e",
+    "license": "Apache-2.0",
+    "version": "1.0.0",
+    "tags": [
+      "claudekit",
+      "design",
+      "frontend",
+      "tailwind",
+      "ui"
+    ],
+    "sizeBytes": 5776546,
+    "fileCount": 98,
+    "hasScripts": true,
+    "hasReferences": true,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "ui-styling",
+      "description": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "author": "claudekit",
+        "version": "1.0.0"
+      }
+    }
+  },
+  {
+    "id": "claudekit/banner-design",
+    "name": "banner-design",
+    "installName": "banner-design",
+    "description": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage.",
+    "source": "claudekit",
+    "sourceName": "ClaudeKit design skills",
+    "sourceRoot": ".cache/sources/claudekit",
+    "path": ".claude/skills/banner-design",
+    "skillFile": ".claude/skills/banner-design/SKILL.md",
+    "hash": "ccb89ddc848f60bfe630cb19dfe3e062df94a029467a9b15259f2761019ac5c4",
+    "license": "MIT",
+    "version": "1.0.0",
+    "tags": [
+      "brand",
+      "claudekit",
+      "design",
+      "slides",
+      "ui"
+    ],
+    "sizeBytes": 12327,
+    "fileCount": 2,
+    "hasScripts": false,
+    "hasReferences": true,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "banner-design",
+      "description": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage.",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "author": "claudekit",
+        "version": "1.0.0"
+      }
+    }
+  },
+  {
+    "id": "claudekit/brand",
+    "name": "brand",
+    "installName": "brand",
+    "description": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
+    "source": "claudekit",
+    "sourceName": "ClaudeKit design skills",
+    "sourceRoot": ".cache/sources/claudekit",
+    "path": ".claude/skills/brand",
+    "skillFile": ".claude/skills/brand/SKILL.md",
+    "hash": "1c24139633e2ebf11da4f97eaeb1c0564f8658a40b3ad779387a5b8c6cb76dbc",
+    "license": "MIT",
+    "version": "1.0.0",
+    "tags": [
+      "brand",
+      "claudekit",
+      "design",
+      "legal",
+      "marketing",
+      "slides",
+      "ui",
+      "writing"
+    ],
+    "sizeBytes": 112670,
+    "fileCount": 18,
+    "hasScripts": true,
+    "hasReferences": true,
+    "hasAssets": true,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "brand",
+      "description": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "author": "claudekit",
+        "version": "1.0.0"
+      }
+    }
+  },
+  {
+    "id": "claudekit/design",
+    "name": "design",
+    "installName": "design",
+    "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads.",
+    "source": "claudekit",
+    "sourceName": "ClaudeKit design skills",
+    "sourceRoot": ".cache/sources/claudekit",
+    "path": ".claude/skills/design",
+    "skillFile": ".claude/skills/design/SKILL.md",
+    "hash": "ba43873f21e52763f9986458ae8bf28a855f728377a5cf71b263d9205e9d0080",
+    "license": "MIT",
+    "version": "2.1.0",
+    "tags": [
+      "brand",
+      "claudekit",
+      "cloud",
+      "design",
+      "pptx",
+      "slides",
+      "ui"
+    ],
+    "sizeBytes": 313978,
+    "fileCount": 41,
+    "hasScripts": true,
+    "hasReferences": true,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "design",
+      "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads.",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "author": "claudekit",
+        "version": "2.1.0"
+      }
+    }
+  },
+  {
+    "id": "claudekit/design-system",
+    "name": "design-system",
+    "installName": "design-system",
+    "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
+    "source": "claudekit",
+    "sourceName": "ClaudeKit design skills",
+    "sourceRoot": ".cache/sources/claudekit",
+    "path": ".claude/skills/design-system",
+    "skillFile": ".claude/skills/design-system/SKILL.md",
+    "hash": "8aa5ff93320559a6e5289d37b6b06b3307737dbfb4a6f3fc44135c705613c511",
+    "license": "MIT",
+    "version": "1.0.0",
+    "tags": [
+      "architecture",
+      "brand",
+      "claudekit",
+      "design",
+      "frontend",
+      "pptx",
+      "slides",
+      "ui"
+    ],
+    "sizeBytes": 195696,
+    "fileCount": 31,
+    "hasScripts": true,
+    "hasReferences": true,
+    "hasAssets": true,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "design-system",
+      "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "author": "claudekit",
+        "version": "1.0.0"
+      }
+    }
+  },
+  {
+    "id": "claudekit/slides",
+    "name": "slides",
+    "installName": "slides",
+    "description": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.",
+    "source": "claudekit",
+    "sourceName": "ClaudeKit design skills",
+    "sourceRoot": ".cache/sources/claudekit",
+    "path": ".claude/skills/slides",
+    "skillFile": ".claude/skills/slides/SKILL.md",
+    "hash": "86c07f19ec09f79441d3837e909cfcd51034b83bdcc88094c15e652be1e765cb",
+    "license": "MIT",
+    "version": "1.0.0",
+    "tags": [
+      "brand",
+      "claudekit",
+      "design",
+      "pptx",
+      "slides",
+      "ui"
+    ],
+    "sizeBytes": 20473,
+    "fileCount": 6,
+    "hasScripts": false,
+    "hasReferences": true,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "slides",
+      "description": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "author": "claudekit",
+        "version": "1.0.0"
+      }
+    }
+  },
+  {
+    "id": "claudekit/ui-ux-pro-max",
+    "name": "ui-ux-pro-max",
+    "installName": "ui-ux-pro-max",
+    "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.",
+    "source": "claudekit",
+    "sourceName": "ClaudeKit design skills",
+    "sourceRoot": ".cache/sources/claudekit",
+    "path": ".claude/skills/ui-ux-pro-max",
+    "skillFile": ".claude/skills/ui-ux-pro-max/SKILL.md",
+    "hash": "e395a1377174ffd6e2aa00a63e7e16df6afe6fcb32c2210bbac2b60117e4e0fd",
+    "license": "MIT",
+    "version": null,
+    "tags": [
+      "accessibility",
+      "brand",
+      "claudekit",
+      "data",
+      "design",
+      "mobile",
+      "product",
+      "slides",
+      "ui"
+    ],
+    "sizeBytes": 3916707,
+    "fileCount": 89,
+    "hasScripts": true,
+    "hasReferences": true,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "ui-ux-pro-max",
+      "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": null
+    }
+  },
+  {
     "id": "cloudflare/agents-sdk",
     "name": "agents-sdk",
     "installName": "agents-sdk",
@@ -2848,7 +3117,7 @@
     "sourceRoot": ".cache/sources/cloudflare",
     "path": "skills/cloudflare",
     "skillFile": "skills/cloudflare/SKILL.md",
-    "hash": "0a1b70b501f5155d40958d27ac114f2dd8f43a111aee2e2f2372b85dae3b1061",
+    "hash": "0813f3c81589db1246f9d42b8119bb380dbe4645a40e6c5947429b1feaf5b08f",
     "license": "Apache-2.0",
     "version": null,
     "tags": [
@@ -2860,7 +3129,7 @@
       "security",
       "writing"
     ],
-    "sizeBytes": 300648,
+    "sizeBytes": 301058,
     "fileCount": 130,
     "hasScripts": false,
     "hasReferences": true,
@@ -3189,6 +3458,38 @@
     "frontmatter": {
       "name": "nextjs-on-cloudflare",
       "description": "Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Cloudflare, moving an existing app to Workers, choosing between vinext and OpenNext, or setting up vinext for Workers. For setup, migration, or deployment, install vinext's upstream skills with `npx skills add cloudflare/vinext` if missing, then read and follow the applicable skill and docs.",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": null
+    }
+  },
+  {
+    "id": "cloudflare/programmable-flow-protection",
+    "name": "programmable-flow-protection",
+    "installName": "programmable-flow-protection",
+    "description": "Write, verify, test, debug, review, or deploy Cloudflare Programmable Flow Protection (PFP) programs, C compiled to eBPF that passes or drops UDP packets for Magic Transit. Use for `cf_ebpf_main`, pfp-tools, pfp-verifier errors, PCAP debugging, PFP rules, state, challenges, and parameter maps, and for custom UDP protocols, such as gaming or VoIP, that must survive spoofed floods.",
+    "source": "cloudflare",
+    "sourceName": "Cloudflare Skills",
+    "sourceRoot": ".cache/sources/cloudflare",
+    "path": "skills/programmable-flow-protection",
+    "skillFile": "skills/programmable-flow-protection/SKILL.md",
+    "hash": "b508c9313369ee0a5a3de229f21b0f8df03b6d2fed425ea6fb4675bb5b93c7d1",
+    "license": "Apache-2.0",
+    "version": null,
+    "tags": [
+      "cloud",
+      "cloudflare",
+      "testing"
+    ],
+    "sizeBytes": 10989,
+    "fileCount": 2,
+    "hasScripts": false,
+    "hasReferences": true,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "programmable-flow-protection",
+      "description": "Write, verify, test, debug, review, or deploy Cloudflare Programmable Flow Protection (PFP) programs, C compiled to eBPF that passes or drops UDP packets for Magic Transit. Use for `cf_ebpf_main`, pfp-tools, pfp-verifier errors, PCAP debugging, PFP rules, state, challenges, and parameter maps, and for custom UDP protocols, such as gaming or VoIP, that must survive spoofed floods.",
       "compatibility": null,
       "allowedTools": null,
       "metadata": null
@@ -4324,6 +4625,92 @@
       "metadata": {
         "origin": "Dremaus",
         "source": "chat-history",
+        "domain": "debugging"
+      }
+    }
+  },
+  {
+    "id": "dremaus-ops/debugging/xbox-30fps-performance-loop",
+    "name": "xbox-30fps-performance-loop",
+    "installName": "xbox-30fps-performance-loop",
+    "description": "Structured diagnostic loop for Xbox Series compatibility layers and heavy 30 fps workloads: frame-time breakdown, CPU/GPU classification, shader/PSO warm-up, resolution and present tuning, memory streaming, threading, translation-layer hotspots, host and thermal checks, and a 30 fps verification protocol. Use when diagnosing low FPS, reducing frame time, or deciding whether a 30 fps target is reachable on the current hardware.",
+    "source": "dremaus-ops",
+    "sourceName": "Dremaus ops skills",
+    "sourceRoot": "skills/dremaus-ops",
+    "path": "debugging/xbox-30fps-performance-loop",
+    "skillFile": "debugging/xbox-30fps-performance-loop/SKILL.md",
+    "hash": "868c6be15f48c6fa7c9877aabec3bd665d5a8caae8bfacd1c0d49bb2aeb78240",
+    "license": "MIT",
+    "version": null,
+    "tags": [
+      "ci",
+      "dremaus",
+      "git",
+      "gpu",
+      "homelab",
+      "iot",
+      "ops",
+      "performance",
+      "privacy",
+      "reports",
+      "windows"
+    ],
+    "sizeBytes": 9129,
+    "fileCount": 2,
+    "hasScripts": false,
+    "hasReferences": false,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "xbox-30fps-performance-loop",
+      "description": "Structured diagnostic loop for Xbox Series compatibility layers and heavy 30 fps workloads: frame-time breakdown, CPU/GPU classification, shader/PSO warm-up, resolution and present tuning, memory streaming, threading, translation-layer hotspots, host and thermal checks, and a 30 fps verification protocol. Use when diagnosing low FPS, reducing frame time, or deciding whether a 30 fps target is reachable on the current hardware.",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "origin": "Dremaus",
+        "domain": "debugging"
+      }
+    }
+  },
+  {
+    "id": "dremaus-ops/debugging/xbox-series-gdk-translation-expert",
+    "name": "xbox-series-gdk-translation-expert",
+    "installName": "xbox-series-gdk-translation-expert",
+    "description": "Domain skill for reverse engineering Xbox Series X and S (Scarlett) GDK binaries and building HLE compatibility layers on Windows and Linux: PE/GDK loading, xgameruntime and d3d12_xs shims, XBCH/FSSM RDNA2 shader translation to DXIL or SPIR-V, descriptor and root-signature mapping, unified-memory and texture-layout handling, and performance work toward a 30 fps frame budget. Use when planning an Xbox Series compatibility layer, analysing GDK imports, translating console shaders, or reducing frame time in such a layer.",
+    "source": "dremaus-ops",
+    "sourceName": "Dremaus ops skills",
+    "sourceRoot": "skills/dremaus-ops",
+    "path": "debugging/xbox-series-gdk-translation-expert",
+    "skillFile": "debugging/xbox-series-gdk-translation-expert/SKILL.md",
+    "hash": "d9b0d9a4787018c190067806de404de48af34ad0084b623d815aa7b5497d331c",
+    "license": "MIT",
+    "version": null,
+    "tags": [
+      "ci",
+      "dremaus",
+      "git",
+      "homelab",
+      "iot",
+      "ops",
+      "performance",
+      "privacy",
+      "reports",
+      "reverse-engineering",
+      "windows"
+    ],
+    "sizeBytes": 17210,
+    "fileCount": 3,
+    "hasScripts": false,
+    "hasReferences": true,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "xbox-series-gdk-translation-expert",
+      "description": "Domain skill for reverse engineering Xbox Series X and S (Scarlett) GDK binaries and building HLE compatibility layers on Windows and Linux: PE/GDK loading, xgameruntime and d3d12_xs shims, XBCH/FSSM RDNA2 shader translation to DXIL or SPIR-V, descriptor and root-signature mapping, unified-memory and texture-layout handling, and performance work toward a 30 fps frame budget. Use when planning an Xbox Series compatibility layer, analysing GDK imports, translating console shaders, or reducing frame time in such a layer.",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "origin": "Dremaus",
         "domain": "debugging"
       }
     }
@@ -36445,34 +36832,35 @@
     "id": "microsoft/azure-skills/azure-ai",
     "name": "azure-ai",
     "installName": "azure-ai",
-    "description": "Build and troubleshoot Azure AI Search, Speech, Document Intelligence, Content Understanding, Translator, Content Safety, and OpenAI apps. WHEN: AI Search, vector search, hybrid search, semantic search, indexer, speech-to-text, text-to-speech, fast or batch transcription, Speech SDK logs, session ID, result ID, OCR, document translation, glossary.",
+    "description": "Build and troubleshoot Azure AI Search, Speech, Document Intelligence, Content Understanding, Translator, Language, Vision, Face, Content Safety, and OpenAI apps. WHEN: vector/hybrid/semantic search, indexer, Speech SDK logs, session/result ID, transcription, TTS, OCR, CU/DI 401/RBAC, translation, glossary, CLU, LUIS, Image Analysis, API retirement.",
     "source": "microsoft",
     "sourceName": "Microsoft Skills",
     "sourceRoot": ".cache/sources/microsoft",
     "path": ".github/plugins/azure-skills/skills/azure-ai",
     "skillFile": ".github/plugins/azure-skills/skills/azure-ai/SKILL.md",
-    "hash": "a22169a88583e2e7eca234b4534347dea416dd2c473bcd36580eb7107053dae2",
+    "hash": "e9133a0cdc43100e2f43bd89e4f491d4bd29c9727787e83b2503c277d46766bf",
     "license": "MIT",
-    "version": "1.2.6",
+    "version": "1.2.7",
     "tags": [
       "cloud",
       "microsoft",
+      "research",
       "writing"
     ],
-    "sizeBytes": 399390,
-    "fileCount": 73,
+    "sizeBytes": 571621,
+    "fileCount": 93,
     "hasScripts": true,
     "hasReferences": true,
     "hasAssets": false,
     "hasExamples": false,
     "frontmatter": {
       "name": "azure-ai",
-      "description": "Build and troubleshoot Azure AI Search, Speech, Document Intelligence, Content Understanding, Translator, Content Safety, and OpenAI apps. WHEN: AI Search, vector search, hybrid search, semantic search, indexer, speech-to-text, text-to-speech, fast or batch transcription, Speech SDK logs, session ID, result ID, OCR, document translation, glossary.",
+      "description": "Build and troubleshoot Azure AI Search, Speech, Document Intelligence, Content Understanding, Translator, Language, Vision, Face, Content Safety, and OpenAI apps. WHEN: vector/hybrid/semantic search, indexer, Speech SDK logs, session/result ID, transcription, TTS, OCR, CU/DI 401/RBAC, translation, glossary, CLU, LUIS, Image Analysis, API retirement.",
       "compatibility": null,
       "allowedTools": null,
       "metadata": {
         "author": "Microsoft",
-        "version": "1.2.6"
+        "version": "1.2.7"
       }
     }
   },
@@ -36525,16 +36913,16 @@
     "sourceRoot": ".cache/sources/microsoft",
     "path": ".github/plugins/azure-skills/skills/azure-app-onboard",
     "skillFile": ".github/plugins/azure-skills/skills/azure-app-onboard/SKILL.md",
-    "hash": "6189ce9ed410ea4eaac2b9fef554dad602919a85f9d1238588e42bb12f7be77d",
+    "hash": "eaa8d29e5353d59ec7a63bdf8060c220dfa3251f387e8b1d480a93594a9ec149",
     "license": "MIT",
-    "version": "1.2.9",
+    "version": "1.2.10",
     "tags": [
       "cloud",
       "devops",
       "microsoft",
       "orchestration"
     ],
-    "sizeBytes": 389995,
+    "sizeBytes": 390298,
     "fileCount": 68,
     "hasScripts": true,
     "hasReferences": true,
@@ -36547,7 +36935,7 @@
       "allowedTools": null,
       "metadata": {
         "author": "Microsoft",
-        "version": "1.2.9"
+        "version": "1.2.10"
       }
     }
   },
@@ -36561,15 +36949,15 @@
     "sourceRoot": ".cache/sources/microsoft",
     "path": ".github/plugins/azure-skills/skills/azure-app-onboard-prereq",
     "skillFile": ".github/plugins/azure-skills/skills/azure-app-onboard-prereq/SKILL.md",
-    "hash": "0a06cbd018005720fe56ec2d3fc52f215f4ba4019b7e78cedd08800512a51adc",
+    "hash": "5b834656c41d2e7a63078824c165040b03ab5ba6026f55110832cd9eade0f795",
     "license": "MIT",
-    "version": "1.2.5",
+    "version": "1.2.6",
     "tags": [
       "cloud",
       "devops",
       "microsoft"
     ],
-    "sizeBytes": 80569,
+    "sizeBytes": 81147,
     "fileCount": 16,
     "hasScripts": true,
     "hasReferences": true,
@@ -36582,7 +36970,43 @@
       "allowedTools": null,
       "metadata": {
         "author": "Microsoft",
-        "version": "1.2.5"
+        "version": "1.2.6"
+      }
+    }
+  },
+  {
+    "id": "microsoft/azure-skills/azure-appservice-deploy",
+    "name": "azure-appservice-deploy",
+    "installName": "azure-appservice-deploy",
+    "description": "Code-only deploy to Linux Azure App Service: Python, Node.js, .NET, Java, PHP. WHEN: Flask, Django, FastAPI, Express, ASP.NET Core, Spring Boot, Laravel, Symfony. DO NOT USE FOR: Bicep, Terraform, IaC.",
+    "source": "microsoft",
+    "sourceName": "Microsoft Skills",
+    "sourceRoot": ".cache/sources/microsoft",
+    "path": ".github/plugins/azure-skills/skills/azure-appservice-deploy",
+    "skillFile": ".github/plugins/azure-skills/skills/azure-appservice-deploy/SKILL.md",
+    "hash": "f12534556fb21c0e4e6c2e658c15e928c4ba8f909404b66929854451346e7b83",
+    "license": "MIT",
+    "version": "1.1.1",
+    "tags": [
+      "cloud",
+      "java",
+      "microsoft",
+      "python"
+    ],
+    "sizeBytes": 79376,
+    "fileCount": 26,
+    "hasScripts": true,
+    "hasReferences": true,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "azure-appservice-deploy",
+      "description": "Code-only deploy to Linux Azure App Service: Python, Node.js, .NET, Java, PHP. WHEN: Flask, Django, FastAPI, Express, ASP.NET Core, Spring Boot, Laravel, Symfony. DO NOT USE FOR: Bicep, Terraform, IaC.",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "author": "Microsoft",
+        "version": "1.1.1"
       }
     }
   },
@@ -36998,23 +37422,22 @@
     "id": "microsoft/azure-skills/azure-prepare",
     "name": "azure-prepare",
     "installName": "azure-prepare",
-    "description": "Prepare azd-based Azure projects for deployment: generates azure.yaml, infrastructure (Bicep/Terraform), and Dockerfiles for the Azure Developer CLI (azd) workflow. USE ONLY when the user explicitly wants to use azd as the deployment tool, or the project already has an azure.yaml file. DO NOT USE FOR: non-azd deployments, Python App Service code-only deploys (use python-appservice-deploy), or cross-cloud migration (use azure-cloud-migrate). WHEN: prepare app for azd, create azure.yaml, set up azd infrastructure, modernize app for Azure with azd, deploy with azd, function app, timer trigger, service bus trigger, event-driven function, managed identity, generate Bicep, generate Terraform, create and deploy to Azure.",
+    "description": "Prepare azd-based Azure projects for deployment: generates azure.yaml, infrastructure (Bicep/Terraform), and Dockerfiles for the Azure Developer CLI (azd) workflow. USE ONLY when the user explicitly wants to use azd as the deployment tool, or the project already has an azure.yaml file. DO NOT USE FOR: non-azd deployments, Linux App Service code-only deploys supported by azure-appservice-deploy, or cross-cloud migration (use azure-cloud-migrate). WHEN: prepare app for azd, create azure.yaml, set up azd infrastructure, modernize app for Azure with azd, deploy with azd, function app, timer trigger, service bus trigger, event-driven function, managed identity, generate Bicep, generate Terraform, create and deploy to Azure.",
     "source": "microsoft",
     "sourceName": "Microsoft Skills",
     "sourceRoot": ".cache/sources/microsoft",
     "path": ".github/plugins/azure-skills/skills/azure-prepare",
     "skillFile": ".github/plugins/azure-skills/skills/azure-prepare/SKILL.md",
-    "hash": "49f2540ed17d5f34a0d64fdd8b51e37cb62e6708495f7baeb40783954bf3bd3e",
+    "hash": "1386b3669dec7685bba305c121d925c97e325e99f31b842a61a8b0888cd49893",
     "license": "MIT",
-    "version": "1.3.10",
+    "version": "1.3.11",
     "tags": [
       "cloud",
       "devops",
       "microsoft",
-      "orchestration",
-      "python"
+      "orchestration"
     ],
-    "sizeBytes": 585554,
+    "sizeBytes": 585168,
     "fileCount": 166,
     "hasScripts": true,
     "hasReferences": true,
@@ -37022,12 +37445,12 @@
     "hasExamples": false,
     "frontmatter": {
       "name": "azure-prepare",
-      "description": "Prepare azd-based Azure projects for deployment: generates azure.yaml, infrastructure (Bicep/Terraform), and Dockerfiles for the Azure Developer CLI (azd) workflow. USE ONLY when the user explicitly wants to use azd as the deployment tool, or the project already has an azure.yaml file. DO NOT USE FOR: non-azd deployments, Python App Service code-only deploys (use python-appservice-deploy), or cross-cloud migration (use azure-cloud-migrate). WHEN: prepare app for azd, create azure.yaml, set up azd infrastructure, modernize app for Azure with azd, deploy with azd, function app, timer trigger, service bus trigger, event-driven function, managed identity, generate Bicep, generate Terraform, create and deploy to Azure.",
+      "description": "Prepare azd-based Azure projects for deployment: generates azure.yaml, infrastructure (Bicep/Terraform), and Dockerfiles for the Azure Developer CLI (azd) workflow. USE ONLY when the user explicitly wants to use azd as the deployment tool, or the project already has an azure.yaml file. DO NOT USE FOR: non-azd deployments, Linux App Service code-only deploys supported by azure-appservice-deploy, or cross-cloud migration (use azure-cloud-migrate). WHEN: prepare app for azd, create azure.yaml, set up azd infrastructure, modernize app for Azure with azd, deploy with azd, function app, timer trigger, service bus trigger, event-driven function, managed identity, generate Bicep, generate Terraform, create and deploy to Azure.",
       "compatibility": null,
       "allowedTools": null,
       "metadata": {
         "author": "Microsoft",
-        "version": "1.3.10"
+        "version": "1.3.11"
       }
     }
   },
@@ -37401,9 +37824,9 @@
     "sourceRoot": ".cache/sources/microsoft",
     "path": ".github/plugins/azure-skills/skills/microsoft-foundry",
     "skillFile": ".github/plugins/azure-skills/skills/microsoft-foundry/SKILL.md",
-    "hash": "82f1b2f3455aa4b164e0d9a1cbb192154352588beb3ea0067ca21adf24397174",
+    "hash": "981cc2b98d56e93715516208fc3a2ffe4ac3a3a61466c05f90d3bb9a3e8c28bc",
     "license": "MIT",
-    "version": "1.2.36",
+    "version": "1.2.40",
     "tags": [
       "cloud",
       "data",
@@ -37413,8 +37836,8 @@
       "ml",
       "performance"
     ],
-    "sizeBytes": 1376743,
-    "fileCount": 231,
+    "sizeBytes": 1392975,
+    "fileCount": 232,
     "hasScripts": true,
     "hasReferences": true,
     "hasAssets": false,
@@ -37426,7 +37849,7 @@
       "allowedTools": null,
       "metadata": {
         "author": "Microsoft",
-        "version": "1.2.36"
+        "version": "1.2.40"
       }
     }
   },
@@ -37452,7 +37875,7 @@
       "ml",
       "performance"
     ],
-    "sizeBytes": 193434,
+    "sizeBytes": 197685,
     "fileCount": 34,
     "hasScripts": true,
     "hasReferences": true,
@@ -37619,38 +38042,36 @@
     }
   },
   {
-    "id": "microsoft/azure-skills/python-appservice-deploy",
-    "name": "python-appservice-deploy",
-    "installName": "python-appservice-deploy",
-    "description": "Deploy Python (Flask/Django/FastAPI) code to Azure App Service Linux. WHEN: \"Flask App Service\", \"Django App Service\", \"FastAPI App Service\", \"deploy Python to App Service\". DO NOT USE FOR: Container Apps, Functions, non-Python, Terraform/Bicep/IaC, full infra — use azure-prepare.",
+    "id": "microsoft/azure-support/azure-support",
+    "name": "azure-support",
+    "installName": "azure-support",
+    "description": "Run a structured Azure support session: check Service Health and Resource Health for outages, hand off diagnosis to azure-diagnostics and azure-quotas, score whether only Microsoft can resolve it, keep a session record, and prepare an approved support request. WHEN: get Azure support, is this Azure fault, is Azure down, Azure outage or platform issue, open a support ticket, create support request, escalate to Microsoft, troubleshooting stalled, stuck provisioning, AllocationFailed escalation.",
     "source": "microsoft",
     "sourceName": "Microsoft Skills",
     "sourceRoot": ".cache/sources/microsoft",
-    "path": ".github/plugins/azure-skills/skills/python-appservice-deploy",
-    "skillFile": ".github/plugins/azure-skills/skills/python-appservice-deploy/SKILL.md",
-    "hash": "51dd9e57e6ef46a0e7baac99dd38f7f36805f69fc087619dd7b136ef2bd93e98",
+    "path": ".github/plugins/azure-support/skills/azure-support",
+    "skillFile": ".github/plugins/azure-support/skills/azure-support/SKILL.md",
+    "hash": "006c6b549972a52e052331c4f071ce9bd1686bca60f8236f095e04e914e63e81",
     "license": "MIT",
-    "version": "1.1.3",
+    "version": "1.0.1",
     "tags": [
       "cloud",
-      "docker",
-      "microsoft",
-      "python"
+      "microsoft"
     ],
-    "sizeBytes": 47650,
-    "fileCount": 13,
+    "sizeBytes": 44161,
+    "fileCount": 8,
     "hasScripts": true,
     "hasReferences": true,
     "hasAssets": false,
     "hasExamples": false,
     "frontmatter": {
-      "name": "python-appservice-deploy",
-      "description": "Deploy Python (Flask/Django/FastAPI) code to Azure App Service Linux. WHEN: \"Flask App Service\", \"Django App Service\", \"FastAPI App Service\", \"deploy Python to App Service\". DO NOT USE FOR: Container Apps, Functions, non-Python, Terraform/Bicep/IaC, full infra — use azure-prepare.",
+      "name": "azure-support",
+      "description": "Run a structured Azure support session: check Service Health and Resource Health for outages, hand off diagnosis to azure-diagnostics and azure-quotas, score whether only Microsoft can resolve it, keep a session record, and prepare an approved support request. WHEN: get Azure support, is this Azure fault, is Azure down, Azure outage or platform issue, open a support ticket, create support request, escalate to Microsoft, troubleshooting stalled, stuck provisioning, AllocationFailed escalation.",
       "compatibility": null,
       "allowedTools": null,
       "metadata": {
         "author": "Microsoft",
-        "version": "1.1.3"
+        "version": "1.0.1"
       }
     }
   },
@@ -41976,6 +42397,42 @@
     }
   },
   {
+    "id": "nvidia/deploy-dynamo-recipe",
+    "name": "deploy-dynamo-recipe",
+    "installName": "deploy-dynamo-recipe",
+    "description": "Deploy one DynamoGraphDeployment (DGD) manifest on Kubernetes and prove it with a gated OpenAI-compatible smoke test. Supports standalone deployment from a DGD YAML or recipe path as well as optimization-loop handoffs from user-interviewer or hypothesis-challenger; do not use to search or select recipes (find-serving-recipe), configure router modes (dynamo-router-starter), validate NIXL/RDMA transport (dynamo-interconnect-check), or diagnose already-failed clusters (troubleshoot-dynamo).",
+    "source": "nvidia",
+    "sourceName": "NVIDIA Skills",
+    "sourceRoot": ".cache/sources/nvidia",
+    "path": "skills/deploy-dynamo-recipe",
+    "skillFile": "skills/deploy-dynamo-recipe/SKILL.md",
+    "hash": "b7c1c65168932f3a94f8f5fc778f521f3036b14398b99b62b2c1c690bbf04c46",
+    "license": "Apache-2.0",
+    "version": null,
+    "tags": [
+      "devops",
+      "kubernetes",
+      "nvidia",
+      "testing"
+    ],
+    "sizeBytes": 72673,
+    "fileCount": 9,
+    "hasScripts": false,
+    "hasReferences": true,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "deploy-dynamo-recipe",
+      "description": "Deploy one DynamoGraphDeployment (DGD) manifest on Kubernetes and prove it with a gated OpenAI-compatible smoke test. Supports standalone deployment from a DGD YAML or recipe path as well as optimization-loop handoffs from user-interviewer or hypothesis-challenger; do not use to search or select recipes (find-serving-recipe), configure router modes (dynamo-router-starter), validate NIXL/RDMA transport (dynamo-interconnect-check), or diagnose already-failed clusters (troubleshoot-dynamo).",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "author": "NVIDIA Dynamo Team <dynamo@nvidia.com>",
+        "tags": ""
+      }
+    }
+  },
+  {
     "id": "nvidia/dgx-spark-skills",
     "name": "dgx-spark-skills",
     "installName": "dgx-spark-skills",
@@ -44211,6 +44668,80 @@
     }
   },
   {
+    "id": "nvidia/dynamo-agent-harness",
+    "name": "dynamo-agent-harness",
+    "installName": "dynamo-agent-harness",
+    "description": "Drives persistent Claude Code, Codex, or OpenCode agent sessions through a Dynamo OpenAI/Anthropic-compatible endpoint over Agent Client Protocol (ACP). Use when an agent must delegate a bounded task to another coding-agent harness running a model served by Dynamo, continue that harness across multiple turns, exercise tool calls, or validate agent request traces; do not use to deploy Dynamo (deploy-dynamo-recipe), benchmark the frontend (dynamo-frontend-benchmark), configure router modes (dynamo-router-starter), or troubleshoot cluster pods (troubleshoot-dynamo).",
+    "source": "nvidia",
+    "sourceName": "NVIDIA Skills",
+    "sourceRoot": ".cache/sources/nvidia",
+    "path": "skills/dynamo-agent-harness",
+    "skillFile": "skills/dynamo-agent-harness/SKILL.md",
+    "hash": "b090fece24d7efb879f9ba8e7cc2626dbd9eebaf8842db4f7668ecd2f4e7ce32",
+    "license": "Apache-2.0",
+    "version": null,
+    "tags": [
+      "frontend",
+      "llm",
+      "ml",
+      "nvidia"
+    ],
+    "sizeBytes": 61749,
+    "fileCount": 9,
+    "hasScripts": true,
+    "hasReferences": false,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "dynamo-agent-harness",
+      "description": "Drives persistent Claude Code, Codex, or OpenCode agent sessions through a Dynamo OpenAI/Anthropic-compatible endpoint over Agent Client Protocol (ACP). Use when an agent must delegate a bounded task to another coding-agent harness running a model served by Dynamo, continue that harness across multiple turns, exercise tool calls, or validate agent request traces; do not use to deploy Dynamo (deploy-dynamo-recipe), benchmark the frontend (dynamo-frontend-benchmark), configure router modes (dynamo-router-starter), or troubleshoot cluster pods (troubleshoot-dynamo).",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "author": "NVIDIA",
+        "tags": ""
+      }
+    }
+  },
+  {
+    "id": "nvidia/dynamo-frontend-benchmark",
+    "name": "dynamo-frontend-benchmark",
+    "installName": "dynamo-frontend-benchmark",
+    "description": "Benchmark and profile the Dynamo frontend (dynamo.frontend HTTP + tokenizer + KV router) against mock workers (dynamo.mocker). Use when measuring frontend throughput/latency, A/B-testing a frontend change, or on-CPU/off-CPU profiling the frontend or mock workers to find bottlenecks; do not use for Kubernetes Nsight GPU profiling (profile-with-nsight-operator), deploying production GPU recipes (deploy-dynamo-recipe), router mode quick smoke checks (dynamo-router-starter), or diagnosing crashing cluster pods (troubleshoot-dynamo).",
+    "source": "nvidia",
+    "sourceName": "NVIDIA Skills",
+    "sourceRoot": ".cache/sources/nvidia",
+    "path": "skills/dynamo-frontend-benchmark",
+    "skillFile": "skills/dynamo-frontend-benchmark/SKILL.md",
+    "hash": "959ce787ddab2ecb85fd02b3914b5184391114e70b35ddd23493b019422ec836",
+    "license": "Apache-2.0",
+    "version": null,
+    "tags": [
+      "frontend",
+      "gpu",
+      "kubernetes",
+      "nvidia",
+      "performance",
+      "testing"
+    ],
+    "sizeBytes": 89218,
+    "fileCount": 18,
+    "hasScripts": true,
+    "hasReferences": false,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "dynamo-frontend-benchmark",
+      "description": "Benchmark and profile the Dynamo frontend (dynamo.frontend HTTP + tokenizer + KV router) against mock workers (dynamo.mocker). Use when measuring frontend throughput/latency, A/B-testing a frontend change, or on-CPU/off-CPU profiling the frontend or mock workers to find bottlenecks; do not use for Kubernetes Nsight GPU profiling (profile-with-nsight-operator), deploying production GPU recipes (deploy-dynamo-recipe), router mode quick smoke checks (dynamo-router-starter), or diagnosing crashing cluster pods (troubleshoot-dynamo).",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "author": "NVIDIA Dynamo Team <dynamo@nvidia.com>",
+        "tags": ""
+      }
+    }
+  },
+  {
     "id": "nvidia/dynamo-interconnect-check",
     "name": "dynamo-interconnect-check",
     "installName": "dynamo-interconnect-check",
@@ -44245,44 +44776,6 @@
     }
   },
   {
-    "id": "nvidia/dynamo-recipe-runner",
-    "name": "dynamo-recipe-runner",
-    "installName": "dynamo-recipe-runner",
-    "description": "Select, validate, patch, and deploy existing NVIDIA Dynamo Kubernetes recipes. Use for model/backend/GPU/deployment-mode recipe bring-up; use router-starter for router-only mode work and troubleshoot for broken deployments.",
-    "source": "nvidia",
-    "sourceName": "NVIDIA Skills",
-    "sourceRoot": ".cache/sources/nvidia",
-    "path": "skills/dynamo-recipe-runner",
-    "skillFile": "skills/dynamo-recipe-runner/SKILL.md",
-    "hash": "03c3c629e70891ecb7a41d152081b122e99ea803082ae55c06a236638433d091",
-    "license": "Apache-2.0",
-    "version": null,
-    "tags": [
-      "devops",
-      "gpu",
-      "kubernetes",
-      "ml",
-      "nvidia"
-    ],
-    "sizeBytes": 36205,
-    "fileCount": 7,
-    "hasScripts": true,
-    "hasReferences": true,
-    "hasAssets": false,
-    "hasExamples": false,
-    "frontmatter": {
-      "name": "dynamo-recipe-runner",
-      "description": "Select, validate, patch, and deploy existing NVIDIA Dynamo Kubernetes recipes. Use for model/backend/GPU/deployment-mode recipe bring-up; use router-starter for router-only mode work and troubleshoot for broken deployments.",
-      "compatibility": null,
-      "allowedTools": null,
-      "metadata": {
-        "author": "Dan Gil <dagil@nvidia.com>",
-        "tags": "",
-        "permissions": ""
-      }
-    }
-  },
-  {
     "id": "nvidia/dynamo-router-starter",
     "name": "dynamo-router-starter",
     "installName": "dynamo-router-starter",
@@ -44310,42 +44803,6 @@
     "frontmatter": {
       "name": "dynamo-router-starter",
       "description": "Configure or patch Dynamo frontend router modes (round-robin, KV-aware, least-loaded, device-aware-weighted) via CLI flags or Kubernetes manifests, and verify frontend HTTP endpoints (optionally via kubectl port-forward) with the read-only HTTP smoke-check script scripts/check_router_health.py. Do not use for recipe deployment (deploy-dynamo-recipe), failing endpoints or missing workers (troubleshoot-dynamo), or NIXL/RDMA disaggregated transport checks (dynamo-interconnect-check).",
-      "compatibility": null,
-      "allowedTools": null,
-      "metadata": {
-        "author": "Dan Gil <dagil@nvidia.com>",
-        "tags": ""
-      }
-    }
-  },
-  {
-    "id": "nvidia/dynamo-troubleshoot",
-    "name": "dynamo-troubleshoot",
-    "installName": "dynamo-troubleshoot",
-    "description": "Diagnose failed or unhealthy Dynamo deployments. Use when pods, model-cache jobs, PVCs, workers, frontend/router health, endpoints, or benchmark jobs fail; use recipe-runner/router-starter before this for normal bring-up.",
-    "source": "nvidia",
-    "sourceName": "NVIDIA Skills",
-    "sourceRoot": ".cache/sources/nvidia",
-    "path": "skills/dynamo-troubleshoot",
-    "skillFile": "skills/dynamo-troubleshoot/SKILL.md",
-    "hash": "3f11c76e09e40865ac9c983161388506763b9699f7dd37db56e07c619664e4bd",
-    "license": "Apache-2.0",
-    "version": null,
-    "tags": [
-      "devops",
-      "frontend",
-      "ml",
-      "nvidia"
-    ],
-    "sizeBytes": 32475,
-    "fileCount": 7,
-    "hasScripts": true,
-    "hasReferences": true,
-    "hasAssets": false,
-    "hasExamples": false,
-    "frontmatter": {
-      "name": "dynamo-troubleshoot",
-      "description": "Diagnose failed or unhealthy Dynamo deployments. Use when pods, model-cache jobs, PVCs, workers, frontend/router health, endpoints, or benchmark jobs fail; use recipe-runner/router-starter before this for normal bring-up.",
       "compatibility": null,
       "allowedTools": null,
       "metadata": {
@@ -45318,6 +45775,41 @@
     }
   },
   {
+    "id": "nvidia/find-serving-recipe",
+    "name": "find-serving-recipe",
+    "installName": "find-serving-recipe",
+    "description": "Answers \"for this model, this hardware, this GPU budget and this workload, what is the best known serving configuration, and how much do I trust it?\" by walking an ordered set of recipe catalogs with provenance gates, and writes an immutable recipe dossier recording what was found, where, and at what confidence. Use for baseline selection or mid-engagement candidate hunting before deriving a config from scratch; do not use to deploy a DGD (deploy-dynamo-recipe), configure router modes (dynamo-router-starter), validate NIXL/RDMA transport (dynamo-interconnect-check), or diagnose failures (troubleshoot-dynamo).",
+    "source": "nvidia",
+    "sourceName": "NVIDIA Skills",
+    "sourceRoot": ".cache/sources/nvidia",
+    "path": "skills/find-serving-recipe",
+    "skillFile": "skills/find-serving-recipe/SKILL.md",
+    "hash": "f27ec59ec27157cce9cc4a668378656c1c2d8238486f78f064bb52d9913058d5",
+    "license": "Apache-2.0",
+    "version": null,
+    "tags": [
+      "gpu",
+      "ml",
+      "nvidia"
+    ],
+    "sizeBytes": 49147,
+    "fileCount": 5,
+    "hasScripts": false,
+    "hasReferences": false,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "find-serving-recipe",
+      "description": "Answers \"for this model, this hardware, this GPU budget and this workload, what is the best known serving configuration, and how much do I trust it?\" by walking an ordered set of recipe catalogs with provenance gates, and writes an immutable recipe dossier recording what was found, where, and at what confidence. Use for baseline selection or mid-engagement candidate hunting before deriving a config from scratch; do not use to deploy a DGD (deploy-dynamo-recipe), configure router modes (dynamo-router-starter), validate NIXL/RDMA transport (dynamo-interconnect-check), or diagnose failures (troubleshoot-dynamo).",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "author": "NVIDIA Dynamo Team <dynamo@nvidia.com>",
+        "tags": ""
+      }
+    }
+  },
+  {
     "id": "nvidia/foundationpose-pipeline",
     "name": "foundationpose-pipeline",
     "installName": "foundationpose-pipeline",
@@ -45511,15 +46003,15 @@
     "sourceRoot": ".cache/sources/nvidia",
     "path": "skills/holoscan-install-container",
     "skillFile": "skills/holoscan-install-container/SKILL.md",
-    "hash": "2779c331e4cb0671b8660c1af6d69b40fbaabc127eb6f4114a94633d674fb704",
+    "hash": "293d73de433f2a005fee236c872b71b92181234cf1cb42586d636011b92e8bf6",
     "license": "Apache-2.0",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "tags": [
       "docker",
       "gpu",
       "nvidia"
     ],
-    "sizeBytes": 26595,
+    "sizeBytes": 36199,
     "fileCount": 5,
     "hasScripts": false,
     "hasReferences": false,
@@ -45532,7 +46024,7 @@
       "allowedTools": null,
       "metadata": {
         "author": "Holoscan Team <holoscan-team@nvidia.com>",
-        "version": "2.0.0",
+        "version": "2.1.0",
         "github-url": "https://github.com/nvidia-holoscan/holoscan-sdk",
         "tags": ""
       }
@@ -45548,13 +46040,13 @@
     "sourceRoot": ".cache/sources/nvidia",
     "path": "skills/holoscan-install-debian",
     "skillFile": "skills/holoscan-install-debian/SKILL.md",
-    "hash": "cc6872eae4da2851c25f9a6d24bba33d73c2b285a4f0c58093d719f94d864ab5",
+    "hash": "c6d15f062d554b6d559795634cbbeb2b503d84e167846be9b8488e3870895722",
     "license": "Apache-2.0",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "tags": [
       "nvidia"
     ],
-    "sizeBytes": 28369,
+    "sizeBytes": 37534,
     "fileCount": 5,
     "hasScripts": false,
     "hasReferences": false,
@@ -45567,7 +46059,7 @@
       "allowedTools": null,
       "metadata": {
         "author": "Holoscan Team <holoscan-team@nvidia.com>",
-        "version": "2.0.0",
+        "version": "2.1.0",
         "github-url": "https://github.com/nvidia-holoscan/holoscan-sdk",
         "tags": ""
       }
@@ -45577,19 +46069,19 @@
     "id": "nvidia/holoscan-install-source",
     "name": "holoscan-install-source",
     "installName": "holoscan-install-source",
-    "description": "Build and verify Holoscan SDK 5.x from an explicit source ref with the repository run wrapper; use for Early Access or SDK development.",
+    "description": "Build Holoscan SDK 5.x or compatible Camera and Multimedia companion modules from explicit source refs using each repository's build instructions.",
     "source": "nvidia",
     "sourceName": "NVIDIA Skills",
     "sourceRoot": ".cache/sources/nvidia",
     "path": "skills/holoscan-install-source",
     "skillFile": "skills/holoscan-install-source/SKILL.md",
-    "hash": "a34064880e65166e55b1b9d7d1274f0f0d5f09904c89906841decaef62d2600e",
+    "hash": "2990ac46753b10cb3e3bd9a17e2eff8ac6a0fe8772dbbf553a9ef63ffc277eff",
     "license": "Apache-2.0",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "tags": [
       "nvidia"
     ],
-    "sizeBytes": 30267,
+    "sizeBytes": 44810,
     "fileCount": 5,
     "hasScripts": false,
     "hasReferences": false,
@@ -45597,12 +46089,12 @@
     "hasExamples": false,
     "frontmatter": {
       "name": "holoscan-install-source",
-      "description": "Build and verify Holoscan SDK 5.x from an explicit source ref with the repository run wrapper; use for Early Access or SDK development.",
+      "description": "Build Holoscan SDK 5.x or compatible Camera and Multimedia companion modules from explicit source refs using each repository's build instructions.",
       "compatibility": null,
       "allowedTools": null,
       "metadata": {
         "author": "Holoscan Team <holoscan-team@nvidia.com>",
-        "version": "2.0.0",
+        "version": "2.1.0",
         "github-url": "https://github.com/nvidia-holoscan/holoscan-sdk",
         "tags": ""
       }
@@ -45612,21 +46104,21 @@
     "id": "nvidia/holoscan-install-wheel",
     "name": "holoscan-install-wheel",
     "installName": "holoscan-install-wheel",
-    "description": "Install Holoscan SDK 5.x CUDA 13 Python wheels in an isolated environment, choosing the full stack or version-matched components.",
+    "description": "Install Holoscan SDK 5.x or compatible Holoscan Camera CUDA 13 Python wheels in an isolated environment, selecting published versions and supported backends.",
     "source": "nvidia",
     "sourceName": "NVIDIA Skills",
     "sourceRoot": ".cache/sources/nvidia",
     "path": "skills/holoscan-install-wheel",
     "skillFile": "skills/holoscan-install-wheel/SKILL.md",
-    "hash": "7318dabeb5cffc9ace4a6592840638ae2803f259f2b0e73ea089c3cdaecd0275",
+    "hash": "b73b85b00b2cf838b702fba159d3449202d684787e4efe6d2e029240f4caa287",
     "license": "Apache-2.0",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "tags": [
       "gpu",
       "nvidia",
       "python"
     ],
-    "sizeBytes": 29945,
+    "sizeBytes": 42969,
     "fileCount": 5,
     "hasScripts": false,
     "hasReferences": false,
@@ -45634,12 +46126,12 @@
     "hasExamples": false,
     "frontmatter": {
       "name": "holoscan-install-wheel",
-      "description": "Install Holoscan SDK 5.x CUDA 13 Python wheels in an isolated environment, choosing the full stack or version-matched components.",
+      "description": "Install Holoscan SDK 5.x or compatible Holoscan Camera CUDA 13 Python wheels in an isolated environment, selecting published versions and supported backends.",
       "compatibility": null,
       "allowedTools": null,
       "metadata": {
         "author": "Holoscan Team <holoscan-team@nvidia.com>",
-        "version": "2.0.0",
+        "version": "2.1.0",
         "github-url": "https://github.com/nvidia-holoscan/holoscan-sdk",
         "tags": ""
       }
@@ -45692,14 +46184,14 @@
     "sourceRoot": ".cache/sources/nvidia",
     "path": "skills/holoscan-setup",
     "skillFile": "skills/holoscan-setup/SKILL.md",
-    "hash": "4ba24a7e3700fc1127db169d192d42e7ec7c18f53be704e00193f6856879cdab",
+    "hash": "9df7ee41f3cb046a77cf69beb9087a8451c598f3cf4410eceaa2d7c7888a116f",
     "license": "Apache-2.0",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "tags": [
       "gpu",
       "nvidia"
     ],
-    "sizeBytes": 28658,
+    "sizeBytes": 37398,
     "fileCount": 6,
     "hasScripts": true,
     "hasReferences": false,
@@ -45712,7 +46204,7 @@
       "allowedTools": null,
       "metadata": {
         "author": "Holoscan Team <holoscan-team@nvidia.com>",
-        "version": "2.0.0",
+        "version": "2.1.0",
         "github-url": "https://github.com/nvidia-holoscan/holoscan-sdk",
         "tags": ""
       }
@@ -53788,6 +54280,43 @@
     }
   },
   {
+    "id": "nvidia/profile-with-nsight-operator",
+    "name": "profile-with-nsight-operator",
+    "installName": "profile-with-nsight-operator",
+    "description": "Use to profile, trace, or run Nsight Systems (nsys) on a Dynamo frontend, router, or worker on Kubernetes. Inspect pod labels with kubectl, configure and unconfigure Nsight Operator profiling with nsight_operator_dynamo.py or manage a per-test profile config, check recreated pods and gateway readiness, capture timed nsys windows with nsight_operator.py, and poll, download, and verify reports for every expected pod. Use deploy-dynamo-recipe for bring-up and troubleshoot-dynamo for failed deployments.",
+    "source": "nvidia",
+    "sourceName": "NVIDIA Skills",
+    "sourceRoot": ".cache/sources/nvidia",
+    "path": "skills/profile-with-nsight-operator",
+    "skillFile": "skills/profile-with-nsight-operator/SKILL.md",
+    "hash": "aca3e942cdc0f6cd72becc5cdf50ba933ab08fbbef91432562cd12d92ab8c83a",
+    "license": "Apache-2.0",
+    "version": null,
+    "tags": [
+      "devops",
+      "frontend",
+      "kubernetes",
+      "nvidia",
+      "testing"
+    ],
+    "sizeBytes": 58520,
+    "fileCount": 7,
+    "hasScripts": false,
+    "hasReferences": false,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "profile-with-nsight-operator",
+      "description": "Use to profile, trace, or run Nsight Systems (nsys) on a Dynamo frontend, router, or worker on Kubernetes. Inspect pod labels with kubectl, configure and unconfigure Nsight Operator profiling with nsight_operator_dynamo.py or manage a per-test profile config, check recreated pods and gateway readiness, capture timed nsys windows with nsight_operator.py, and poll, download, and verify reports for every expected pod. Use deploy-dynamo-recipe for bring-up and troubleshoot-dynamo for failed deployments.",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "author": "NVIDIA Dynamo Team <dynamo@nvidia.com>",
+        "tags": ""
+      }
+    }
+  },
+  {
     "id": "nvidia/pva-build-test",
     "name": "pva-build-test",
     "installName": "pva-build-test",
@@ -57910,6 +58439,42 @@
     }
   },
   {
+    "id": "nvidia/troubleshoot-dynamo",
+    "name": "troubleshoot-dynamo",
+    "installName": "troubleshoot-dynamo",
+    "description": "Diagnose failed or unhealthy Dynamo deployments using read-only evidence collection. Use when pods, model-cache jobs, PVCs, workers, frontend/router health, endpoints, or benchmark jobs fail; do not use for normal recipe bring-up (deploy-dynamo-recipe), feature or router-mode configuration such as KV routing setup (dynamo-router-starter), or proactive interconnect checks on healthy deployments (dynamo-interconnect-check).",
+    "source": "nvidia",
+    "sourceName": "NVIDIA Skills",
+    "sourceRoot": ".cache/sources/nvidia",
+    "path": "skills/troubleshoot-dynamo",
+    "skillFile": "skills/troubleshoot-dynamo/SKILL.md",
+    "hash": "a95ae57db438d36ea76a8a6e792630e1f37fb2c30530969a14db534b43937b43",
+    "license": "Apache-2.0",
+    "version": null,
+    "tags": [
+      "devops",
+      "frontend",
+      "ml",
+      "nvidia"
+    ],
+    "sizeBytes": 80787,
+    "fileCount": 10,
+    "hasScripts": true,
+    "hasReferences": true,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "troubleshoot-dynamo",
+      "description": "Diagnose failed or unhealthy Dynamo deployments using read-only evidence collection. Use when pods, model-cache jobs, PVCs, workers, frontend/router health, endpoints, or benchmark jobs fail; do not use for normal recipe bring-up (deploy-dynamo-recipe), feature or router-mode configuration such as KV routing setup (dynamo-router-starter), or proactive interconnect checks on healthy deployments (dynamo-interconnect-check).",
+      "compatibility": null,
+      "allowedTools": null,
+      "metadata": {
+        "author": "Dan Gil <dagil@nvidia.com>",
+        "tags": ""
+      }
+    }
+  },
+  {
     "id": "nvidia/trtllm-serve-config-guide",
     "name": "trtllm-serve-config-guide",
     "installName": "trtllm-serve-config-guide",
@@ -57941,6 +58506,80 @@
       "allowedTools": null,
       "metadata": {
         "author": "NVIDIA Corporation"
+      }
+    }
+  },
+  {
+    "id": "nvidia/ue-profile-gpu",
+    "name": "ue-profile-gpu",
+    "installName": "ue-profile-gpu",
+    "description": "Measure and investigate Unreal Engine GPU cost, regressions and hitches. Use profilegpu_log.py for a single frame or a saved ProfileGPU log, and utrace_gpu.py for multi-frame GPU capture or analysis of a saved UTrace with UnrealInsights. For live timing both tools send RemoteControl HTTP/JSON requests to a running Windows Unreal session with capture enabled at startup. For shader register pressure, occupancy, attach failures or performance-counter permissions, use the bundled Nsight Graphics workflow. Live Nsight capture uses ue-run preflight and launches through Nsight for injection. Saved artifacts can be analyzed offline. CPU cost, builds and standalone session management are outside the profiling workflow.",
+    "source": "nvidia",
+    "sourceName": "NVIDIA Skills",
+    "sourceRoot": ".cache/sources/nvidia",
+    "path": "skills/ue-profile-gpu",
+    "skillFile": "skills/ue-profile-gpu/SKILL.md",
+    "hash": "3393801515930460ef24371305a4b384fdd1cc3103409a4fb3b090780ad1a592",
+    "license": "Apache-2.0",
+    "version": null,
+    "tags": [
+      "gpu",
+      "nvidia",
+      "orchestration",
+      "performance",
+      "research"
+    ],
+    "sizeBytes": 189630,
+    "fileCount": 13,
+    "hasScripts": true,
+    "hasReferences": true,
+    "hasAssets": false,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "ue-profile-gpu",
+      "description": "Measure and investigate Unreal Engine GPU cost, regressions and hitches. Use profilegpu_log.py for a single frame or a saved ProfileGPU log, and utrace_gpu.py for multi-frame GPU capture or analysis of a saved UTrace with UnrealInsights. For live timing both tools send RemoteControl HTTP/JSON requests to a running Windows Unreal session with capture enabled at startup. For shader register pressure, occupancy, attach failures or performance-counter permissions, use the bundled Nsight Graphics workflow. Live Nsight capture uses ue-run preflight and launches through Nsight for injection. Saved artifacts can be analyzed offline. CPU cost, builds and standalone session management are outside the profiling workflow.",
+      "compatibility": null,
+      "allowedTools": "PowerShell, Bash",
+      "metadata": {
+        "author": "Kevin Myers <kmyers@nvidia.com>",
+        "domain": "graphics",
+        "tags": ""
+      }
+    }
+  },
+  {
+    "id": "nvidia/ue-run",
+    "name": "ue-run",
+    "installName": "ue-run",
+    "description": "Launch and drive Unreal Engine sessions on Windows. Use preflight to resolve projects, maps and binaries and check module and plugin manifests before launch. The prepare command previews required project plugin changes and applies approved changes on request. Other commands open the editor or a standalone game, manage Play In Editor, read or move cameras, capture screenshots, record MP4s, and lock input. The compare command measures SSIM between existing PNGs offline on any supported platform. Live operations require a local Unreal installation. Use the project build workflow for compilation and ue-profile-gpu for GPU profiling.",
+    "source": "nvidia",
+    "sourceName": "NVIDIA Skills",
+    "sourceRoot": ".cache/sources/nvidia",
+    "path": "skills/ue-run",
+    "skillFile": "skills/ue-run/SKILL.md",
+    "hash": "94b138e58e919ea391456174d1fc26475183ded13ae88687feed3039987af81b",
+    "license": "Apache-2.0",
+    "version": null,
+    "tags": [
+      "gpu",
+      "nvidia",
+      "orchestration"
+    ],
+    "sizeBytes": 597019,
+    "fileCount": 17,
+    "hasScripts": true,
+    "hasReferences": false,
+    "hasAssets": true,
+    "hasExamples": false,
+    "frontmatter": {
+      "name": "ue-run",
+      "description": "Launch and drive Unreal Engine sessions on Windows. Use preflight to resolve projects, maps and binaries and check module and plugin manifests before launch. The prepare command previews required project plugin changes and applies approved changes on request. Other commands open the editor or a standalone game, manage Play In Editor, read or move cameras, capture screenshots, record MP4s, and lock input. The compare command measures SSIM between existing PNGs offline on any supported platform. Live operations require a local Unreal installation. Use the project build workflow for compilation and ue-profile-gpu for GPU profiling.",
+      "compatibility": null,
+      "allowedTools": "PowerShell, Bash, AskUserQuestion",
+      "metadata": {
+        "author": "Kevin Myers <kmyers@nvidia.com>",
+        "domain": "graphics",
+        "tags": ""
       }
     }
   },
@@ -76971,7 +77610,7 @@
     "sourceRoot": ".cache/sources/plannotator",
     "path": ".agents/skills/release",
     "skillFile": ".agents/skills/release/SKILL.md",
-    "hash": "c48ae124e4f69571a3162f5257d1651b8def38bb20b9d271a7ebb120f18d0b09",
+    "hash": "0cfe4681518f653c225cbc263151fbeed55177d75b2c1a2bc5373c776d18bcef",
     "license": "Apache-2.0",
     "version": null,
     "tags": [
@@ -76984,7 +77623,7 @@
       "ui",
       "writing"
     ],
-    "sizeBytes": 66159,
+    "sizeBytes": 66173,
     "fileCount": 4,
     "hasScripts": false,
     "hasReferences": true,

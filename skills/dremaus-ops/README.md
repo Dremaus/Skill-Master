@@ -1,6 +1,6 @@
 # Dremaus ops skills
 
-108 skills distilled from real Claude Code working sessions (home server,
+110 skills distilled from real Claude Code working sessions (home server,
 Cloudflare edge, git/CI, agent orchestration, Windows, web apps, reports, edge IoT,
 debugging and privacy). Every example is generalised: no hosts, addresses, names or
 customer data from the original sessions.
@@ -160,7 +160,7 @@ customer data from the original sessions.
 | [time-boxed-control-enable](edge-iot/time-boxed-control-enable/SKILL.md) | Design remote control features for physical equipment so control is off by default, enabled per device by an authorised owner for a limited time, reset after... | - | routing 4/4, task 1/1 |
 | [webview-app-update-key-migration](edge-iot/webview-app-update-key-migration/SKILL.md) | Make "check for update" and other native features work in a WebView-wrapped mobile app when credentials live in the web part (localStorage) and the web origi... | - | routing 4/4, task 1/1 |
 
-### Debugging method (5)
+### Debugging method (7)
 
 | Skill | What it does | Scripts | Evals |
 | --- | --- | --- | --- |
@@ -169,6 +169,8 @@ customer data from the original sessions.
 | [ground-truth-visual-verification](debugging/ground-truth-visual-verification/SKILL.md) | Before concluding that a rendering, UI or graphics fix works, verify the visible output (frame dumps, screenshots) instead of internal counters such as frame... | - | routing 4/4, task 1/1 |
 | [hypothesis-ledger-debugging](debugging/hypothesis-ledger-debugging/SKILL.md) | Track debugging hypotheses with their status (open, supported, refuted), the evidence for each and the run that decided it, so the team does not circle back... | - | routing 4/4, task 1/1 |
 | [memory-budget-attribution](debugging/memory-budget-attribution/SKILL.md) | Decide whether out-of-memory, device removal or slowdowns are caused by a leak in your component or by the workload exceeding the machine, by measuring your... | - | routing 4/4, task 1/1 |
+| [xbox-30fps-performance-loop](debugging/xbox-30fps-performance-loop/SKILL.md) | Structured diagnostic loop for Xbox Series compatibility layers and heavy 30 fps workloads: frame-time breakdown, CPU/GPU classification, shader/PSO warm-up,... | - | not run |
+| [xbox-series-gdk-translation-expert](debugging/xbox-series-gdk-translation-expert/SKILL.md) | Domain skill for reverse engineering Xbox Series X and S (Scarlett) GDK binaries and building HLE compatibility layers on Windows and Linux: PE/GDK loading,... | - | not run |
 
 ### Security and privacy (4)
 

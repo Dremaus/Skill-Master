@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-07T22:43:55.514Z",
+  "generatedAt": "2026-12-08T20:33:38.996Z",
   "catalogVersion": 1,
-  "totalSkills": 2218,
-  "totalSources": 25,
-  "activeSources": 25,
-  "vendoredSkills": 499,
-  "remoteSkills": 1719,
-  "totalBytes": 199693249,
-  "withScripts": 488,
-  "withReferences": 858,
+  "totalSkills": 2235,
+  "totalSources": 27,
+  "activeSources": 27,
+  "vendoredSkills": 501,
+  "remoteSkills": 1734,
+  "totalBytes": 211546200,
+  "withScripts": 497,
+  "withReferences": 869,
   "duplicateSkills": 183,
   "bySource": [
     {
       "id": "nvidia",
       "name": "NVIDIA Skills",
-      "count": 551,
+      "count": 557,
       "license": "Apache-2.0",
       "vendored": false
     },
@@ -42,14 +42,14 @@
     {
       "id": "microsoft",
       "name": "Microsoft Skills",
-      "count": 202,
+      "count": 203,
       "license": "MIT",
       "vendored": false
     },
     {
       "id": "dremaus-ops",
       "name": "Dremaus ops skills",
-      "count": 108,
+      "count": 110,
       "license": "MIT",
       "vendored": true
     },
@@ -70,7 +70,7 @@
     {
       "id": "cloudflare",
       "name": "Cloudflare Skills",
-      "count": 24,
+      "count": 25,
       "license": "Apache-2.0",
       "vendored": false
     },
@@ -138,6 +138,13 @@
       "vendored": false
     },
     {
+      "id": "claudekit",
+      "name": "ClaudeKit design skills",
+      "count": 6,
+      "license": "MIT",
+      "vendored": false
+    },
+    {
       "id": "rea",
       "name": "REA - Reverse Engineer Anything",
       "count": 6,
@@ -164,6 +171,13 @@
       "count": 1,
       "license": "MIT",
       "vendored": true
+    },
+    {
+      "id": "claudekit-ui",
+      "name": "ClaudeKit UI styling",
+      "count": 1,
+      "license": "Apache-2.0",
+      "vendored": false
     },
     {
       "id": "graphify",
@@ -201,7 +215,7 @@
     },
     {
       "tag": "nvidia",
-      "count": 551
+      "count": 557
     },
     {
       "tag": "openai",
@@ -209,7 +223,7 @@
     },
     {
       "tag": "data",
-      "count": 394
+      "count": 395
     },
     {
       "tag": "ecc",
@@ -217,19 +231,19 @@
     },
     {
       "tag": "ml",
-      "count": 300
+      "count": 301
     },
     {
       "tag": "llm",
-      "count": 295
+      "count": 296
     },
     {
       "tag": "orchestration",
-      "count": 283
+      "count": 285
     },
     {
       "tag": "cloud",
-      "count": 257
+      "count": 260
     },
     {
       "tag": "knowledge-work",
@@ -237,35 +251,35 @@
     },
     {
       "tag": "research",
-      "count": 238
+      "count": 240
     },
     {
       "tag": "writing",
-      "count": 218
+      "count": 219
     },
     {
       "tag": "gpu",
-      "count": 214
+      "count": 218
     },
     {
       "tag": "design",
-      "count": 205
+      "count": 212
     },
     {
       "tag": "microsoft",
-      "count": 202
+      "count": 203
     },
     {
       "tag": "testing",
-      "count": 190
+      "count": 194
+    },
+    {
+      "tag": "dremaus",
+      "count": 164
     },
     {
       "tag": "security",
       "count": 163
-    },
-    {
-      "tag": "dremaus",
-      "count": 162
     },
     {
       "tag": "sales",
@@ -273,55 +287,55 @@
     },
     {
       "tag": "devops",
-      "count": 154
+      "count": 155
     },
     {
       "tag": "iot",
+      "count": 119
+    },
+    {
+      "tag": "performance",
       "count": 117
     },
     {
       "tag": "docker",
-      "count": 116
-    },
-    {
-      "tag": "performance",
-      "count": 113
-    },
-    {
-      "tag": "python",
-      "count": 110
+      "count": 115
     },
     {
       "tag": "ci",
-      "count": 108
+      "count": 110
     },
     {
       "tag": "git",
-      "count": 108
+      "count": 110
     },
     {
       "tag": "homelab",
-      "count": 108
+      "count": 110
     },
     {
       "tag": "ops",
-      "count": 108
+      "count": 110
     },
     {
       "tag": "privacy",
-      "count": 108
+      "count": 110
     },
     {
       "tag": "reports",
-      "count": 108
+      "count": 110
     },
     {
       "tag": "windows",
-      "count": 108
+      "count": 110
+    },
+    {
+      "tag": "python",
+      "count": 109
     },
     {
       "tag": "legal",
-      "count": 84
+      "count": 85
     },
     {
       "tag": "mcp",
@@ -329,15 +343,15 @@
     },
     {
       "tag": "product",
-      "count": 81
+      "count": 82
     },
     {
       "tag": "architecture",
-      "count": 77
+      "count": 78
     },
     {
       "tag": "mobile",
-      "count": 72
+      "count": 73
     },
     {
       "tag": "browser",
@@ -373,15 +387,15 @@
     },
     {
       "tag": "java",
+      "count": 47
+    },
+    {
+      "tag": "frontend",
       "count": 46
     },
     {
       "tag": "marketing",
-      "count": 43
-    },
-    {
-      "tag": "frontend",
-      "count": 41
+      "count": 44
     },
     {
       "tag": "finance",
@@ -389,7 +403,7 @@
     },
     {
       "tag": "kubernetes",
-      "count": 33
+      "count": 35
     },
     {
       "tag": "planning",

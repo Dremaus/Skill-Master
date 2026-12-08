@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T22:43:55.514Z",
-  "totalSkills": 2218,
+  "generatedAt": "2026-12-08T20:33:38.996Z",
+  "totalSkills": 2235,
   "sources": [
     {
       "id": "nvidia",
@@ -16,9 +16,9 @@
       ],
       "vendored": false,
       "vendorPath": null,
-      "skillCount": 551,
-      "sizeBytes": 88427971,
-      "withScripts": 202,
+      "skillCount": 557,
+      "sizeBytes": 89613110,
+      "withScripts": 205,
       "status": "active",
       "enabled": true
     },
@@ -98,9 +98,9 @@
       ],
       "vendored": false,
       "vendorPath": null,
-      "skillCount": 202,
-      "sizeBytes": 12155350,
-      "withScripts": 32,
+      "skillCount": 203,
+      "sizeBytes": 12424446,
+      "withScripts": 33,
       "status": "active",
       "enabled": true
     },
@@ -126,8 +126,8 @@
       ],
       "vendored": true,
       "vendorPath": "skills/dremaus-ops",
-      "skillCount": 108,
-      "sizeBytes": 676027,
+      "skillCount": 110,
+      "sizeBytes": 702366,
       "withScripts": 33,
       "status": "active",
       "enabled": true
@@ -175,7 +175,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 28,
-      "sizeBytes": 736742,
+      "sizeBytes": 749053,
       "withScripts": 27,
       "status": "active",
       "enabled": true
@@ -194,8 +194,8 @@
       ],
       "vendored": false,
       "vendorPath": null,
-      "skillCount": 24,
-      "sizeBytes": 790186,
+      "skillCount": 25,
+      "sizeBytes": 801585,
       "withScripts": 1,
       "status": "active",
       "enabled": true
@@ -215,7 +215,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 20,
-      "sizeBytes": 374657,
+      "sizeBytes": 374913,
       "withScripts": 4,
       "status": "active",
       "enabled": true
@@ -279,7 +279,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 16,
-      "sizeBytes": 334524,
+      "sizeBytes": 334538,
       "withScripts": 3,
       "status": "active",
       "enabled": true
@@ -395,6 +395,30 @@
       "enabled": true
     },
     {
+      "id": "claudekit",
+      "name": "ClaudeKit design skills",
+      "description": "The upstream ClaudeKit design skills: design, design-system, brand, banner-design, slides and ui-ux-pro-max. MIT licensed, remote-only.",
+      "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "ref": "dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7/LICENSE",
+      "tags": [
+        "claudekit",
+        "design",
+        "brand",
+        "slides",
+        "ui"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 6,
+      "sizeBytes": 4571851,
+      "withScripts": 4,
+      "status": "active",
+      "enabled": true
+    },
+    {
       "id": "rea",
       "name": "REA - Reverse Engineer Anything",
       "description": "Reverse engineering and analysis skills for native, managed, Electron, firmware, Android, browser and packaged targets, plus REA maintenance workflows.",
@@ -472,6 +496,29 @@
       "vendorPath": "skills/book-to-skill",
       "skillCount": 1,
       "sizeBytes": 489339,
+      "withScripts": 1,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "claudekit-ui",
+      "name": "ClaudeKit UI styling",
+      "description": "ClaudeKit's UI styling skill: shadcn/ui, Tailwind, canvas design systems and accessible theming. Apache-2.0 per the LICENSE.txt bundled with the skill.",
+      "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "ref": "dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7/.claude/skills/ui-styling/LICENSE.txt",
+      "tags": [
+        "claudekit",
+        "design",
+        "ui",
+        "tailwind"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 1,
+      "sizeBytes": 5776546,
       "withScripts": 1,
       "status": "active",
       "enabled": true
