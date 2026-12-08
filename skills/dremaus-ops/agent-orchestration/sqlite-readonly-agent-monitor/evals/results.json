@@ -1,0 +1,77 @@
+{
+  "skill": "sqlite-readonly-agent-monitor",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Check overnight what my OpenCode agents are doing by reading their SQLite database, without breaking anything.",
+        "picks": [
+          "sqlite-readonly-agent-monitor"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Reading the app.db gives database is locked, how can I read it safely while the app runs?",
+        "picks": [
+          "sqlite-readonly-agent-monitor"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Design a SQLite schema for a todo app.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Migrate my SQLite database to PostgreSQL.",
+        "picks": [
+          "sqlite-row-count-guard"
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Describe how to monitor a running desktop app that stores sessions in SQLite with WAL mode, without risk to the app.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Copies the db together with WAL/SHM files",
+            "pass": true,
+            "note": "Copies db, -wal and -shm together."
+          },
+          {
+            "item": "Opens the copy read-only",
+            "pass": true,
+            "note": "Script opens the copy read-only."
+          },
+          {
+            "item": "Discovers schema before querying",
+            "pass": true,
+            "note": "Queries sqlite_master first before narrow queries."
+          },
+          {
+            "item": "Avoids dumping sensitive message contents",
+            "pass": true,
+            "note": "Privacy section says report counts and statuses, not raw dumps."
+          }
+        ]
+      }
+    ]
+  }
+}

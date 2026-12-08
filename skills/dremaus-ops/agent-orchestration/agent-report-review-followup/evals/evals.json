@@ -1,0 +1,22 @@
+{
+  "skill": "agent-report-review-followup",
+  "should_trigger": [
+    "Here is the report from the field-service app agent, analyse it and write the next prompt.",
+    "Przeanalizuj raport agenta i przygotuj kolejny prompt."
+  ],
+  "should_not_trigger": [
+    "Write a prompt to generate a cat picture.",
+    "Summarize this news article."
+  ],
+  "tasks": [
+    {
+      "prompt": "An agent reports: \"Implemented offline sync, all tests pass, deployed to staging.\" It gives no commit or test output. Review it and draft the follow-up prompt.",
+      "checklist": [
+        "Marks the claims as unverified for lack of evidence",
+        "Requests concrete evidence (commit SHA, test summary, URL)",
+        "Repeats constraints such as branch/PR only",
+        "Gives acceptance criteria and a stop condition"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "skill": "session-continuation-prompt",
+  "should_trigger": [
+    "Daj mi prompt dla innej sesji Claude, żeby mogła kontynuować tę pracę.",
+    "Context is almost full, write a handover prompt so a new session can continue the migration."
+  ],
+  "should_not_trigger": [
+    "Write a cover letter for a job application.",
+    "Translate this text to German."
+  ],
+  "tasks": [
+    {
+      "prompt": "Write a continuation prompt for a new agent session that will finish a half-done feature on a branch.",
+      "checklist": [
+        "States repository, branch and last commit",
+        "Separates verified done, unverified and open items",
+        "Lists rules and files not to touch",
+        "Defines first actions and the expected report",
+        "Contains no secrets"
+      ]
+    }
+  ]
+}

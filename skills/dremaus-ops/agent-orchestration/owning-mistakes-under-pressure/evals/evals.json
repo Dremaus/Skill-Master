@@ -1,0 +1,22 @@
+{
+  "skill": "owning-mistakes-under-pressure",
+  "should_trigger": [
+    "You told me it would work and the install failed again, are you even reading what I send?",
+    "That was wrong, the Wi-Fi chip is not Broadcom. Fix your plan."
+  ],
+  "should_not_trigger": [
+    "Write an apology letter to a customer for late delivery.",
+    "How do I handle conflict in my team?"
+  ],
+  "tasks": [
+    {
+      "prompt": "The user says angrily that your last instruction made the install fail again because you misread their photo. Write your reply.",
+      "checklist": [
+        "States the specific mistake plainly",
+        "Gives a corrected fact with how it was verified",
+        "Proposes one concrete next step with expected result",
+        "Stays short without arguing about tone"
+      ]
+    }
+  ]
+}

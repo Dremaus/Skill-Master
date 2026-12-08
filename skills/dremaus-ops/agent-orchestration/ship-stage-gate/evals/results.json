@@ -1,0 +1,75 @@
+{
+  "skill": "ship-stage-gate",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Should we ship the new feature as a public beta or keep it internal?",
+        "picks": [
+          "ship-stage-gate"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Czy wypuścić aplikację po tej sesji, a jeśli tak, to jako demo, betę czy produkcję?",
+        "picks": [
+          "ship-stage-gate"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write release notes.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Plan a marketing launch event.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Decide the release stage for a static legal-information app after adding 40 new letter templates.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Defines stages and audiences",
+            "pass": true,
+            "note": "Defines four stages with audiences."
+          },
+          {
+            "item": "Lists gates including content verification and legal disclaimers",
+            "pass": true,
+            "note": "Gate table includes content verification against sources and disclaimers."
+          },
+          {
+            "item": "Includes dissent or risk review",
+            "pass": true,
+            "note": "Includes a skeptic voice arguing against shipping."
+          },
+          {
+            "item": "Recommends a stage with conditions for the next",
+            "pass": true,
+            "note": "Recommends private beta with conditions for public beta and production."
+          }
+        ]
+      }
+    ]
+  }
+}

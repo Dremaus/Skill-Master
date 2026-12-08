@@ -1,0 +1,22 @@
+{
+  "skill": "sqlite-readonly-agent-monitor",
+  "should_trigger": [
+    "Check overnight what my OpenCode agents are doing by reading their SQLite database, without breaking anything.",
+    "Reading the app.db gives database is locked, how can I read it safely while the app runs?"
+  ],
+  "should_not_trigger": [
+    "Design a SQLite schema for a todo app.",
+    "Migrate my SQLite database to PostgreSQL."
+  ],
+  "tasks": [
+    {
+      "prompt": "Describe how to monitor a running desktop app that stores sessions in SQLite with WAL mode, without risk to the app.",
+      "checklist": [
+        "Copies the db together with WAL/SHM files",
+        "Opens the copy read-only",
+        "Discovers schema before querying",
+        "Avoids dumping sensitive message contents"
+      ]
+    }
+  ]
+}

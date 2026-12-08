@@ -1,0 +1,22 @@
+{
+  "skill": "eol-rewrite-guard",
+  "should_trigger": [
+    "My one-line fix shows every line of App.tsx changed in git diff.",
+    "Before committing on Windows, check that I did not rewrite line endings in any file."
+  ],
+  "should_not_trigger": [
+    "How do I configure Prettier?",
+    "Explain what a newline character is."
+  ],
+  "tasks": [
+    {
+      "prompt": "A PR for a small change shows 3000 changed lines across 4 files on Windows. Diagnose and fix.",
+      "checklist": [
+        "Identifies line-ending rewrite as likely cause",
+        "Compares against base with EOL normalization to find pure rewrites",
+        "Restores or recommits only real changes",
+        "Advises preserving existing newline style and not changing autocrlf globally"
+      ]
+    }
+  ]
+}

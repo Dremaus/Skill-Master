@@ -1,0 +1,22 @@
+{
+  "skill": "ship-stage-gate",
+  "should_trigger": [
+    "Czy wypuścić aplikację po tej sesji, a jeśli tak, to jako demo, betę czy produkcję?",
+    "Should we ship the new feature as a public beta or keep it internal?"
+  ],
+  "should_not_trigger": [
+    "Write release notes.",
+    "Plan a marketing launch event."
+  ],
+  "tasks": [
+    {
+      "prompt": "Decide the release stage for a static legal-information app after adding 40 new letter templates.",
+      "checklist": [
+        "Defines stages and audiences",
+        "Lists gates including content verification and legal disclaimers",
+        "Includes dissent or risk review",
+        "Recommends a stage with conditions for the next"
+      ]
+    }
+  ]
+}

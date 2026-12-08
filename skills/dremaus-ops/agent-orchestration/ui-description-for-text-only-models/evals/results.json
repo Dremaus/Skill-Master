@@ -1,0 +1,75 @@
+{
+  "skill": "ui-description-for-text-only-models",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Write a text-only UX spec of these three screens for another agent.",
+        "picks": [
+          "ui-description-for-text-only-models"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Describe this dashboard screenshot so DeepSeek, which cannot see images, can implement the fix.",
+        "picks": [
+          "ui-description-for-text-only-models"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "What are UX design principles?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Generate a logo for my app.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Write a text description of a mobile dashboard screen with a problem: tiles overflow on small screens.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "States viewport/device",
+            "pass": true,
+            "note": "States 360x640 and 390x844 phone viewports plus landscape."
+          },
+          {
+            "item": "Describes regions and components with sizes/order",
+            "pass": true,
+            "note": "Regions listed top to bottom with heights, widths, gaps and font sizes."
+          },
+          {
+            "item": "Quantifies the problem",
+            "pass": true,
+            "note": "Quantifies overflow (28 px at 360, 48 px at 320, scrollWidth 388 vs 360)."
+          },
+          {
+            "item": "Gives testable acceptance criteria",
+            "pass": true,
+            "note": "Testable acceptance criteria with measurable conditions at four widths."
+          }
+        ]
+      }
+    ]
+  }
+}

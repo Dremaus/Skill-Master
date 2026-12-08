@@ -1,0 +1,76 @@
+{
+  "skill": "parallel-agent-coexistence",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Another agent is working in the same repo right now, continue your part in parallel without conflicts.",
+        "picks": [
+          "parallel-agent-coexistence"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Port 8099 is already used by something, probably the other agent. What now?",
+        "picks": [
+          "parallel-agent-coexistence",
+          "local-dev-process-hygiene"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain multithreading in Java.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Plan a team sprint.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Two agents must work on one repo at the same time: you on docs/, the other on src/. Describe your working rules.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses separate branches/worktrees",
+            "pass": true,
+            "note": "Own worktree and branch via git worktree add."
+          },
+          {
+            "item": "Respects file ownership and does not revert foreign commits",
+            "pass": true,
+            "note": "Ownership split docs/ vs src/ and never reverts or deletes foreign commits."
+          },
+          {
+            "item": "Avoids killing processes on busy ports",
+            "pass": true,
+            "note": "Checks port use, picks another port, never kills processes it did not start."
+          },
+          {
+            "item": "Reports collisions to the user",
+            "pass": true,
+            "note": "Reports foreign commits and collisions in the final report/to the user."
+          }
+        ]
+      }
+    ]
+  }
+}

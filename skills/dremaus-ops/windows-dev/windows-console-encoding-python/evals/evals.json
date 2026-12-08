@@ -1,0 +1,22 @@
+{
+  "skill": "windows-console-encoding-python",
+  "should_trigger": [
+    "UnicodeEncodeError charmap codec can't encode character when my Python script prints Polish text on Windows.",
+    "pymupdf is installed but python -I says No module named pymupdf."
+  ],
+  "should_not_trigger": [
+    "How do I learn Python decorators?",
+    "Convert a CSV to Excel in Python."
+  ],
+  "tasks": [
+    {
+      "prompt": "A Python report script on Windows crashes on print with a cp1250 UnicodeEncodeError and loses Polish letters in its output file. Fix it.",
+      "checklist": [
+        "Sets UTF-8 for stdout (PYTHONIOENCODING/PYTHONUTF8/reconfigure)",
+        "Opens output files with explicit UTF-8 encoding",
+        "Mentions utf-8-sig for BOM inputs",
+        "Explains python -I and user site-packages if relevant"
+      ]
+    }
+  ]
+}

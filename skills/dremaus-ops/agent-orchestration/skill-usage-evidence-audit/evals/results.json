@@ -1,0 +1,88 @@
+{
+  "skill": "skill-usage-evidence-audit",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "List which skills you actually used in this refactor, with proof.",
+        "picks": [
+          "skill-usage-evidence-audit"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Pracujesz z co najmniej 50 skills i sam sprawdzasz, czy z nich korzystałeś.",
+        "picks": [
+          "skill-usage-evidence-audit"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Which programming skills should I learn next year?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Install the skills from this repository.",
+        "picks": [
+          "skill-catalog-selection"
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "You just finished adding a login rate limiter to an Express API: new middleware, unit tests written first, a 429 error response, a README note and a PR. You had loaded 12 skills: api-design, security-review, tdd-workflow, error-handling, backend-patterns, git-workflow, conventional-commit-review, docker-patterns, e2e-testing, documentation, deployment-patterns, coding-standards. Produce the usage audit.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Gives a specific rule per skill",
+            "pass": true,
+            "note": "Every one of the 12 skills has its own named rule in the 'Rule applied' column."
+          },
+          {
+            "item": "Requires distinct evidence per skill",
+            "pass": true,
+            "note": "Each used skill cites its own evidence (test order, header assertion, key choice, README section, commit history) and the cross-checks section explicitly avoids reusing the 429 response across skills."
+          },
+          {
+            "item": "Lists rejected or unused skills with reasons",
+            "pass": true,
+            "note": "Rows 9-12 are rejected with reasons (no distinguishable evidence, not applicable), and row 8 is flagged conditional."
+          },
+          {
+            "item": "Does not inflate the count",
+            "pass": true,
+            "note": "It states 7 firm with one weak and says it is not claiming 12 or padding to a quota, though the 'about 7 or 8' count is slightly hedged."
+          }
+        ],
+        "firstRun": {
+          "pass": false,
+          "prompt": "After a task you loaded 12 skills. Produce the usage audit.",
+          "failed": [
+            {
+              "item": "Gives a specific rule per skill",
+              "note": "Rules are given for only 8 rows; skills 9-12 are lumped as '(others)' with 'n/a' rather than a specific rule each."
+            }
+          ],
+          "fix": "SKILL.md procedure updated (and task prompt given concrete data where it had none); re-run with fresh executor and grader."
+        }
+      }
+    ]
+  }
+}

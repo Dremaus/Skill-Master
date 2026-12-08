@@ -1,0 +1,22 @@
+{
+  "skill": "powershell-docker-bash-quoting",
+  "should_trigger": [
+    "docker run alpine bash -c \"for f in $(ls) ...\" from PowerShell loses my variables.",
+    "Running a multi-line bash check inside a container from PowerShell gives garbled output."
+  ],
+  "should_not_trigger": [
+    "Write a Dockerfile for Python.",
+    "What is Docker Compose?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Run a 10-line bash verification inside a container from PowerShell reliably and keep the output.",
+      "checklist": [
+        "Writes the bash to a file with LF endings",
+        "Mounts and runs the file instead of bash -c with nested quotes",
+        "Redirects output to a file and reads it",
+        "Avoids PowerShell $ expansion issues"
+      ]
+    }
+  ]
+}

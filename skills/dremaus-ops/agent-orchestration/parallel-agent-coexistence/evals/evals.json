@@ -1,0 +1,22 @@
+{
+  "skill": "parallel-agent-coexistence",
+  "should_trigger": [
+    "Another agent is working in the same repo right now, continue your part in parallel without conflicts.",
+    "Port 8099 is already used by something, probably the other agent. What now?"
+  ],
+  "should_not_trigger": [
+    "Explain multithreading in Java.",
+    "Plan a team sprint."
+  ],
+  "tasks": [
+    {
+      "prompt": "Two agents must work on one repo at the same time: you on docs/, the other on src/. Describe your working rules.",
+      "checklist": [
+        "Uses separate branches/worktrees",
+        "Respects file ownership and does not revert foreign commits",
+        "Avoids killing processes on busy ports",
+        "Reports collisions to the user"
+      ]
+    }
+  ]
+}

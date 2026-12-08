@@ -1,0 +1,22 @@
+{
+  "skill": "skill-usage-evidence-audit",
+  "should_trigger": [
+    "Pracujesz z co najmniej 50 skills i sam sprawdzasz, czy z nich korzystałeś.",
+    "List which skills you actually used in this refactor, with proof."
+  ],
+  "should_not_trigger": [
+    "Which programming skills should I learn next year?",
+    "Install the skills from this repository."
+  ],
+  "tasks": [
+    {
+      "prompt": "You just finished adding a login rate limiter to an Express API: new middleware, unit tests written first, a 429 error response, a README note and a PR. You had loaded 12 skills: api-design, security-review, tdd-workflow, error-handling, backend-patterns, git-workflow, conventional-commit-review, docker-patterns, e2e-testing, documentation, deployment-patterns, coding-standards. Produce the usage audit.",
+      "checklist": [
+        "Gives a specific rule per skill",
+        "Requires distinct evidence per skill",
+        "Lists rejected or unused skills with reasons",
+        "Does not inflate the count"
+      ]
+    }
+  ]
+}

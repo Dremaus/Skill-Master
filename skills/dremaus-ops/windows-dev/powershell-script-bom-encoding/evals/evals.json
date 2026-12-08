@@ -1,0 +1,22 @@
+{
+  "skill": "powershell-script-bom-encoding",
+  "should_trigger": [
+    "My PowerShell script with Polish text shows garbage characters in Windows PowerShell 5.1.",
+    "Check all .ps1 files in the repo for missing UTF-8 BOM."
+  ],
+  "should_not_trigger": [
+    "Write a PowerShell script to list processes.",
+    "Explain the difference between bash and zsh."
+  ],
+  "tasks": [
+    {
+      "prompt": "A generated .ps1 with Polish messages breaks in powershell.exe but works in pwsh 7. Explain and fix.",
+      "checklist": [
+        "Explains that PS 5.1 reads BOM-less files as ANSI",
+        "Adds a UTF-8 BOM or uses Set-Content -Encoding utf8",
+        "Checks other .ps1 files",
+        "Tests with powershell.exe"
+      ]
+    }
+  ]
+}

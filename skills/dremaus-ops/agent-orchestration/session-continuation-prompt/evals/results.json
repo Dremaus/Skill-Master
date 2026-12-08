@@ -1,0 +1,80 @@
+{
+  "skill": "session-continuation-prompt",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Daj mi prompt dla innej sesji Claude, żeby mogła kontynuować tę pracę.",
+        "picks": [
+          "session-continuation-prompt"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Context is almost full, write a handover prompt so a new session can continue the migration.",
+        "picks": [
+          "session-continuation-prompt"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a cover letter for a job application.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Translate this text to German.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Write a continuation prompt for a new agent session that will finish a half-done feature on a branch.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "States repository, branch and last commit",
+            "pass": true,
+            "note": "Gives repo, branch and last commit SHA."
+          },
+          {
+            "item": "Separates verified done, unverified and open items",
+            "pass": true,
+            "note": "Separate sections for done and verified, done unverified, and open items."
+          },
+          {
+            "item": "Lists rules and files not to touch",
+            "pass": true,
+            "note": "Lists rules and directories not to touch."
+          },
+          {
+            "item": "Defines first actions and the expected report",
+            "pass": true,
+            "note": "Defines first three actions and a report format."
+          },
+          {
+            "item": "Contains no secrets",
+            "pass": true,
+            "note": "No secrets; says never print .env.local."
+          }
+        ]
+      }
+    ]
+  }
+}

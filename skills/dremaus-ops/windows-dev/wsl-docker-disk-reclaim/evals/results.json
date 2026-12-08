@@ -1,0 +1,75 @@
+{
+  "skill": "wsl-docker-disk-reclaim",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Docker builds fail with no space left on device on Windows.",
+        "picks": [
+          "wsl-docker-disk-reclaim"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Disk C is full and the Docker vhdx is 60 GB, how do I get space back?",
+        "picks": [
+          "wsl-docker-disk-reclaim"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "How do I extend a partition in Linux?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Buy a bigger SSD recommendation.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Docker Desktop filled C: on a Windows laptop. Give a safe plan to reclaim space.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Measures usage first",
+            "pass": true,
+            "note": "Measures with docker system df, vhdx size and Get-PSDrive first."
+          },
+          {
+            "item": "Prunes build cache/images and asks before removing volumes",
+            "pass": true,
+            "note": "Prunes build cache and dangling images and asks before removing volumes."
+          },
+          {
+            "item": "Shrinks the WSL virtual disk with Docker/WSL stopped",
+            "pass": true,
+            "note": "wsl --shutdown then Optimize-VHD/diskpart compact with Docker stopped."
+          },
+          {
+            "item": "Verifies free space and Docker functionality",
+            "pass": true,
+            "note": "Re-checks free space and runs docker hello-world."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "skill": "external-model-test-prompt",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Daj mi prompt dla deepseeka, żeby przetestował twoje rozwiązanie i odpowiedział.",
+        "picks": [
+          "external-model-test-prompt"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Write instructions for another agent to run the game with my patch and report back.",
+        "picks": [
+          "external-model-test-prompt"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Generate a test plan for a manual QA team for a website.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Write a unit test for this function.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Write a prompt for another agent to test a patch that adds an environment toggle and should stop a crash after 300 seconds of runtime.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Specifies how to get and run the change",
+            "pass": true,
+            "note": "Gives git fetch/checkout and exact run steps with toggle on/off."
+          },
+          {
+            "item": "Defines pass/fail/inconclusive criteria",
+            "pass": true,
+            "note": "Defines REPRODUCED, FIXED and INCONCLUSIVE criteria."
+          },
+          {
+            "item": "Requires confirming the toggle was active via logs",
+            "pass": true,
+            "note": "Requires a log line proving the toggle was active, else inconclusive."
+          },
+          {
+            "item": "Provides a report format with raw evidence",
+            "pass": true,
+            "note": "Report format requires exact commands, table, raw log excerpts and exit codes."
+          }
+        ]
+      }
+    ]
+  }
+}

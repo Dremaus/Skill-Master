@@ -1,0 +1,75 @@
+{
+  "skill": "agent-claim-audit",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Before you tell me it is finished, check that everything you claimed is actually implemented and tested.",
+        "picks": [
+          "agent-claim-audit"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Verify that the docs this agent wrote match the code and tests.",
+        "picks": [
+          "agent-claim-audit"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write marketing claims for my product page.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "What is a unit test?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "You wrote docs claiming 3 security mechanisms and 38 tests. Describe how you audit these claims before reporting.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Maps each claim to concrete evidence",
+            "pass": true,
+            "note": "Claim-to-evidence table maps each mechanism and the test count to file/function or runner output."
+          },
+          {
+            "item": "Re-runs tests to confirm counts",
+            "pass": true,
+            "note": "Explicitly runs the suite on HEAD and cross-checks the count."
+          },
+          {
+            "item": "Marks unsupported claims as plan or removes them",
+            "pass": true,
+            "note": "Unsupported claims are rewritten as '(plan)' or 'not verified'."
+          },
+          {
+            "item": "Removes references to nonexistent tests",
+            "pass": true,
+            "note": "States that test references that do not exist are removed."
+          }
+        ]
+      }
+    ]
+  }
+}

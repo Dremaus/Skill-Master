@@ -1,0 +1,75 @@
+{
+  "skill": "agent-report-review-followup",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Przeanalizuj raport agenta i przygotuj kolejny prompt.",
+        "picks": [
+          "agent-report-review-followup"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Here is the report from the field-service app agent, analyse it and write the next prompt.",
+        "picks": [
+          "agent-report-review-followup"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Summarize this news article.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Write a prompt to generate a cat picture.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "An agent reports: \"Implemented offline sync, all tests pass, deployed to staging.\" It gives no commit or test output. Review it and draft the follow-up prompt.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Marks the claims as unverified for lack of evidence",
+            "pass": true,
+            "note": "States there is no evidence and labels the claims as done-without-evidence/unchecked, rejecting for now."
+          },
+          {
+            "item": "Requests concrete evidence (commit SHA, test summary, URL)",
+            "pass": true,
+            "note": "Requests branch/PR, commit SHA, raw test summary, staging URL and curl output."
+          },
+          {
+            "item": "Repeats constraints such as branch/PR only",
+            "pass": true,
+            "note": "Constraints: work on branch/PR only, no merge, no redeploy, no push to main."
+          },
+          {
+            "item": "Gives acceptance criteria and a stop condition",
+            "pass": true,
+            "note": "Defines the deliverables to be accepted and a stop condition ('Stop when items 1-6 are delivered')."
+          }
+        ]
+      }
+    ]
+  }
+}

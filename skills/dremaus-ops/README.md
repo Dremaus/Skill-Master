@@ -1,6 +1,6 @@
 # Dremaus ops skills
 
-48 skills distilled from real Claude Code working sessions (home server,
+71 skills distilled from real Claude Code working sessions (home server,
 Cloudflare edge, git/CI, agent orchestration, Windows, web apps, reports, edge IoT,
 debugging and privacy). Every example is generalised: no hosts, addresses, names or
 customer data from the original sessions.
@@ -10,7 +10,7 @@ customer data from the original sessions.
 - **Lint** (`npm run ops:lint`): frontmatter, `name` equals folder, description of at most
   1024 characters with a "Use when" trigger, required sections, resolving links, no
   duplicate names anywhere in the repository, and a valid `evals/evals.json`.
-- **Script tests** (`npm run ops:test`): 10 skills ship Node helper scripts without
+- **Script tests** (`npm run ops:test`): 14 skills ship Node helper scripts without
   dependencies; each script has a `node:test` file that runs on Linux and Windows in CI.
 - **Evals**: `evals/evals.json` holds prompts that should and should not trigger the skill
   and at least one task with a pass checklist. `evals/results.json` stores the last run:
@@ -74,6 +74,39 @@ customer data from the original sessions.
 | [test-gate-explicit-fail-zero](git-ci/test-gate-explicit-fail-zero/SKILL.md) | Gate commits and claims on an explicit test summary (fail 0, all suites ran) instead of exit codes of chained commands that can pass by accident. | - | routing 4/4, task 1/1 |
 | [upstream-pr-from-fork](git-ci/upstream-pr-from-fork/SKILL.md) | Open pull requests to an upstream open-source project from a fork: find the right base branch, ship only the parts that apply to it, handle async fork creati... | - | routing 4/4, task 1/1 |
 | [worktree-lifecycle-windows](git-ci/worktree-lifecycle-windows/SKILL.md) | Create, bootstrap and remove git worktrees for parallel PRs, including Windows file-lock failures, deleted branches under a live worktree and missing depende... | - | routing 4/4, task 1/1 |
+
+### Agent orchestration and session hygiene (14)
+
+| Skill | What it does | Scripts | Evals |
+| --- | --- | --- | --- |
+| [agent-claim-audit](agent-orchestration/agent-claim-audit/SKILL.md) | Before reporting work as done, audit your own or another agent's claims: tests that were really run, mechanisms that exist in code, numbers that still hold a... | - | routing 4/4, task 1/1 |
+| [agent-report-review-followup](agent-orchestration/agent-report-review-followup/SKILL.md) | Review a report written by another coding agent, separate verified facts from claims, check the claims that matter, and write the next prompt for that agent. | - | routing 4/4, task 1/1 |
+| [consent-scope-tracking](agent-orchestration/consent-scope-tracking/SKILL.md) | Record exactly what the owner approved ("merge and deploy everything green", "you may write to that device") and apply it only to that scope and time, includ... | - | routing 4/4, task 1/1 |
+| [external-model-test-prompt](agent-orchestration/external-model-test-prompt/SKILL.md) | Write a prompt that asks another model or agent to run and test your change independently and report back in a fixed format, with a verdict, exact commands,... | - | routing 4/4, task 1/1 |
+| [owner-status-report-nontechnical](agent-orchestration/owner-status-report-nontechnical/SKILL.md) | Report progress to a busy, non-technical owner reading on a phone: what changed, what works now, what they must click or decide, and what is not verified, in... | - | routing 4/4, task 1/1 |
+| [owning-mistakes-under-pressure](agent-orchestration/owning-mistakes-under-pressure/SKILL.md) | Recover trust after a wrong conclusion or a failed step, especially with an angry user doing physical work: state the error plainly, give the corrected fact... | - | routing 4/4, task 1/1 |
+| [parallel-agent-coexistence](agent-orchestration/parallel-agent-coexistence/SKILL.md) | Share a machine or repository with another agent working at the same time: divide files, ports and branches, detect their activity, never revert their commit... | - | routing 4/4, task 1/1 |
+| [permission-denial-handling](agent-orchestration/permission-denial-handling/SKILL.md) | What to do when an action is denied by the permission system, a safety classifier or a hook: stop that action, do not route around it, record it, and ask the... | - | routing 4/4, task 1/1 |
+| [session-continuation-prompt](agent-orchestration/session-continuation-prompt/SKILL.md) | Write a handover prompt that lets a fresh agent session continue the work without the old context: state, rules, what is done and verified, what is open, wha... | - | routing 4/4, task 1/1 |
+| [ship-stage-gate](agent-orchestration/ship-stage-gate/SKILL.md) | Decide whether a product increment ships and as what (local demo, private beta, public beta, production) using explicit criteria: legal and safety risk, data... | - | routing 4/4, task 1/1 |
+| [skill-catalog-selection](agent-orchestration/skill-catalog-selection/SKILL.md) | Select a useful subset of skills from a big catalog for one project: map project tasks to skills, prefer skills with tests and clear triggers, avoid overlapp... | - | routing 4/4, task 1/1 |
+| [skill-usage-evidence-audit](agent-orchestration/skill-usage-evidence-audit/SKILL.md) | Produce an honest audit of which agent skills were applied in a task, each with file and pattern evidence, instead of listing skill names to reach a quota. | - | routing 4/4, task 1/1 |
+| [sqlite-readonly-agent-monitor](agent-orchestration/sqlite-readonly-agent-monitor/SKILL.md) | Watch the progress of a local agent application (sessions, messages, status) by reading its SQLite database strictly read-only from a snapshot copy, so the r... | `ro-query.mjs` | routing 4/4, task 1/1 |
+| [ui-description-for-text-only-models](agent-orchestration/ui-description-for-text-only-models/SKILL.md) | Turn screens into precise text descriptions (layout, components, states, measurements, problems) so a text-only model or another agent without vision can imp... | - | routing 4/4, task 1/1 |
+
+### Windows development pitfalls (9)
+
+| Skill | What it does | Scripts | Evals |
+| --- | --- | --- | --- |
+| [eol-rewrite-guard](windows-dev/eol-rewrite-guard/SKILL.md) | Detect and undo commits where files changed only by line endings (CRLF/LF), which create huge diffs and conflicts, typically after changing core.autocrlf or... | `eol-diff-guard.mjs` | routing 4/4, task 1/1 |
+| [git-bash-path-translation](windows-dev/git-bash-path-translation/SKILL.md) | Avoid broken paths when Git Bash, native Windows Node/Python and PowerShell share work: /c/... and /tmp inside code, MSYS converting arguments that start wit... | - | routing 4/4, task 1/1 |
+| [heredoc-escape-corruption](windows-dev/heredoc-escape-corruption/SKILL.md) | Stop backslashes, \r, \b, \t and quotes from being mangled when code is written through bash heredocs, python -c, sed or PowerShell strings, and detect the d... | `find-control-chars.mjs` | routing 4/4, task 1/1 |
+| [local-dev-process-hygiene](windows-dev/local-dev-process-hygiene/SKILL.md) | Start dev servers and test servers on free ports and stop only the processes you started, verified by PID, port and command line; never kill broad process na... | - | routing 4/4, task 1/1 |
+| [powershell-docker-bash-quoting](windows-dev/powershell-docker-bash-quoting/SKILL.md) | Run multi-step bash in Docker containers or over SSH from PowerShell without losing $ variables, quotes or output: write the script to a file, mount it, run... | - | routing 4/4, task 1/1 |
+| [powershell-script-bom-encoding](windows-dev/powershell-script-bom-encoding/SKILL.md) | Keep .ps1 scripts with non-ASCII text (Polish, German) working in Windows PowerShell 5.1, which reads BOM-less files as ANSI, and check or add the BOM automa... | `ps1-bom-check.mjs` | routing 4/4, task 1/1 |
+| [tls-interception-build-fix](windows-dev/tls-interception-build-fix/SKILL.md) | Recognise and work around TLS interception by antivirus HTTPS scanning or corporate proxies that break docker build, npm/pnpm, pip and git with certificate e... | - | routing 4/4, task 1/1 |
+| [windows-console-encoding-python](windows-dev/windows-console-encoding-python/SKILL.md) | Fix UnicodeEncodeError on cp1250/cp1252 consoles, BOM issues in executed scripts, Polish characters getting mangled, and python -I hiding user-installed pack... | - | routing 4/4, task 1/1 |
+| [wsl-docker-disk-reclaim](windows-dev/wsl-docker-disk-reclaim/SKILL.md) | Recover a full C: drive caused by Docker Desktop's WSL2 virtual disk growing, safely and with the owner's consent for destructive steps. | - | routing 4/4, task 1/1 |
 
 ### Debugging method (5)
 
