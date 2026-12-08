@@ -1,0 +1,22 @@
+{
+  "skill": "chart-wheel-pinch-zoom",
+  "should_trigger": [
+    "Dodaj w wykresach możliwość powiększania: najeżdżam kursorem i scrollem przybliżam, na telefonie palcami.",
+    "My chart zoom always zooms into the left edge instead of where the mouse is."
+  ],
+  "should_not_trigger": [
+    "Pick a chart library for React.",
+    "Explain logarithmic scales."
+  ],
+  "tasks": [
+    {
+      "prompt": "Explain how to implement wheel zoom around the cursor and pinch zoom on a time-series chart.",
+      "checklist": [
+        "Keeps the data value under the cursor fixed (anchor-based zoom)",
+        "Uses pinch midpoint and distance ratio",
+        "Clamps to limits and offers reset",
+        "Handles pointer capture errors and touch-action scoping"
+      ]
+    }
+  ]
+}

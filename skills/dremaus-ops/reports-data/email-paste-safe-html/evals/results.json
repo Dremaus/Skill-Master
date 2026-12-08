@@ -1,0 +1,75 @@
+{
+  "skill": "email-paste-safe-html",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Po wklejeniu do maila wszystko się rozjeżdża, przygotuj wersję do maila.",
+        "picks": [
+          "email-paste-safe-html"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Make this HTML summary table safe to paste into Outlook.",
+        "picks": [
+          "email-paste-safe-html"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Set up an SMTP server.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Write a newsletter about our product launch.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Convert a web report section with a CSS grid of KPI cards and an SVG chart into an e-mail-safe version.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Replaces grid with tables and inline styles",
+            "pass": true,
+            "note": "Table with inline styles replaces grid."
+          },
+          {
+            "item": "Replaces SVG chart with an image or attachment",
+            "pass": true,
+            "note": "SVG to PNG at 2x or PDF attachment."
+          },
+          {
+            "item": "Removes style/script/external CSS",
+            "pass": true,
+            "note": "No style block, linter flags style/script/link."
+          },
+          {
+            "item": "Tests in the recipient client",
+            "pass": true,
+            "note": "Test mail in recipient's client."
+          }
+        ]
+      }
+    ]
+  }
+}

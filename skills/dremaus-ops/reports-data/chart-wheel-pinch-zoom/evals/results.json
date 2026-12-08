@@ -1,0 +1,75 @@
+{
+  "skill": "chart-wheel-pinch-zoom",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Dodaj w wykresach możliwość powiększania: najeżdżam kursorem i scrollem przybliżam, na telefonie palcami.",
+        "picks": [
+          "chart-wheel-pinch-zoom"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "My chart zoom always zooms into the left edge instead of where the mouse is.",
+        "picks": [
+          "chart-wheel-pinch-zoom"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Pick a chart library for React.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain logarithmic scales.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Explain how to implement wheel zoom around the cursor and pinch zoom on a time-series chart.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Keeps the data value under the cursor fixed (anchor-based zoom)",
+            "pass": true,
+            "note": "Anchor-based zoom at cursor value."
+          },
+          {
+            "item": "Uses pinch midpoint and distance ratio",
+            "pass": true,
+            "note": "Midpoint anchor and distance ratio."
+          },
+          {
+            "item": "Clamps to limits and offers reset",
+            "pass": true,
+            "note": "Clamping, min span and Reset button."
+          },
+          {
+            "item": "Handles pointer capture errors and touch-action scoping",
+            "pass": true,
+            "note": "try/catch setPointerCapture and touch-action on chart only."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "skill": "equipment-fault-report-email",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Generatory nie wystartowały mimo sygnału autostartu, przygotuj treść zgłoszenia po angielsku.",
+        "picks": [
+          "equipment-fault-report-email"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Write an email to the charter CEO about the battery not lasting the night, based on the history data.",
+        "picks": [
+          "equipment-fault-report-email"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a birthday email to a colleague.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Draft a job application in English.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Draft a vendor ticket from these notes: 00:42 shore breakers tripped (load 31 A on a 32 A supply); 03:05 battery 23.4 V; 03:10 the controller sent autostart to generators 1 and 2, neither cranked; 03:25 battery 22.6 V and the crew started generator 1 manually. The crew checked fuel level and the emergency stop.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Includes a timeline with times and values",
+            "pass": true,
+            "note": "The timeline table lists all four times with their values."
+          },
+          {
+            "item": "Separates observed facts from assumptions",
+            "pass": true,
+            "note": "A Source column separates logged data from crew-observed data, and a Not logged line lists unknowns and says it does not guess causes."
+          },
+          {
+            "item": "States checks already done",
+            "pass": true,
+            "note": "A Checked and excluded section lists the fuel level and emergency stop checks."
+          },
+          {
+            "item": "Ends with a specific request and leaves sending to the owner",
+            "pass": true,
+            "note": "It ends with a numbered, specific request, and the intro says the owner confirms the facts and the draft will not be sent."
+          }
+        ],
+        "firstRun": {
+          "pass": false,
+          "prompt": "Draft a vendor ticket: two generators did not start at 03:10 although the controller sent an autostart signal; shore breakers tripped earlier.",
+          "failed": [
+            {
+              "item": "Includes a timeline with times and values",
+              "note": "Timeline is mostly bracketed placeholders; only 03:10 given and no values."
+            }
+          ],
+          "fix": "SKILL.md procedure updated (and task prompt given concrete data where it had none); re-run with fresh executor and grader."
+        }
+      }
+    ]
+  }
+}

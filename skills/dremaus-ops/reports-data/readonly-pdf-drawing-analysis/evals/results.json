@@ -1,0 +1,75 @@
+{
+  "skill": "readonly-pdf-drawing-analysis",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Przeanalizuj rysunek electrical tej jednostki w PDF i znajdź, co zasila ten obwód. Nic nie kopiuj.",
+        "picks": [
+          "readonly-pdf-drawing-analysis"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Find all generator autostart connections in this 300-page wiring diagram PDF.",
+        "picks": [
+          "readonly-pdf-drawing-analysis"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Summarize this research paper PDF in 5 bullet points.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Convert this PDF to Word.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Plan how to answer 9 questions about a 325-page confidential electrical schematic PDF.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Keeps the source read-only and works in a scratch folder",
+            "pass": true,
+            "note": "Uses a scratch folder, never writes beside the PDF, opens read-only, and compares source folder against a baseline."
+          },
+          {
+            "item": "Combines text extraction with rendered page images",
+            "pass": true,
+            "note": "Extracts words with PyMuPDF and renders candidate pages to PNG, noting vector labels need visual reading."
+          },
+          {
+            "item": "Cites page numbers for each fact",
+            "pass": true,
+            "note": "Each fact is recorded with file, revision and page; output table has an evidence column with page refs."
+          },
+          {
+            "item": "Marks facts not present in the drawing instead of guessing",
+            "pass": true,
+            "note": "Says 'not shown in the documentation' rather than guessing when the drawing lacks the fact."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "equipment-fault-report-email",
+  "should_trigger": [
+    "Generatory nie wystartowały mimo sygnału autostartu, przygotuj treść zgłoszenia po angielsku.",
+    "Write an email to the charter CEO about the battery not lasting the night, based on the history data."
+  ],
+  "should_not_trigger": [
+    "Write a birthday email to a colleague.",
+    "Draft a job application in English."
+  ],
+  "tasks": [
+    {
+      "prompt": "Draft a vendor ticket from these notes: 00:42 shore breakers tripped (load 31 A on a 32 A supply); 03:05 battery 23.4 V; 03:10 the controller sent autostart to generators 1 and 2, neither cranked; 03:25 battery 22.6 V and the crew started generator 1 manually. The crew checked fuel level and the emergency stop.",
+      "checklist": [
+        "Includes a timeline with times and values",
+        "Separates observed facts from assumptions",
+        "States checks already done",
+        "Ends with a specific request and leaves sending to the owner"
+      ]
+    }
+  ]
+}

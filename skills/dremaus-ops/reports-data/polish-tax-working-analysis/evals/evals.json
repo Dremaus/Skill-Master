@@ -1,0 +1,22 @@
+{
+  "skill": "polish-tax-working-analysis",
+  "should_trigger": [
+    "Przeanalizuj ponownie moją sytuację podatkową JDG i popraw wcześniejszą analizę dla księgowej.",
+    "Compare flat tax and lump-sum tax for my one-person business with citations."
+  ],
+  "should_not_trigger": [
+    "File my tax return for me.",
+    "Explain US federal income tax brackets."
+  ],
+  "tasks": [
+    {
+      "prompt": "Outline a working analysis comparing two tax forms for a Polish sole proprietorship, to be checked by an accountant.",
+      "checklist": [
+        "Separates sourced facts from assumptions",
+        "Cites acts/articles for the specific tax year",
+        "Shows calculations in a table",
+        "States uncertainties, questions and that it is not binding advice"
+      ]
+    }
+  ]
+}

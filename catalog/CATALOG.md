@@ -1,8 +1,8 @@
 # Skill Master Catalog
 
-Generated: 2026-12-07T22:43:32.513Z
+Generated: 2026-12-07T22:43:55.514Z
 
-**2204 skills** from **25 active sources**. 485 are vendored in this repository; 1719 are fetched from pinned upstream commits.
+**2218 skills** from **25 active sources**. 499 are vendored in this repository; 1719 are fetched from pinned upstream commits.
 
 Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 
@@ -15,7 +15,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | Everything Claude Code (ECC) | 328 | MIT | vendored | [ecc](https://github.com/affaan-m/ECC) |
 | Anthropic Knowledge Work Plugins | 252 | Apache-2.0 | pinned fetch | [knowledge-work](https://github.com/anthropics/knowledge-work-plugins) |
 | Microsoft Skills | 202 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
-| Dremaus ops skills | 94 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
+| Dremaus ops skills | 108 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
 | Dremaus assistant skills | 54 | MIT | vendored | [dremaus](https://github.com/Dremaus/Skill-Master) |
 | Blender Skills | 28 | MIT | pinned fetch | [blender-skills](https://github.com/el4cteo/blender-skills) |
 | Cloudflare Skills | 24 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
@@ -1941,7 +1941,7 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `microsoft/microsoft-365-agents-toolkit/teams-app-developer/slack-to-teams` | slack-to-teams | Sub-skill of microsoft-365-agents-toolkit. Routed expert system with 100+ micro-expert files for migrating Slack bots to Teams, cross-platform bridgi… | cloud, llm, microsoft, ml |
 | `microsoft/microsoft-365-agents-toolkit/ui-widget-developer` | ui-widget-developer | Build MCP servers for Copilot Chat using the OpenAI Apps SDK or MCP Apps SDK widget rendering support (any language). Use this skill when: - Creating… | devops, llm, mcp, microsoft, react, writing |
 
-## Dremaus ops skills (94)
+## Dremaus ops skills (108)
 
 > Operational skills distilled from real Claude Code sessions: home server and Cloudflare edge, git/CI gates, agent orchestration, Windows dev pitfalls, web apps, reports, edge IoT, debugging and privacy. Each skill ships evals and tested helper scripts.
 
@@ -2019,6 +2019,20 @@ Use `node bin/skills.mjs search <query>` or filter `catalog/skills.json`.
 | `dremaus-ops/home-server/static-site-atomic-deploy` | static-site-atomic-deploy | Deploy a static site directory to a server behind a reverse proxy from an exact git commit, with a backup, an atomic swap, a check and a ready rollba… | ci, dremaus, git, homelab, iot, ops |
 | `dremaus-ops/home-server/ubuntu-autoinstall-iso-debug` | ubuntu-autoinstall-iso-debug | Diagnose and fix a custom Ubuntu Server autoinstall ISO that fails on real hardware: checksum errors, empty offline bundles, missing installer networ… | ci, cloud, dremaus, git, homelab, iot |
 | `dremaus-ops/home-server/user-run-command-handoff` | user-run-command-handoff | Write commands that a non-technical user will type or paste on a machine you cannot reach, so they work the first time and return evidence you can re… | ci, dremaus, git, homelab, iot, ops |
+| `dremaus-ops/reports-data/charge-cycle-stage-analysis` | charge-cycle-stage-analysis | Classify charger stages (bulk, absorption, float, discharge) from voltage and current history, detect charge cycles that never complete or stay in bu… | ci, data, dremaus, git, homelab, iot |
+| `dremaus-ops/reports-data/chart-wheel-pinch-zoom` | chart-wheel-pinch-zoom | Implement zoom on time-series charts that behaves like map apps: mouse wheel zooms around the cursor, pinch zooms around the fingers on phones, drag … | ci, data, dremaus, git, homelab, iot |
+| `dremaus-ops/reports-data/datasheet-fact-verification` | datasheet-fact-verification | Confirm technical facts (battery chemistry, voltage limits, charge parameters, device capabilities) from manufacturer documents instead of inferring … | ci, data, dremaus, git, homelab, iot |
+| `dremaus-ops/reports-data/email-paste-safe-html` | email-paste-safe-html | Format reports and tables so they stay intact when pasted into Gmail or Outlook: inline styles, simple tables, no grid/flex, no external CSS or scrip… | ci, data, dremaus, frontend, git, homelab |
+| `dremaus-ops/reports-data/equipment-fault-report-email` | equipment-fault-report-email | Write a factual fault report or support ticket for an equipment vendor or service partner: what happened with timestamps, evidence, what was already … | ci, data, dremaus, git, homelab, iot |
+| `dremaus-ops/reports-data/fact-confidence-labeling` | fact-confidence-labeling | Label every factual statement in a technical report with its confidence and source: directly from the source (W), inferred (Ś) or no data (N), with t… | ci, data, dremaus, git, homelab, iot |
+| `dremaus-ops/reports-data/html-to-pdf-report` | html-to-pdf-report | Produce a PDF report from HTML (tables, charts, two languages) with stable page breaks, embedded fonts, vector or high-resolution charts and a determ… | ci, data, dremaus, git, homelab, iot |
+| `dremaus-ops/reports-data/pii-scan-before-publish` | pii-scan-before-publish | Scan CSV/JSON/text data for personal data before it goes into a public repository, a demo or a report: e-mails, phone numbers, Polish PESEL and NIP w… | ci, data, dremaus, git, homelab, iot |
+| `dremaus-ops/reports-data/polish-tax-working-analysis` | polish-tax-working-analysis | Prepare a working tax analysis for a Polish sole proprietorship that an accountant will verify: facts from documents, rules with article citations fr… | ci, data, dremaus, git, homelab, iot |
+| `dremaus-ops/reports-data/readonly-pdf-drawing-analysis` | readonly-pdf-drawing-analysis | Analyse large technical drawings or manuals in PDF (hundreds of pages of electrical schematics, wiring diagrams) without modifying or copying the sou… | ci, data, dremaus, git, homelab, iot |
+| `dremaus-ops/reports-data/report-revision-loop` | report-revision-loop | Apply rounds of owner corrections to a technical report consistently: numbered change requests, global replacements of corrected facts, removing whol… | ci, data, dremaus, git, homelab, iot |
+| `dremaus-ops/reports-data/self-hosted-report-link` | self-hosted-report-link | Publish a report (HTML with charts, optional language versions) at a private-but-shareable URL on your own server with TLS, an unguessable path and n… | ci, data, dremaus, git, homelab, iot |
+| `dremaus-ops/reports-data/statute-reference-extraction` | statute-reference-extraction | Extract and normalise references such as "art. 10 ust. 2 pkt 3", "§ 5" and ranges from Polish legal text to build links or a relation graph between d… | ci, data, dremaus, git, homelab, iot |
+| `dremaus-ops/reports-data/telemetry-window-analysis` | telemetry-window-analysis | Analyse device telemetry for a local-time window: convert to UTC with DST, pull only that range, carry states across gaps, distinguish single samples… | ci, data, dremaus, git, homelab, iot |
 | `dremaus-ops/security-privacy/leaked-secret-response` | leaked-secret-response | What to do the moment a token, key or password appears where it should not (chat, screenshot, photo, messaging app, shell history, CI log, commit): r… | ci, dremaus, git, homelab, iot, llm |
 | `dremaus-ops/security-privacy/masked-secret-input` | masked-secret-input | Design steps where a user provides a secret to a script or agent without it entering chat, command lines, history or logs: masked prompts, environmen… | ci, design, dremaus, git, homelab, iot |
 | `dremaus-ops/security-privacy/public-repo-privacy-gate` | public-repo-privacy-gate | Before pushing to a public repository, generalise examples and run an automated privacy gate: secrets, IP addresses outside documentation ranges, per… | ci, data, dremaus, git, homelab, iot |

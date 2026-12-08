@@ -1,0 +1,75 @@
+{
+  "skill": "self-hosted-report-link",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Zrób link do raportu z mojego VPS, który mogę wysłać prezesowi.",
+        "picks": [
+          "self-hosted-report-link"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Host this HTML report on my server so I can share it with a link but not make it public.",
+        "picks": [
+          "self-hosted-report-link"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Share a Google Doc with my team.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Build a public blog.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Publish an HTML report with charts on your own VPS for one external reader.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses an unguessable path",
+            "pass": true,
+            "note": "Uses openssl rand -hex 16 as the path."
+          },
+          {
+            "item": "Disables directory listing and returns 404 at the root",
+            "pass": true,
+            "note": "autoindex off and location = / returns 404, with test for 404 at root."
+          },
+          {
+            "item": "Adds noindex/no-referrer and bundles assets locally",
+            "pass": true,
+            "note": "X-Robots-Tag noindex, Referrer-Policy no-referrer, and assets bundled locally."
+          },
+          {
+            "item": "Tests traversal and parent paths",
+            "pass": true,
+            "note": "Tests /$id/../ with curl --path-as-is and expects 404."
+          }
+        ]
+      }
+    ]
+  }
+}

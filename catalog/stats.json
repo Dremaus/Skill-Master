@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T22:43:32.513Z",
+  "generatedAt": "2026-12-07T22:43:55.514Z",
   "catalogVersion": 1,
-  "totalSkills": 2204,
+  "totalSkills": 2218,
   "totalSources": 25,
   "activeSources": 25,
-  "vendoredSkills": 485,
+  "vendoredSkills": 499,
   "remoteSkills": 1719,
-  "totalBytes": 199593758,
-  "withScripts": 481,
+  "totalBytes": 199693249,
+  "withScripts": 488,
   "withReferences": 858,
   "duplicateSkills": 183,
   "bySource": [
@@ -49,7 +49,7 @@
     {
       "id": "dremaus-ops",
       "name": "Dremaus ops skills",
-      "count": 94,
+      "count": 108,
       "license": "MIT",
       "vendored": true
     },
@@ -209,7 +209,7 @@
     },
     {
       "tag": "data",
-      "count": 380
+      "count": 394
     },
     {
       "tag": "ecc",
@@ -237,11 +237,11 @@
     },
     {
       "tag": "research",
-      "count": 234
+      "count": 238
     },
     {
       "tag": "writing",
-      "count": 216
+      "count": 218
     },
     {
       "tag": "gpu",
@@ -257,11 +257,15 @@
     },
     {
       "tag": "testing",
-      "count": 189
+      "count": 190
     },
     {
       "tag": "security",
       "count": 163
+    },
+    {
+      "tag": "dremaus",
+      "count": 162
     },
     {
       "tag": "sales",
@@ -272,8 +276,8 @@
       "count": 154
     },
     {
-      "tag": "dremaus",
-      "count": 148
+      "tag": "iot",
+      "count": 117
     },
     {
       "tag": "docker",
@@ -288,40 +292,36 @@
       "count": 110
     },
     {
-      "tag": "iot",
-      "count": 103
-    },
-    {
       "tag": "ci",
-      "count": 94
+      "count": 108
     },
     {
       "tag": "git",
-      "count": 94
+      "count": 108
     },
     {
       "tag": "homelab",
-      "count": 94
+      "count": 108
     },
     {
       "tag": "ops",
-      "count": 94
+      "count": 108
     },
     {
       "tag": "privacy",
-      "count": 94
+      "count": 108
     },
     {
       "tag": "reports",
-      "count": 94
+      "count": 108
     },
     {
       "tag": "windows",
-      "count": 94
+      "count": 108
     },
     {
       "tag": "legal",
-      "count": 83
+      "count": 84
     },
     {
       "tag": "mcp",
@@ -337,7 +337,7 @@
     },
     {
       "tag": "mobile",
-      "count": 71
+      "count": 72
     },
     {
       "tag": "browser",
@@ -381,7 +381,7 @@
     },
     {
       "tag": "frontend",
-      "count": 40
+      "count": 41
     },
     {
       "tag": "finance",

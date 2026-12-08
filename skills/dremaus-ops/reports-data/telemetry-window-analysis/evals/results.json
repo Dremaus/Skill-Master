@@ -1,0 +1,75 @@
+{
+  "skill": "telemetry-window-analysis",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Analyse the generator history today from 09:00 to 14:30 Polish time and make charts.",
+        "picks": [
+          "telemetry-window-analysis"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "The timeline shows the charger switching off at 10:55 but nobody touched it; data has gaps.",
+        "picks": [
+          "telemetry-window-analysis"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain time zones to a child.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Forecast next month's energy usage with machine learning.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Prepare the analysis of a 09:00-14:30 local (Europe/Warsaw) window from a UTC time-series store with gaps.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Converts local times to UTC accounting for DST",
+            "pass": true,
+            "note": "Converts Europe/Warsaw to UTC DST-aware, noting the changeover case and not using a fixed offset."
+          },
+          {
+            "item": "Forward-fills states across gaps and marks the gaps",
+            "pass": true,
+            "note": "Forward-fills state signals across gaps and flags them as carried over; lists gaps."
+          },
+          {
+            "item": "States whether values are samples or averages",
+            "pass": true,
+            "note": "Explicitly states whether values are single samples or averages."
+          },
+          {
+            "item": "Separates user-reported actions from data evidence",
+            "pass": true,
+            "note": "Timeline separates data-observed from operator-reported events."
+          }
+        ]
+      }
+    ]
+  }
+}

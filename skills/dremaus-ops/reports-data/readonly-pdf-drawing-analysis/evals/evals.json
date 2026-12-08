@@ -1,0 +1,22 @@
+{
+  "skill": "readonly-pdf-drawing-analysis",
+  "should_trigger": [
+    "Przeanalizuj rysunek electrical tej jednostki w PDF i znajdź, co zasila ten obwód. Nic nie kopiuj.",
+    "Find all generator autostart connections in this 300-page wiring diagram PDF."
+  ],
+  "should_not_trigger": [
+    "Convert this PDF to Word.",
+    "Summarize this research paper PDF in 5 bullet points."
+  ],
+  "tasks": [
+    {
+      "prompt": "Plan how to answer 9 questions about a 325-page confidential electrical schematic PDF.",
+      "checklist": [
+        "Keeps the source read-only and works in a scratch folder",
+        "Combines text extraction with rendered page images",
+        "Cites page numbers for each fact",
+        "Marks facts not present in the drawing instead of guessing"
+      ]
+    }
+  ]
+}

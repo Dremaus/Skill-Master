@@ -1,0 +1,75 @@
+{
+  "skill": "pii-scan-before-publish",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Is there any PESEL or email in these seed files?",
+        "picks": [
+          "pii-scan-before-publish"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Check this CSV of leads for personal data before I put demo data in the public repo.",
+        "picks": [
+          "pii-scan-before-publish"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain what PII means.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Write a GDPR privacy policy.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Before open-sourcing a repo, check its seed JSON files for personal data and make them safe.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Scans for e-mails, phones and national IDs with validation",
+            "pass": true,
+            "note": "Scans email, phone, PESEL, NIP, IBAN with checksum validation."
+          },
+          {
+            "item": "Reports locations and counts without printing values",
+            "pass": true,
+            "note": "Reports file, field and counts, not values."
+          },
+          {
+            "item": "Replaces findings with synthetic data",
+            "pass": true,
+            "note": "Replaces with synthetic values."
+          },
+          {
+            "item": "Re-scans after replacement",
+            "pass": true,
+            "note": "Re-scans after replacement."
+          }
+        ]
+      }
+    ]
+  }
+}

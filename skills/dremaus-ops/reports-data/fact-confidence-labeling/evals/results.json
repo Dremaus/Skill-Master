@@ -1,0 +1,75 @@
+{
+  "skill": "fact-confidence-labeling",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Mark which statements in this analysis are measured and which are assumptions.",
+        "picks": [
+          "fact-confidence-labeling"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Każdy fakt podaj z numerem strony PDF i pewnością W/Ś/N, nie zgaduj.",
+        "picks": [
+          "fact-confidence-labeling"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a confident sales pitch.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain Bayesian probability.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Rewrite three report bullets (\"Generator is 19 kW\", \"Autostart probably uses relay K2\", \"Charger limit unknown\") with confidence labels.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses a defined scale such as W/Ś/N",
+            "pass": true,
+            "note": "Defines W/Ś/N."
+          },
+          {
+            "item": "Attaches a source reference to the direct fact",
+            "pass": true,
+            "note": "[W, p.<page>] source reference on the 19 kW fact."
+          },
+          {
+            "item": "Gives reasoning for the inference",
+            "pass": true,
+            "note": "Ś tag with reasoning for relay K2."
+          },
+          {
+            "item": "Marks the unknown as N and lists it as an open question",
+            "pass": true,
+            "note": "Charger limit marked N and moved to open questions."
+          }
+        ]
+      }
+    ]
+  }
+}

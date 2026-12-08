@@ -1,6 +1,6 @@
 # Dremaus ops skills
 
-94 skills distilled from real Claude Code working sessions (home server,
+108 skills distilled from real Claude Code working sessions (home server,
 Cloudflare edge, git/CI, agent orchestration, Windows, web apps, reports, edge IoT,
 debugging and privacy). Every example is generalised: no hosts, addresses, names or
 customer data from the original sessions.
@@ -10,7 +10,7 @@ customer data from the original sessions.
 - **Lint** (`npm run ops:lint`): frontmatter, `name` equals folder, description of at most
   1024 characters with a "Use when" trigger, required sections, resolving links, no
   duplicate names anywhere in the repository, and a valid `evals/evals.json`.
-- **Script tests** (`npm run ops:test`): 26 skills ship Node helper scripts without
+- **Script tests** (`npm run ops:test`): 33 skills ship Node helper scripts without
   dependencies; each script has a `node:test` file that runs on Linux and Windows in CI.
 - **Evals**: `evals/evals.json` holds prompts that should and should not trigger the skill
   and at least one task with a pass checklist. `evals/results.json` stores the last run:
@@ -121,6 +121,25 @@ customer data from the original sessions.
 | [service-worker-proxied-path-denylist](web-apps/service-worker-proxied-path-denylist/SKILL.md) | Prevent a PWA service worker navigation fallback from hijacking paths that belong to other backends on the same origin (remote panels, admin UIs, API docs),... | - | routing 4/4, task 1/1 |
 | [ssrf-ip-guard](web-apps/ssrf-ip-guard/SKILL.md) | Block server-side requests to private, loopback, link-local and metadata addresses after DNS resolution, including IPv4-mapped IPv6 addresses, redirects and... | `ip-guard.mjs` | routing 4/4, task 1/1 |
 | [website-verify-script](web-apps/website-verify-script/SKILL.md) | Write a small, deterministic verification script for a site: status codes, redirects, required text, absent text, headers and sitemap counts, with retries fo... | `verify-site.mjs` | routing 4/4, task 1/1 |
+
+### Reports, documents and data analysis (14)
+
+| Skill | What it does | Scripts | Evals |
+| --- | --- | --- | --- |
+| [charge-cycle-stage-analysis](reports-data/charge-cycle-stage-analysis/SKILL.md) | Classify charger stages (bulk, absorption, float, discharge) from voltage and current history, detect charge cycles that never complete or stay in bulk too l... | `charge-stages.mjs` | routing 4/4, task 1/1 |
+| [chart-wheel-pinch-zoom](reports-data/chart-wheel-pinch-zoom/SKILL.md) | Implement zoom on time-series charts that behaves like map apps: mouse wheel zooms around the cursor, pinch zooms around the fingers on phones, drag pans, wi... | `zoom-math.mjs` | routing 4/4, task 1/1 |
+| [datasheet-fact-verification](reports-data/datasheet-fact-verification/SKILL.md) | Confirm technical facts (battery chemistry, voltage limits, charge parameters, device capabilities) from manufacturer documents instead of inferring them fro... | - | routing 4/4, task 1/1 |
+| [email-paste-safe-html](reports-data/email-paste-safe-html/SKILL.md) | Format reports and tables so they stay intact when pasted into Gmail or Outlook: inline styles, simple tables, no grid/flex, no external CSS or scripts, smal... | `email-html-lint.mjs` | routing 4/4, task 1/1 |
+| [equipment-fault-report-email](reports-data/equipment-fault-report-email/SKILL.md) | Write a factual fault report or support ticket for an equipment vendor or service partner: what happened with timestamps, evidence, what was already ruled ou... | - | routing 4/4, task 1/1 |
+| [fact-confidence-labeling](reports-data/fact-confidence-labeling/SKILL.md) | Label every factual statement in a technical report with its confidence and source: directly from the source (W), inferred (Ś) or no data (N), with the page... | `check-confidence-tags.mjs` | routing 4/4, task 1/1 |
+| [html-to-pdf-report](reports-data/html-to-pdf-report/SKILL.md) | Produce a PDF report from HTML (tables, charts, two languages) with stable page breaks, embedded fonts, vector or high-resolution charts and a deterministic... | - | routing 4/4, task 1/1 |
+| [pii-scan-before-publish](reports-data/pii-scan-before-publish/SKILL.md) | Scan CSV/JSON/text data for personal data before it goes into a public repository, a demo or a report: e-mails, phone numbers, Polish PESEL and NIP with chec... | `pii-scan.mjs` | routing 4/4, task 1/1 |
+| [polish-tax-working-analysis](reports-data/polish-tax-working-analysis/SKILL.md) | Prepare a working tax analysis for a Polish sole proprietorship that an accountant will verify: facts from documents, rules with article citations from curre... | - | routing 4/4, task 1/1 |
+| [readonly-pdf-drawing-analysis](reports-data/readonly-pdf-drawing-analysis/SKILL.md) | Analyse large technical drawings or manuals in PDF (hundreds of pages of electrical schematics, wiring diagrams) without modifying or copying the source, com... | - | routing 4/4, task 1/1 |
+| [report-revision-loop](reports-data/report-revision-loop/SKILL.md) | Apply rounds of owner corrections to a technical report consistently: numbered change requests, global replacements of corrected facts, removing whole topics... | - | routing 4/4, task 1/1 |
+| [self-hosted-report-link](reports-data/self-hosted-report-link/SKILL.md) | Publish a report (HTML with charts, optional language versions) at a private-but-shareable URL on your own server with TLS, an unguessable path and no direct... | - | routing 4/4, task 1/1 |
+| [statute-reference-extraction](reports-data/statute-reference-extraction/SKILL.md) | Extract and normalise references such as "art. 10 ust. 2 pkt 3", "§ 5" and ranges from Polish legal text to build links or a relation graph between documents... | `extract-refs.mjs` | routing 4/4, task 1/1 |
+| [telemetry-window-analysis](reports-data/telemetry-window-analysis/SKILL.md) | Analyse device telemetry for a local-time window: convert to UTC with DST, pull only that range, carry states across gaps, distinguish single samples from av... | `time-window.mjs` | routing 4/4, task 1/1 |
 
 ### Edge devices and IoT telemetry (14)
 

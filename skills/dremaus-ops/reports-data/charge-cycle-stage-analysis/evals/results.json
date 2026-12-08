@@ -1,0 +1,75 @@
+{
+  "skill": "charge-cycle-stage-analysis",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Detect from battery history whether charge cycles ever reach float.",
+        "picks": [
+          "charge-cycle-stage-analysis"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "W diagnostyce nie widzę bulk absorption float, ładowarki są w bulk od środy.",
+        "picks": [
+          "charge-cycle-stage-analysis"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain how a buck converter works.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Calculate solar panel size for my house.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Given 3 days of battery voltage/current samples, describe how to determine if the chargers ever left bulk.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses chemistry-specific absorption/float thresholds",
+            "pass": true,
+            "note": "Absorption/float set points from chemistry and datasheet, thresholds not global."
+          },
+          {
+            "item": "Classifies stages from voltage and current behaviour",
+            "pass": true,
+            "note": "Labels discharge/bulk/absorption/float from voltage and current."
+          },
+          {
+            "item": "Reports durations and flags long bulk",
+            "pass": true,
+            "note": "Durations per day and flags long bulk."
+          },
+          {
+            "item": "Checks other sources (solar/shore) before concluding",
+            "pass": true,
+            "note": "Correlates with shore, generator, solar before concluding."
+          }
+        ]
+      }
+    ]
+  }
+}

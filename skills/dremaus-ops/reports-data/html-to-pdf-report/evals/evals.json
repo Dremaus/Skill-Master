@@ -1,0 +1,22 @@
+{
+  "skill": "html-to-pdf-report",
+  "should_trigger": [
+    "Dodaj raport w postaci pliku PDF z dokładnymi wykresami cykli ładowarek i generatorów.",
+    "My HTML report exported to PDF cuts charts across pages and looks blurry."
+  ],
+  "should_not_trigger": [
+    "Merge two PDFs into one.",
+    "Extract tables from a PDF."
+  ],
+  "tasks": [
+    {
+      "prompt": "Produce a printable PDF version of an HTML report with 6 charts and long tables.",
+      "checklist": [
+        "Uses print CSS with A4 page setup and break-inside avoid",
+        "Renders charts as vector or high resolution with fixed width",
+        "Embeds fonts and adds page numbers",
+        "Checks page breaks in the output"
+      ]
+    }
+  ]
+}

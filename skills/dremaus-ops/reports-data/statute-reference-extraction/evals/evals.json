@@ -1,0 +1,22 @@
+{
+  "skill": "statute-reference-extraction",
+  "should_trigger": [
+    "Zbuduj graf powiązań między artykułami ustaw, wzorami i poradnikami na podstawie odwołań w tekście.",
+    "Check that every \"art. X ust. Y\" cited in our templates exists in the corpus."
+  ],
+  "should_not_trigger": [
+    "Explain Polish constitutional law.",
+    "Translate this act into English."
+  ],
+  "tasks": [
+    {
+      "prompt": "Describe how to extract and validate article references from Polish templates that cite statutes.",
+      "checklist": [
+        "Parses art./ust./pkt./§ with ranges deterministically",
+        "Resolves which act is referenced",
+        "Validates against the corpus and lists unresolved",
+        "Measures precision/recall on a sample"
+      ]
+    }
+  ]
+}

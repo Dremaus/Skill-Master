@@ -1,0 +1,22 @@
+{
+  "skill": "telemetry-window-analysis",
+  "should_trigger": [
+    "Analyse the generator history today from 09:00 to 14:30 Polish time and make charts.",
+    "The timeline shows the charger switching off at 10:55 but nobody touched it; data has gaps."
+  ],
+  "should_not_trigger": [
+    "Forecast next month's energy usage with machine learning.",
+    "Explain time zones to a child."
+  ],
+  "tasks": [
+    {
+      "prompt": "Prepare the analysis of a 09:00-14:30 local (Europe/Warsaw) window from a UTC time-series store with gaps.",
+      "checklist": [
+        "Converts local times to UTC accounting for DST",
+        "Forward-fills states across gaps and marks the gaps",
+        "States whether values are samples or averages",
+        "Separates user-reported actions from data evidence"
+      ]
+    }
+  ]
+}

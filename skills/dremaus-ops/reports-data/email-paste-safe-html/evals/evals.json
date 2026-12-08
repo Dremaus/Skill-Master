@@ -1,0 +1,22 @@
+{
+  "skill": "email-paste-safe-html",
+  "should_trigger": [
+    "Po wklejeniu do maila wszystko się rozjeżdża, przygotuj wersję do maila.",
+    "Make this HTML summary table safe to paste into Outlook."
+  ],
+  "should_not_trigger": [
+    "Set up an SMTP server.",
+    "Write a newsletter about our product launch."
+  ],
+  "tasks": [
+    {
+      "prompt": "Convert a web report section with a CSS grid of KPI cards and an SVG chart into an e-mail-safe version.",
+      "checklist": [
+        "Replaces grid with tables and inline styles",
+        "Replaces SVG chart with an image or attachment",
+        "Removes style/script/external CSS",
+        "Tests in the recipient client"
+      ]
+    }
+  ]
+}

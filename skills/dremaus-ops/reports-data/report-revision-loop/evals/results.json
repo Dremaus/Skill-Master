@@ -1,0 +1,77 @@
+{
+  "skill": "report-revision-loop",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Popraw raport: 1. usuń informacje o braku próbek 2. generator STBD włączono ręcznie 3. zmień nazwę jachtu w całym raporcie.",
+        "picks": [
+          "report-revision-loop"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Apply these 7 corrections everywhere in the report including the charts and the Polish version.",
+        "picks": [
+          "report-revision-loop"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a new report from scratch about solar panels.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Proofread this email for typos.",
+        "picks": [
+          "write-better"
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "The owner says: heaters were 2x2.0 kW and 2x2.4 kW (not 4x2 kW); remove all references to monitoring system; rename the vessel. Apply to a report with summary, tables and charts in two languages.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Updates the corrected values in all places including charts and both languages",
+            "pass": true,
+            "note": "Searches text, tables, chart titles/data/sources, alt text and both languages, and regenerates charts from corrected data."
+          },
+          {
+            "item": "Recomputes or removes conclusions based on the old value",
+            "pass": true,
+            "note": "Recomputes derived values (8.8 kW total) and rewrites conclusions that rested on 4x2 kW."
+          },
+          {
+            "item": "Removes the topic everywhere and keeps it removed",
+            "pass": true,
+            "note": "Deletes the monitoring topic everywhere, regenerates from current source so it cannot return, re-reads rules each round, and greps for zero hits."
+          },
+          {
+            "item": "Provides a changelog per correction",
+            "pass": true,
+            "note": "Provides a per-rule changelog table for the owner."
+          }
+        ]
+      }
+    ]
+  }
+}
