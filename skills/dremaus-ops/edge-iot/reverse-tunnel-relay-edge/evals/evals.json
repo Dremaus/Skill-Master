@@ -1,0 +1,22 @@
+{
+  "skill": "reverse-tunnel-relay-edge",
+  "should_trigger": [
+    "Make the boats reachable from the VPS without Tailscale and without the laptop on.",
+    "The tunnel loop on the device exits immediately after I restart it, the lock seems held."
+  ],
+  "should_not_trigger": [
+    "Set up WireGuard between two offices.",
+    "Explain SSH key types."
+  ],
+  "tasks": [
+    {
+      "prompt": "Design reverse tunnels from 8 field devices behind NAT to one relay VPS with least privilege.",
+      "checklist": [
+        "Uses one key per device with restrict and permitlisten for its ports only",
+        "Pins the relay host key",
+        "Supervises the tunnel with keepalives and a single-instance lock",
+        "Avoids lock FD inheritance or other restart traps"
+      ]
+    }
+  ]
+}

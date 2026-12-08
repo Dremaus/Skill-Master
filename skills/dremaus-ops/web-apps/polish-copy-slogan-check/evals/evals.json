@@ -1,0 +1,22 @@
+{
+  "skill": "polish-copy-slogan-check",
+  "should_trigger": [
+    "Ta strona brzmi jak wygenerowana przez AI, popraw teksty i usuń slogany.",
+    "Review my Polish landing page copy for repeated claims and slogan-like sentences."
+  ],
+  "should_not_trigger": [
+    "Translate my English landing page into Polish.",
+    "Write a slogan for my bakery."
+  ],
+  "tasks": [
+    {
+      "prompt": "Review a Polish product page that contains \"To nie jest kolejny CRM, to narzędzie dla serwisantów\" and repeats the offline feature in three sections.",
+      "checklist": [
+        "Flags the contrast slogan and rewrites it as a concrete statement",
+        "Deduplicates the repeated fact",
+        "Checks consistency between sections",
+        "Keeps honest product limits"
+      ]
+    }
+  ]
+}

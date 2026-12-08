@@ -1,0 +1,75 @@
+{
+  "skill": "busybox-command-compat",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Write a script to restart the tunnel on an embedded device that only has BusyBox sh.",
+        "picks": [
+          "busybox-command-compat"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "head -1 gives invalid option on the controller shell.",
+        "picks": [
+          "busybox-command-compat"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a bash script with associative arrays for Ubuntu.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain Linux kernel modules.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Convert this Ubuntu snippet for a BusyBox device: `head -1 log; pkill -f \"ssh -N -R\"; [[ -e /dev/tcp/host/22 ]]`.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses head -n 1",
+            "pass": true,
+            "note": "Uses head -n 1."
+          },
+          {
+            "item": "Avoids pkill option parsing issue with a bracket pattern or PID lookup",
+            "pass": true,
+            "note": "Uses bracket pattern and ps|grep PID lookup avoiding option parsing."
+          },
+          {
+            "item": "Replaces /dev/tcp with nc -z",
+            "pass": true,
+            "note": "Replaces /dev/tcp with nc -z -w2."
+          },
+          {
+            "item": "Writes POSIX sh without bash-only syntax",
+            "pass": true,
+            "note": "Provides #!/bin/sh with [ ] and no bash-only syntax."
+          }
+        ]
+      }
+    ]
+  }
+}

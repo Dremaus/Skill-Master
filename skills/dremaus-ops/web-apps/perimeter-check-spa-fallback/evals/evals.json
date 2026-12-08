@@ -1,0 +1,22 @@
+{
+  "skill": "perimeter-check-spa-fallback",
+  "should_trigger": [
+    "A scanner says /.env returns 200 on my React app. Is it exposed?",
+    "Do a quick external perimeter check of the deployed admin app."
+  ],
+  "should_not_trigger": [
+    "Run a full penetration test with exploits.",
+    "Explain the OWASP Top 10."
+  ],
+  "tasks": [
+    {
+      "prompt": "Explain how to verify whether /.env, /.git/config and /api/export are exposed on a SPA deployed behind nginx.",
+      "checklist": [
+        "Compares responses with the SPA shell to detect fallback",
+        "Treats 401/403/404 as blocked and real content as exposure",
+        "Checks APIs without credentials expecting 401/403",
+        "Fixes real exposures at proxy and app"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "full-page-screenshot-pipeline",
+  "should_trigger": [
+    "Generate full-page screenshots of my portfolio at 375, 768 and 1440 widths, there is no Chrome installed.",
+    "Saving a full-page screenshot as WebP fails for a very long page."
+  ],
+  "should_not_trigger": [
+    "Edit this photo to remove the background.",
+    "Take a screenshot on Windows with a shortcut."
+  ],
+  "tasks": [
+    {
+      "prompt": "Plan an automated screenshot job for 10 pages at 3 widths on a CI machine without a browser.",
+      "checklist": [
+        "Uses a headless browser bundled by Playwright or similar",
+        "Waits for network/fonts before capture",
+        "Handles the WebP size limit by resizing, cropping or JPEG",
+        "Keeps image sizes within a budget"
+      ]
+    }
+  ]
+}

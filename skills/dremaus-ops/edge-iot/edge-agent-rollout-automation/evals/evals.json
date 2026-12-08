@@ -1,0 +1,22 @@
+{
+  "skill": "edge-agent-rollout-automation",
+  "should_trigger": [
+    "To wymaga robienia ręcznie dla każdej jednostki, trzeba to zautomatyzować!",
+    "Rescan works on two devices but fails on the third, make enrolment reliable."
+  ],
+  "should_not_trigger": [
+    "Write an Ansible playbook for web servers.",
+    "Explain MDM for company phones."
+  ],
+  "tasks": [
+    {
+      "prompt": "Design an enrolment flow replacing manual per-device tunnel setup for a fleet of field gateways.",
+      "checklist": [
+        "Makes device steps idempotent and resumable",
+        "Uses scoped, expiring enrolment tokens and server-side authorisation",
+        "Shows per-device status",
+        "Pilots on one device with a manual fallback"
+      ]
+    }
+  ]
+}

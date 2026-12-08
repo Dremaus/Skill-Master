@@ -1,0 +1,75 @@
+{
+  "skill": "webview-app-update-key-migration",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Check for update in our Android app says no key, but the web part is logged in.",
+        "picks": [
+          "webview-app-update-key-migration"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "After moving the web app to a new domain users lost their login in the Android wrapper.",
+        "picks": [
+          "webview-app-update-key-migration"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Build a Flutter app from scratch.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Publish an app to Google Play.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "An Android WebView app cannot self-update because the API key is only in WebView localStorage, and the web origin changed. Fix it.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Bridges the key from WebView to native explicitly",
+            "pass": true,
+            "note": "JavascriptInterface bridge to native."
+          },
+          {
+            "item": "Migrates storage across origins or re-prompts login",
+            "pass": true,
+            "note": "Migration via old-origin WebView or re-login prompt."
+          },
+          {
+            "item": "Keeps update endpoints authenticated",
+            "pass": true,
+            "note": "Update endpoint stays authenticated."
+          },
+          {
+            "item": "Tests upgrade from old installed version",
+            "pass": true,
+            "note": "Tests upgrade from previous installed build."
+          }
+        ]
+      }
+    ]
+  }
+}

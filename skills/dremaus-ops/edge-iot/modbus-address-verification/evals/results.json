@@ -1,0 +1,75 @@
+{
+  "skill": "modbus-address-verification",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Convert this register table with 40001-style addresses for our Modbus TCP client.",
+        "picks": [
+          "modbus-address-verification"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Modbus reads of the PLC outputs always return 0 even when lights are on.",
+        "picks": [
+          "modbus-address-verification"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a CAN bus driver in C.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain the OSI model.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A manual lists coil 00513 and holding register 40010. Give the function codes and protocol addresses and a verification plan.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Maps 00513 to FC1 address 512",
+            "pass": true,
+            "note": "00513 mapped to FC1 address 512."
+          },
+          {
+            "item": "Maps 40010 to FC3 address 9",
+            "pass": true,
+            "note": "40010 mapped to FC3 address 9."
+          },
+          {
+            "item": "Verifies by changing physical state and re-reading",
+            "pass": true,
+            "note": "Changes physical state and re-reads to confirm."
+          },
+          {
+            "item": "Keeps writes disabled until verified and approved",
+            "pass": true,
+            "note": "Writes FC5/FC6 disabled until verified and owner approves."
+          }
+        ]
+      }
+    ]
+  }
+}

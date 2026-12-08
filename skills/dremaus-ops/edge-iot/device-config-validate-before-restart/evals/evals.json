@@ -1,0 +1,22 @@
+{
+  "skill": "device-config-validate-before-restart",
+  "should_trigger": [
+    "Deploy the updated vessel YAML to the VPS and restart only that gateway.",
+    "After my config change the gateway container is in a restart loop."
+  ],
+  "should_not_trigger": [
+    "Write a YAML parser.",
+    "Explain Kubernetes ConfigMaps."
+  ],
+  "tasks": [
+    {
+      "prompt": "Describe how to roll out a changed device YAML to one gateway on a production server.",
+      "checklist": [
+        "Validates against the schema before deploy",
+        "Backs up with a dated suffix",
+        "Restarts only the affected unit and watches for crash loops",
+        "Restores the backup on failure"
+      ]
+    }
+  ]
+}

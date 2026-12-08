@@ -1,0 +1,75 @@
+{
+  "skill": "role-scope-regression-check",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "As owner I must see all boats immediately after opening the app, but I see one.",
+        "picks": [
+          "role-scope-regression-check"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Manager floty dostał uprawnienia ale widzi tylko jedną jednostkę mimo wyboru wszystkich.",
+        "picks": [
+          "role-scope-regression-check"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain OAuth2 flows.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Design a role-based access control system for a bank from scratch.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A manager role sees only one of eight sites after a key migration. Describe the investigation and the regression test.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Checks the specific key/token scope before changing code",
+            "pass": true,
+            "note": "Inspects key scope metadata first."
+          },
+          {
+            "item": "Locates where scope is computed",
+            "pass": true,
+            "note": "Step 3 locates where scope is computed."
+          },
+          {
+            "item": "Adds role x site matrix tests",
+            "pass": true,
+            "note": "Role x site x action matrix test."
+          },
+          {
+            "item": "Handles old keys needing renewal",
+            "pass": true,
+            "note": "Legacy key detected and renewal required."
+          }
+        ]
+      }
+    ]
+  }
+}

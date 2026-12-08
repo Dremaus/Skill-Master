@@ -1,0 +1,22 @@
+{
+  "skill": "ssrf-ip-guard",
+  "should_trigger": [
+    "Our app fetches website URLs that users type in. Protect it against SSRF.",
+    "After adding ::ffff:0:0/96 to the BlockList every IPv4 request is blocked. Why?"
+  ],
+  "should_not_trigger": [
+    "Explain cross-site scripting.",
+    "Set up a firewall on Ubuntu with ufw."
+  ],
+  "tasks": [
+    {
+      "prompt": "Design the SSRF protection for a link-preview feature in a Node.js server.",
+      "checklist": [
+        "Checks resolved IPs, not hostnames",
+        "Unwraps IPv4-mapped IPv6 addresses",
+        "Blocks private, loopback, link-local and metadata ranges",
+        "Handles redirects and DNS rebinding (pinning)"
+      ]
+    }
+  ]
+}

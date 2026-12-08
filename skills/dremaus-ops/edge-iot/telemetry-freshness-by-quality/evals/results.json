@@ -1,0 +1,75 @@
+{
+  "skill": "telemetry-freshness-by-quality",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Design a data trust check: how do we know the sensor values are actually live?",
+        "picks": [
+          "telemetry-freshness-by-quality"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "The heartbeat is green but the boat readings have not changed for hours.",
+        "picks": [
+          "telemetry-freshness-by-quality"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Make the dashboard prettier.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain time-series databases.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Design a freshness check for a gateway that publishes 200 points with quality flags, some changing rarely.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses the newest good-quality timestamp per point",
+            "pass": true,
+            "note": "Freshness from last good-quality timestamp per point."
+          },
+          {
+            "item": "Separates reachability from data freshness",
+            "pass": true,
+            "note": "Gateway reachability explicitly separated."
+          },
+          {
+            "item": "Handles change-only/static points",
+            "pass": true,
+            "note": "Static/change-only points handled with heartbeat or long max-age."
+          },
+          {
+            "item": "Alerts on stale share of critical points",
+            "pass": true,
+            "note": "Alerts on share of stale critical points."
+          }
+        ]
+      }
+    ]
+  }
+}

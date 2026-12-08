@@ -1,0 +1,22 @@
+{
+  "skill": "cold-email-legal-gate",
+  "should_trigger": [
+    "Our lead outreach app sends cold emails. Add something so it cannot send without a legal basis.",
+    "Review the email sending feature of this CRM for legal risk controls."
+  ],
+  "should_not_trigger": [
+    "Write a cold email to a potential client.",
+    "How do I set up SPF and DKIM?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Add a legal-basis safeguard to an outreach tool that sends e-mails to scraped leads.",
+      "checklist": [
+        "Adds a default-off flag that blocks sending",
+        "Surfaces the blocked state to the operator",
+        "Enforces unsubscribe/suppression",
+        "Leaves the legal decision to the owner and does not claim compliance"
+      ]
+    }
+  ]
+}

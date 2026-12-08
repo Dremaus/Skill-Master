@@ -1,0 +1,22 @@
+{
+  "skill": "service-worker-proxied-path-denylist",
+  "should_trigger": [
+    "Clicking the /aircon link in my PWA opens the app home instead of the proxied panel.",
+    "We added a reverse-proxied admin tool on the same domain as the PWA, how do I keep the service worker out of it?"
+  ],
+  "should_not_trigger": [
+    "How do push notifications work in a PWA?",
+    "Write a service worker for caching images only."
+  ],
+  "tasks": [
+    {
+      "prompt": "A PWA with Workbox navigation fallback breaks a proxied /panel/ path on the same origin. Fix it.",
+      "checklist": [
+        "Adds /panel/ to navigateFallbackDenylist",
+        "Ensures the updated worker reaches clients (version bump/reload)",
+        "Tests with an active worker",
+        "Keeps app deep links working offline"
+      ]
+    }
+  ]
+}

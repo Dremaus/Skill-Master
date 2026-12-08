@@ -1,0 +1,22 @@
+{
+  "skill": "connection-flap-hysteresis",
+  "should_trigger": [
+    "Jednostka co chwilę się rozłącza i łączy w aplikacji, napraw połączenie.",
+    "Our device status flips online/offline every few seconds and spams alerts."
+  ],
+  "should_not_trigger": [
+    "Explain TCP retransmission.",
+    "Build a status page for my SaaS."
+  ],
+  "tasks": [
+    {
+      "prompt": "A websocket status indicator toggles 30 times per hour because of 2-5 s drops. Propose a fix.",
+      "checklist": [
+        "Measures the drop pattern",
+        "Uses consecutive-failure/success thresholds and a hold time",
+        "Tunes timeouts",
+        "Also investigates the underlying link"
+      ]
+    }
+  ]
+}

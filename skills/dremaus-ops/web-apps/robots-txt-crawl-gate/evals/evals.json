@@ -1,0 +1,22 @@
+{
+  "skill": "robots-txt-crawl-gate",
+  "should_trigger": [
+    "Our enrichment job fetches company websites. How should it handle robots.txt errors?",
+    "Review this crawler: if robots.txt returns 503 we crawl everything."
+  ],
+  "should_not_trigger": [
+    "Write SEO-friendly robots.txt for my blog.",
+    "How do search engines rank pages?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Specify the robots.txt handling for a scraper, including error cases.",
+      "checklist": [
+        "5xx or network error means disallow",
+        "4xx means allow",
+        "Longest match wins and Allow wins ties",
+        "Includes tests for the error cases"
+      ]
+    }
+  ]
+}

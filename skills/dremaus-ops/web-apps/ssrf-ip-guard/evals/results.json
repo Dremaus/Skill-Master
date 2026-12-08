@@ -1,0 +1,75 @@
+{
+  "skill": "ssrf-ip-guard",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "After adding ::ffff:0:0/96 to the BlockList every IPv4 request is blocked. Why?",
+        "picks": [
+          "ssrf-ip-guard"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Our app fetches website URLs that users type in. Protect it against SSRF.",
+        "picks": [
+          "ssrf-ip-guard"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Set up a firewall on Ubuntu with ufw.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain cross-site scripting.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Design the SSRF protection for a link-preview feature in a Node.js server.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Checks resolved IPs, not hostnames",
+            "pass": true,
+            "note": "Resolves with dns.lookup all:true and classifies resolved IPs, never the hostname."
+          },
+          {
+            "item": "Unwraps IPv4-mapped IPv6 addresses",
+            "pass": true,
+            "note": "Unwraps ::ffff: mapped addresses before checking."
+          },
+          {
+            "item": "Blocks private, loopback, link-local and metadata ranges",
+            "pass": true,
+            "note": "Lists private, loopback, link-local, metadata 169.254.169.254, CGNAT, ULA ranges."
+          },
+          {
+            "item": "Handles redirects and DNS rebinding (pinning)",
+            "pass": true,
+            "note": "Manual redirects revalidated per hop and pinned connection to checked IP against rebinding."
+          }
+        ]
+      }
+    ]
+  }
+}

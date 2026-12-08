@@ -1,0 +1,77 @@
+{
+  "skill": "website-verify-script",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Our site check sometimes fails with connection refused right after starting the server.",
+        "picks": [
+          "website-verify-script"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Write a script that verifies my site after deploy: status codes, redirects and headline text.",
+        "picks": [
+          "website-verify-script"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a Playwright end-to-end test for checkout.",
+        "picks": [
+          "e2e-testing"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Do a full accessibility audit of my site.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Create a verification approach for a static site with redirects from / to /pl/, a robots.txt and a sitemap.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Defines expectations per path including status and redirect location",
+            "pass": true,
+            "note": "checks.json defines per-path status and location; redirects not followed."
+          },
+          {
+            "item": "Asserts content markers and absent text",
+            "pass": true,
+            "note": "Has contains and notContains assertions."
+          },
+          {
+            "item": "Handles server start/cold start with bounded retries",
+            "pass": true,
+            "note": "Waits for port and retries connection errors up to 3 times."
+          },
+          {
+            "item": "Avoids timing-dependent checks like lazy images",
+            "pass": true,
+            "note": "Explicitly excludes lazy-loaded images and rendered DOM, asserting only timing-independent items."
+          }
+        ]
+      }
+    ]
+  }
+}

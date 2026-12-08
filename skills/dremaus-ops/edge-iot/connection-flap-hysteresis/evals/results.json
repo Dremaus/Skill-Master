@@ -1,0 +1,75 @@
+{
+  "skill": "connection-flap-hysteresis",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Jednostka co chwilę się rozłącza i łączy w aplikacji, napraw połączenie.",
+        "picks": [
+          "connection-flap-hysteresis"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Our device status flips online/offline every few seconds and spams alerts.",
+        "picks": [
+          "connection-flap-hysteresis"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain TCP retransmission.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Build a status page for my SaaS.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A websocket status indicator toggles 30 times per hour because of 2-5 s drops. Propose a fix.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Measures the drop pattern",
+            "pass": true,
+            "note": "Logs probe results to measure duration and frequency of drops."
+          },
+          {
+            "item": "Uses consecutive-failure/success thresholds and a hold time",
+            "pass": true,
+            "note": "downAfter/upAfter thresholds and minHoldMs hold time."
+          },
+          {
+            "item": "Tunes timeouts",
+            "pass": true,
+            "note": "Sets websocket and probe timeouts above latency spikes."
+          },
+          {
+            "item": "Also investigates the underlying link",
+            "pass": true,
+            "note": "Also investigates signal, NAT timeouts and keepalive."
+          }
+        ]
+      }
+    ]
+  }
+}

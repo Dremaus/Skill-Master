@@ -1,0 +1,22 @@
+{
+  "skill": "subnet-route-collision-check",
+  "should_trigger": [
+    "Tailscale shows the subnet route held by the old offline node, the new device cannot reach the LAN.",
+    "Before adding the next boat to the VPN, check if its subnet collides with the others."
+  ],
+  "should_not_trigger": [
+    "Calculate how many hosts fit in a /24.",
+    "Explain BGP for beginners."
+  ],
+  "tasks": [
+    {
+      "prompt": "Three remote sites all use the same /24 LAN and must be reachable from one relay. Plan the routing and check.",
+      "checklist": [
+        "Lists all networks including container bridges",
+        "Detects overlaps mechanically",
+        "Proposes per-site NAT or gateway-based access instead of duplicate routes",
+        "Cleans stale routes from offline nodes"
+      ]
+    }
+  ]
+}

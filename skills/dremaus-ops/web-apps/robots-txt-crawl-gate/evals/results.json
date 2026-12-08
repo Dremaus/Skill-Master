@@ -1,0 +1,75 @@
+{
+  "skill": "robots-txt-crawl-gate",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Review this crawler: if robots.txt returns 503 we crawl everything.",
+        "picks": [
+          "robots-txt-crawl-gate"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Our enrichment job fetches company websites. How should it handle robots.txt errors?",
+        "picks": [
+          "robots-txt-crawl-gate"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write SEO-friendly robots.txt for my blog.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do search engines rank pages?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Specify the robots.txt handling for a scraper, including error cases.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "5xx or network error means disallow",
+            "pass": true,
+            "note": "5xx and network errors/timeouts are treated as complete disallow."
+          },
+          {
+            "item": "4xx means allow",
+            "pass": true,
+            "note": "4xx means no restrictions, crawling allowed."
+          },
+          {
+            "item": "Longest match wins and Allow wins ties",
+            "pass": true,
+            "note": "Longest match wins; equal length Allow wins."
+          },
+          {
+            "item": "Includes tests for the error cases",
+            "pass": true,
+            "note": "Unit tests include 404, 503, network error and timeout."
+          }
+        ]
+      }
+    ]
+  }
+}
