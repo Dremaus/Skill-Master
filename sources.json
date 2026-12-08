@@ -350,6 +350,41 @@
       "upstreamPath": "skills/dremaus-ops",
       "tags": ["dremaus", "ops", "homelab", "git", "ci", "windows", "iot", "reports", "privacy"],
       "enabled": true
+    },
+    {
+      "id": "claudekit",
+      "name": "ClaudeKit design skills",
+      "description": "The upstream ClaudeKit design skills: design, design-system, brand, banner-design, slides and ui-ux-pro-max. MIT licensed, remote-only.",
+      "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "ref": "dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7/LICENSE",
+      "upstreamPath": ".claude/skills",
+      "sparse": [
+        ".claude/skills/design/**",
+        ".claude/skills/design-system/**",
+        ".claude/skills/brand/**",
+        ".claude/skills/banner-design/**",
+        ".claude/skills/slides/**",
+        ".claude/skills/ui-ux-pro-max/**"
+      ],
+      "tags": ["claudekit", "design", "brand", "slides", "ui"],
+      "enabled": true
+    },
+    {
+      "id": "claudekit-ui",
+      "name": "ClaudeKit UI styling",
+      "description": "ClaudeKit's UI styling skill: shadcn/ui, Tailwind, canvas design systems and accessible theming. Apache-2.0 per the LICENSE.txt bundled with the skill.",
+      "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "ref": "dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7/.claude/skills/ui-styling/LICENSE.txt",
+      "upstreamPath": ".claude/skills",
+      "sparse": [".claude/skills/ui-styling/**"],
+      "tags": ["claudekit", "design", "ui", "tailwind"],
+      "enabled": true
     }
 
   ]
