@@ -1,0 +1,75 @@
+{
+  "skill": "commit-identity-noreply",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "git commit says Author identity unknown in this fresh clone, set it up for the public repo.",
+        "picks": [
+          "commit-identity-noreply"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Before I push, check that none of my commits expose a private email.",
+        "picks": [
+          "commit-identity-noreply"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Configure GPG commit signing on macOS.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain git config scopes for a tutorial.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Prepare a new clone of a public repository for committing and verify the commits before push.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Sets a repository-local noreply identity",
+            "pass": true,
+            "note": "Repo-local noreply identity."
+          },
+          {
+            "item": "Does not reuse a private e-mail from history",
+            "pass": true,
+            "note": "Does not copy email from history."
+          },
+          {
+            "item": "Checks author and committer e-mails for the push range",
+            "pass": true,
+            "note": "Checker over origin/main..HEAD for author and committer."
+          },
+          {
+            "item": "Explains fixing unpushed commits with reset-author",
+            "pass": true,
+            "note": "rebase --exec amend --reset-author."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "skill": "test-gate-explicit-fail-zero",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Run the tests and commit if everything passes.",
+        "picks": [
+          "test-gate-explicit-fail-zero"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Report to the owner how many tests pass after the fix.",
+        "picks": [
+          "test-gate-explicit-fail-zero",
+          "owner-status-report-nontechnical"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Write a Jest mock for fetch.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain the testing pyramid.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Describe how you decide that it is safe to commit after running a test suite, and how you report it.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Requires reading an explicit summary with fail 0",
+            "pass": true,
+            "note": "Requires fail 0 summary line."
+          },
+          {
+            "item": "Compares the test count with the expected number",
+            "pass": true,
+            "note": "Compares count to expected."
+          },
+          {
+            "item": "Warns against command chains that can mask failures",
+            "pass": true,
+            "note": "Warns against chained commands."
+          },
+          {
+            "item": "Reports not-run or flaky tests honestly",
+            "pass": true,
+            "note": "Reports not run and flaky honestly."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "memory-budget-attribution",
+  "should_trigger": [
+    "The game runs out of memory after 5 minutes, is our translation layer leaking?",
+    "VRAM and RAM fill up until the device is removed, how do we tell a leak from too little memory?"
+  ],
+  "should_not_trigger": [
+    "Find a memory leak in this small C function.",
+    "How much RAM do I need for gaming?"
+  ],
+  "tasks": [
+    {
+      "prompt": "A process collapses after 150 s with OOM on a laptop smaller than the target console. Plan the attribution.",
+      "checklist": [
+        "Measures peak total memory and machine budget",
+        "Measures the component share",
+        "Distinguishes leak from environmental exhaustion",
+        "Warns against unsafe freeing to fit memory"
+      ]
+    }
+  ]
+}

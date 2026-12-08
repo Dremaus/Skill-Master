@@ -1,0 +1,22 @@
+{
+  "skill": "stacked-pr-merge-order",
+  "should_trigger": [
+    "I squash-merged PR A and now PR B, which was based on A, shows conflicts everywhere.",
+    "Plan how to merge these three stacked PRs safely."
+  ],
+  "should_not_trigger": [
+    "How do I open a pull request?",
+    "Explain trunk-based development."
+  ],
+  "tasks": [
+    {
+      "prompt": "Three stacked PRs exist (A<-B<-C). A was squash-merged into main. Describe how to land B and C.",
+      "checklist": [
+        "Retargets B to main",
+        "Rebases B onto main dropping A commits (rebase --onto)",
+        "Verifies the diff contains only B changes and CI passes",
+        "Repeats for C one at a time"
+      ]
+    }
+  ]
+}

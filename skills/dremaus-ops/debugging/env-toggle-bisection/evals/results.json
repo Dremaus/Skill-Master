@@ -1,0 +1,75 @@
+{
+  "skill": "env-toggle-bisection",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "The test with APP_SKIP_PASS=all survived 600 s but never reached a mesh pass. Is that a pass?",
+        "picks": [
+          "env-toggle-bisection"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "The game still crashes, add switches to disable each subsystem and test them one by one.",
+        "picks": [
+          "env-toggle-bisection"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "How do feature flags work in LaunchDarkly?",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Explain git bisect.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Three subsystems may cause a memory leak in a long-running process. Plan the bisection.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "One toggle per run with startup log proving it is active",
+            "pass": true,
+            "note": "One toggle per run with a log line proving it is active."
+          },
+          {
+            "item": "Defines path-reached and failure criteria",
+            "pass": true,
+            "note": "Defines failure criterion and path-reached counters."
+          },
+          {
+            "item": "Treats runs that do not reach the path as inconclusive",
+            "pass": true,
+            "note": "Runs that end early or do not reach the path are inconclusive."
+          },
+          {
+            "item": "Records results in a table and refutes suspects",
+            "pass": true,
+            "note": "Results table, and leak persisting means the suspect is refuted and recorded."
+          }
+        ]
+      }
+    ]
+  }
+}

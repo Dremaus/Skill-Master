@@ -1,0 +1,22 @@
+{
+  "skill": "env-toggle-bisection",
+  "should_trigger": [
+    "The game still crashes, add switches to disable each subsystem and test them one by one.",
+    "The test with APP_SKIP_PASS=all survived 600 s but never reached a mesh pass. Is that a pass?"
+  ],
+  "should_not_trigger": [
+    "Explain git bisect.",
+    "How do feature flags work in LaunchDarkly?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Three subsystems may cause a memory leak in a long-running process. Plan the bisection.",
+      "checklist": [
+        "One toggle per run with startup log proving it is active",
+        "Defines path-reached and failure criteria",
+        "Treats runs that do not reach the path as inconclusive",
+        "Records results in a table and refutes suspects"
+      ]
+    }
+  ]
+}

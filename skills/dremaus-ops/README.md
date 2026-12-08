@@ -1,6 +1,6 @@
 # Dremaus ops skills
 
-25 skills distilled from real Claude Code working sessions (home server,
+48 skills distilled from real Claude Code working sessions (home server,
 Cloudflare edge, git/CI, agent orchestration, Windows, web apps, reports, edge IoT,
 debugging and privacy). Every example is generalised: no hosts, addresses, names or
 customer data from the original sessions.
@@ -10,7 +10,7 @@ customer data from the original sessions.
 - **Lint** (`npm run ops:lint`): frontmatter, `name` equals folder, description of at most
   1024 characters with a "Use when" trigger, required sections, resolving links, no
   duplicate names anywhere in the repository, and a valid `evals/evals.json`.
-- **Script tests** (`npm run ops:test`): 6 skills ship Node helper scripts without
+- **Script tests** (`npm run ops:test`): 10 skills ship Node helper scripts without
   dependencies; each script has a `node:test` file that runs on Linux and Windows in CI.
 - **Evals**: `evals/evals.json` holds prompts that should and should not trigger the skill
   and at least one task with a pass checklist. `evals/results.json` stores the last run:
@@ -55,3 +55,41 @@ customer data from the original sessions.
 | [domain-purchase-decision](edge-proxy/domain-purchase-decision/SKILL.md) | Pick a TLD and registrar for a small project with verified prices (first year, renewal, transfer, VAT net/gross), DNS compatibility with the planned CDN or t... | - | routing 4/4, task 1/1 |
 | [edge-cache-asset-versioning](edge-proxy/edge-cache-asset-versioning/SKILL.md) | Make CSS, JS and images update immediately after deploy when a CDN (for example Cloudflare) caches them for hours: content-hash query strings or filenames, L... | `version-assets.mjs` | routing 4/4, task 1/1 |
 | [security-headers-after-domain-migration](edge-proxy/security-headers-after-domain-migration/SKILL.md) | Audit and fix response headers when sites move to new domains or a new proxy: HSTS duplicates, nosniff, frame options, referrer policy, and CSP connect-src e... | `find-old-domain.mjs` | routing 4/4, task 1/1 |
+
+### Git, pull requests and CI (14)
+
+| Skill | What it does | Scripts | Evals |
+| --- | --- | --- | --- |
+| [branch-recut-foreign-commits](git-ci/branch-recut-foreign-commits/SKILL.md) | Fix a PR whose branch accidentally contains commits that are not yours (from a stale local main or another session): re-cut from origin/main, cherry-pick onl... | - | routing 4/4, task 1/1 |
+| [ci-failure-triage](git-ci/ci-failure-triage/SKILL.md) | Classify a failing CI run quickly before changing code: billing or runner problems, stale or missing checks, flaky timing, environment-only failures, real re... | - | routing 4/4, task 1/1 |
+| [ci-guard-tests-respect](git-ci/ci-guard-tests-respect/SKILL.md) | Work with CI guard rules (grep checks that forbid fetch calls, write endpoints, PUT methods or certain paths in some packages) without weakening them: change... | - | routing 4/4, task 1/1 |
+| [commit-identity-noreply](git-ci/commit-identity-noreply/SKILL.md) | Make sure commits pushed to public repositories use a noreply identity and never a private e-mail, including fresh clones and worktrees with no identity set.... | `check-commit-emails.mjs` | routing 4/4, task 1/1 |
+| [external-review-verification](git-ci/external-review-verification/SKILL.md) | Respond to a review comment from another person or bot on your PR: reproduce the claim, concede real bugs plainly, fix with a test, and decline only with evi... | - | routing 4/4, task 1/1 |
+| [generated-file-ci-parity](git-ci/generated-file-ci-parity/SKILL.md) | Regenerate committed generated artifacts (bundles, packed payloads, lockfile-derived files) so they match what CI produces byte for byte, even on Windows. | - | routing 4/4, task 1/1 |
+| [merge-conflict-resolution-checks](git-ci/merge-conflict-resolution-checks/SKILL.md) | Resolve merge conflicts without silently losing code: correct use of ours/theirs, checking out MERGE_HEAD versions, and a scan for leftover markers, unbalanc... | `conflict-scan.mjs` | routing 4/4, task 1/1 |
+| [merge-gate-all-checks-green](git-ci/merge-gate-all-checks-green/SKILL.md) | Decide whether a PR may be merged: every required check present and passing for the current head commit, no pending or missing checks, and the owner consent... | `checks-gate.mjs` | routing 4/4, task 1/1 |
+| [pr-deploy-rollback-section](git-ci/pr-deploy-rollback-section/SKILL.md) | Write and check pull request descriptions that say how the change is deployed, how to verify it, and how to roll it back, so an owner can approve a merge fro... | `check-pr-body.mjs` | routing 4/4, task 1/1 |
+| [shared-checkout-git-safety](git-ci/shared-checkout-git-safety/SKILL.md) | Rules for committing in a repository where the user or other agents have uncommitted work: explicit paths only, no stash, no reset, no broad add, and how to... | - | routing 4/4, task 1/1 |
+| [stacked-pr-merge-order](git-ci/stacked-pr-merge-order/SKILL.md) | Merge a chain of stacked PRs (each based on the previous branch) in the right order with squash merges, retargeting bases and resolving the duplicate-change... | - | routing 4/4, task 1/1 |
+| [test-gate-explicit-fail-zero](git-ci/test-gate-explicit-fail-zero/SKILL.md) | Gate commits and claims on an explicit test summary (fail 0, all suites ran) instead of exit codes of chained commands that can pass by accident. | - | routing 4/4, task 1/1 |
+| [upstream-pr-from-fork](git-ci/upstream-pr-from-fork/SKILL.md) | Open pull requests to an upstream open-source project from a fork: find the right base branch, ship only the parts that apply to it, handle async fork creati... | - | routing 4/4, task 1/1 |
+| [worktree-lifecycle-windows](git-ci/worktree-lifecycle-windows/SKILL.md) | Create, bootstrap and remove git worktrees for parallel PRs, including Windows file-lock failures, deleted branches under a live worktree and missing depende... | - | routing 4/4, task 1/1 |
+
+### Debugging method (5)
+
+| Skill | What it does | Scripts | Evals |
+| --- | --- | --- | --- |
+| [d3d12-debug-layer-setup](debugging/d3d12-debug-layer-setup/SKILL.md) | Turn on the Direct3D 12 debug layer, GPU-based validation and DRED on Windows to get actionable errors for device removal (DXGI_ERROR_DEVICE_HUNG/REMOVED), i... | - | routing 4/4, task 1/1 |
+| [env-toggle-bisection](debugging/env-toggle-bisection/SKILL.md) | Isolate the cause of a crash, leak or slowdown by switching suspected subsystems off one at a time with environment toggles, confirming each toggle is actual... | - | routing 4/4, task 1/1 |
+| [ground-truth-visual-verification](debugging/ground-truth-visual-verification/SKILL.md) | Before concluding that a rendering, UI or graphics fix works, verify the visible output (frame dumps, screenshots) instead of internal counters such as frame... | - | routing 4/4, task 1/1 |
+| [hypothesis-ledger-debugging](debugging/hypothesis-ledger-debugging/SKILL.md) | Track debugging hypotheses with their status (open, supported, refuted), the evidence for each and the run that decided it, so the team does not circle back... | - | routing 4/4, task 1/1 |
+| [memory-budget-attribution](debugging/memory-budget-attribution/SKILL.md) | Decide whether out-of-memory, device removal or slowdowns are caused by a leak in your component or by the workload exceeding the machine, by measuring your... | - | routing 4/4, task 1/1 |
+
+### Security and privacy (4)
+
+| Skill | What it does | Scripts | Evals |
+| --- | --- | --- | --- |
+| [leaked-secret-response](security-privacy/leaked-secret-response/SKILL.md) | What to do the moment a token, key or password appears where it should not (chat, screenshot, photo, messaging app, shell history, CI log, commit): revoke, r... | - | routing 4/4, task 1/1 |
+| [masked-secret-input](security-privacy/masked-secret-input/SKILL.md) | Design steps where a user provides a secret to a script or agent without it entering chat, command lines, history or logs: masked prompts, environment variab... | - | routing 4/4, task 1/1 |
+| [public-repo-privacy-gate](security-privacy/public-repo-privacy-gate/SKILL.md) | Before pushing to a public repository, generalise examples and run an automated privacy gate: secrets, IP addresses outside documentation ranges, personal pa... | - | routing 4/4, task 1/1 |
+| [secret-free-diagnostics](security-privacy/secret-free-diagnostics/SKILL.md) | Investigate servers, containers and gateways without dumping environment variables, .env files, tokens or keys: use presence checks, hashes, counts and purpo... | - | routing 4/4, task 1/1 |

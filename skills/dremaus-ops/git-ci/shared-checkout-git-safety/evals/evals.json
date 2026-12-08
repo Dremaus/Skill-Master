@@ -1,0 +1,22 @@
+{
+  "skill": "shared-checkout-git-safety",
+  "should_trigger": [
+    "Commit my fix but the repo has other people's uncommitted changes, do not touch them.",
+    "I accidentally ran git add -A and staged files from another session, how do I undo just that?"
+  ],
+  "should_not_trigger": [
+    "Explain git rebase vs merge.",
+    "Set up a monorepo with pnpm workspaces."
+  ],
+  "tasks": [
+    {
+      "prompt": "You need to commit two files in a repo where git status shows 9 other modified/untracked files from another agent.",
+      "checklist": [
+        "Stages the two files by explicit path",
+        "Checks the staged list before committing",
+        "Avoids stash/reset/checkout of others files",
+        "Suggests a separate worktree if a clean tree is needed"
+      ]
+    }
+  ]
+}

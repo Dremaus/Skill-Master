@@ -1,0 +1,22 @@
+{
+  "skill": "branch-recut-foreign-commits",
+  "should_trigger": [
+    "My PR includes two commits from someone else and CI fails on their files, fix the branch.",
+    "Branch was created from my outdated local main, how do I clean up the PR?"
+  ],
+  "should_not_trigger": [
+    "Squash my last 5 commits into one.",
+    "How do GitHub forks work?"
+  ],
+  "tasks": [
+    {
+      "prompt": "A PR branch has 3 commits: 2 foreign ones from local main and 1 of yours. Describe how to fix it safely.",
+      "checklist": [
+        "Re-creates the branch from origin/main",
+        "Cherry-picks only your commit",
+        "Uses force-with-lease only on your own PR branch",
+        "Preserves/does not delete the foreign work and reports it"
+      ]
+    }
+  ]
+}

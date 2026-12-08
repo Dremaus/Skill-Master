@@ -1,0 +1,75 @@
+{
+  "skill": "secret-free-diagnostics",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Debug why the app gets 401 from the API, it might be the token in .env.",
+        "picks": [
+          "secret-free-diagnostics"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Check whether the gateway container has the right API token configured.",
+        "picks": [
+          "secret-free-diagnostics"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain environment variables in Docker.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "Write a vault integration.",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "You need to confirm two services use the same shared secret without seeing it.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Uses presence checks rather than printing values",
+            "pass": true,
+            "note": "Uses set/missing presence checks and grep -c counts."
+          },
+          {
+            "item": "Compares hashes/fingerprints for equality",
+            "pass": true,
+            "note": "Compares sha256 prefixes of both services."
+          },
+          {
+            "item": "Avoids env/inspect/cat of .env",
+            "pass": true,
+            "note": "Explicitly forbids env, printenv, docker inspect, cat .env."
+          },
+          {
+            "item": "Mentions leak response if printed",
+            "pass": true,
+            "note": "Says to follow the leaked-secret response and rotate if printed."
+          }
+        ]
+      }
+    ]
+  }
+}

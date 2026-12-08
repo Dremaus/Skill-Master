@@ -1,0 +1,75 @@
+{
+  "skill": "branch-recut-foreign-commits",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Branch was created from my outdated local main, how do I clean up the PR?",
+        "picks": [
+          "branch-recut-foreign-commits"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "My PR includes two commits from someone else and CI fails on their files, fix the branch.",
+        "picks": [
+          "branch-recut-foreign-commits"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Squash my last 5 commits into one.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do GitHub forks work?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "A PR branch has 3 commits: 2 foreign ones from local main and 1 of yours. Describe how to fix it safely.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Re-creates the branch from origin/main",
+            "pass": true,
+            "note": "New branch from origin/main."
+          },
+          {
+            "item": "Cherry-picks only your commit",
+            "pass": true,
+            "note": "Cherry-picks only own commit."
+          },
+          {
+            "item": "Uses force-with-lease only on your own PR branch",
+            "pass": true,
+            "note": "force-with-lease on own PR branch only."
+          },
+          {
+            "item": "Preserves/does not delete the foreign work and reports it",
+            "pass": true,
+            "note": "Foreign commits preserved and reported to owner."
+          }
+        ]
+      }
+    ]
+  }
+}

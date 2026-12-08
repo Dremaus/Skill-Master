@@ -1,0 +1,22 @@
+{
+  "skill": "hypothesis-ledger-debugging",
+  "should_trigger": [
+    "We keep changing our theory about this crash, help me track hypotheses and evidence.",
+    "Summarise the investigation: which hypotheses were refuted and why."
+  ],
+  "should_not_trigger": [
+    "Write a scientific paper introduction.",
+    "What is the scientific method?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Set up the tracking for a multi-day crash investigation where two agents run tests in parallel.",
+      "checklist": [
+        "Uses a ledger with hypothesis, prediction, test, result and status",
+        "Keeps refuted entries",
+        "Designs tests that can refute the favourite",
+        "Final summary cites ledger evidence"
+      ]
+    }
+  ]
+}

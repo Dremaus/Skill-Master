@@ -1,0 +1,22 @@
+{
+  "skill": "ground-truth-visual-verification",
+  "should_trigger": [
+    "Logs say frames are presented and draws issued, but I never saw the 3D world on screen.",
+    "The other agent says the rendering fix works based on counters. How do we confirm?"
+  ],
+  "should_not_trigger": [
+    "Explain the GPU rendering pipeline.",
+    "Take a screenshot of my desktop."
+  ],
+  "tasks": [
+    {
+      "prompt": "A graphics fix is claimed to work because draw counts rose. Describe how to verify it properly.",
+      "checklist": [
+        "Defines the expected visible result",
+        "Captures frames/screenshots as ground truth",
+        "Interprets counters only after visual check",
+        "Reports visible results separately from metrics"
+      ]
+    }
+  ]
+}

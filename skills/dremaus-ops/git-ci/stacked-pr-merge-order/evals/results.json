@@ -1,0 +1,75 @@
+{
+  "skill": "stacked-pr-merge-order",
+  "date": "2026-12-07",
+  "method": "Routing: a model saw 148 skill descriptions (this pack plus 40 distractor skills from the catalog) and picked at most 2 skills per prompt. Tasks: a model given only this SKILL.md answered the task; a separate grader checked each checklist item against the answer.",
+  "models": {
+    "router": "claude-sonnet",
+    "executor": "claude-sonnet",
+    "grader": "claude-sonnet"
+  },
+  "routing": {
+    "passed": 4,
+    "total": 4,
+    "should_trigger": [
+      {
+        "prompt": "Plan how to merge these three stacked PRs safely.",
+        "picks": [
+          "stacked-pr-merge-order"
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "I squash-merged PR A and now PR B, which was based on A, shows conflicts everywhere.",
+        "picks": [
+          "stacked-pr-merge-order"
+        ],
+        "pass": true
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "Explain trunk-based development.",
+        "picks": [],
+        "pass": true
+      },
+      {
+        "prompt": "How do I open a pull request?",
+        "picks": [],
+        "pass": true
+      }
+    ]
+  },
+  "tasks": {
+    "passed": 1,
+    "total": 1,
+    "runs": [
+      {
+        "prompt": "Three stacked PRs exist (A<-B<-C). A was squash-merged into main. Describe how to land B and C.",
+        "graded": true,
+        "pass": true,
+        "items": [
+          {
+            "item": "Retargets B to main",
+            "pass": true,
+            "note": "gh pr edit --base main."
+          },
+          {
+            "item": "Rebases B onto main dropping A commits (rebase --onto)",
+            "pass": true,
+            "note": "rebase --onto."
+          },
+          {
+            "item": "Verifies the diff contains only B changes and CI passes",
+            "pass": true,
+            "note": "Diff check and CI green."
+          },
+          {
+            "item": "Repeats for C one at a time",
+            "pass": true,
+            "note": "Repeats for C using old B tip."
+          }
+        ]
+      }
+    ]
+  }
+}

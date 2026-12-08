@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T22:42:36.267Z",
-  "totalSkills": 2135,
+  "generatedAt": "2026-12-07T22:43:07.857Z",
+  "totalSkills": 2158,
   "sources": [
     {
       "id": "nvidia",
@@ -128,31 +128,6 @@
       "enabled": true
     },
     {
-      "id": "blender-skills",
-      "name": "Blender Skills",
-      "description": "Production-grade Blender skills for modeling, sculpting, retopology, UVs, rigging, animation, materials, lighting, rendering, geometry nodes, simulation, asset QA and game export pipelines.",
-      "homepage": "https://github.com/el4cteo/blender-skills",
-      "repo": "https://github.com/el4cteo/blender-skills.git",
-      "ref": "main",
-      "license": "MIT",
-      "licenseUrl": "https://github.com/el4cteo/blender-skills/blob/main/LICENSE",
-      "tags": [
-        "blender",
-        "3d",
-        "modeling",
-        "animation",
-        "rendering",
-        "game-assets"
-      ],
-      "vendored": false,
-      "vendorPath": null,
-      "skillCount": 28,
-      "sizeBytes": 736742,
-      "withScripts": 27,
-      "status": "active",
-      "enabled": true
-    },
-    {
       "id": "dremaus-ops",
       "name": "Dremaus ops skills",
       "description": "Operational skills distilled from real Claude Code sessions: home server and Cloudflare edge, git/CI gates, agent orchestration, Windows dev pitfalls, web apps, reports, edge IoT, debugging and privacy. Each skill ships evals and tested helper scripts.",
@@ -174,9 +149,34 @@
       ],
       "vendored": true,
       "vendorPath": "skills/dremaus-ops",
-      "skillCount": 25,
-      "sizeBytes": 161356,
-      "withScripts": 6,
+      "skillCount": 48,
+      "sizeBytes": 285401,
+      "withScripts": 10,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "blender-skills",
+      "name": "Blender Skills",
+      "description": "Production-grade Blender skills for modeling, sculpting, retopology, UVs, rigging, animation, materials, lighting, rendering, geometry nodes, simulation, asset QA and game export pipelines.",
+      "homepage": "https://github.com/el4cteo/blender-skills",
+      "repo": "https://github.com/el4cteo/blender-skills.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/el4cteo/blender-skills/blob/main/LICENSE",
+      "tags": [
+        "blender",
+        "3d",
+        "modeling",
+        "animation",
+        "rendering",
+        "game-assets"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 28,
+      "sizeBytes": 736742,
+      "withScripts": 27,
       "status": "active",
       "enabled": true
     },

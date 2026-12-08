@@ -1,0 +1,22 @@
+{
+  "skill": "generated-file-ci-parity",
+  "should_trigger": [
+    "CI says the packed file is stale after I changed a vessel yaml.",
+    "Generated bundle is different on my Windows machine than in CI, how do I regenerate it correctly?"
+  ],
+  "should_not_trigger": [
+    "How do I write a code generator with templates?",
+    "Explain what a lockfile is."
+  ],
+  "tasks": [
+    {
+      "prompt": "A CI freshness test fails because a committed generated archive differs. Locally on Windows the regenerated file still differs from CI. Fix it.",
+      "checklist": [
+        "Regenerates in a Linux container matching CI",
+        "Normalizes line endings, ordering or timestamps",
+        "Commits the artifact with the source change",
+        "Re-runs the freshness test"
+      ]
+    }
+  ]
+}

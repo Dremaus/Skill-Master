@@ -1,0 +1,22 @@
+{
+  "skill": "public-repo-privacy-gate",
+  "should_trigger": [
+    "Before I push these notes to the public GitHub repo, make sure nothing private is in them.",
+    "Add a CI check that blocks tokens, IPs and personal paths in our public docs."
+  ],
+  "should_not_trigger": [
+    "Make my GitHub repository private.",
+    "Write a privacy policy for my website."
+  ],
+  "tasks": [
+    {
+      "prompt": "Prepare a process for publishing internal runbooks as public docs.",
+      "checklist": [
+        "Generalises hosts, IPs, paths and names while writing",
+        "Uses a local, uncommitted deny-list for private terms",
+        "Scans files and commit metadata before push",
+        "Adds generic scanning and secret scanning to CI"
+      ]
+    }
+  ]
+}

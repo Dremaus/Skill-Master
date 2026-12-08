@@ -1,0 +1,22 @@
+{
+  "skill": "pr-deploy-rollback-section",
+  "should_trigger": [
+    "Write the PR description for this deploy change with a rollback plan.",
+    "Check whether these PR bodies have deploy and rollback sections before the owner merges."
+  ],
+  "should_not_trigger": [
+    "Write release notes for an App Store update.",
+    "Summarize this blog post."
+  ],
+  "tasks": [
+    {
+      "prompt": "Write a PR description for a change that adds a new env variable and restarts two containers on the server.",
+      "checklist": [
+        "Has a Deploy section naming the env change and the restart",
+        "Has a Verify section with concrete checks",
+        "Has a Rollback section covering the env variable and restart, not only git revert",
+        "Flags manual steps clearly"
+      ]
+    }
+  ]
+}

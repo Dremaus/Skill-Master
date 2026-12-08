@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T22:42:36.267Z",
+  "generatedAt": "2026-12-07T22:43:07.857Z",
   "catalogVersion": 1,
-  "totalSkills": 2135,
+  "totalSkills": 2158,
   "totalSources": 25,
   "activeSources": 25,
-  "vendoredSkills": 416,
+  "vendoredSkills": 439,
   "remoteSkills": 1719,
-  "totalBytes": 199178578,
-  "withScripts": 461,
+  "totalBytes": 199302623,
+  "withScripts": 465,
   "withReferences": 858,
   "duplicateSkills": 183,
   "bySource": [
@@ -54,18 +54,18 @@
       "vendored": true
     },
     {
+      "id": "dremaus-ops",
+      "name": "Dremaus ops skills",
+      "count": 48,
+      "license": "MIT",
+      "vendored": true
+    },
+    {
       "id": "blender-skills",
       "name": "Blender Skills",
       "count": 28,
       "license": "MIT",
       "vendored": false
-    },
-    {
-      "id": "dremaus-ops",
-      "name": "Dremaus ops skills",
-      "count": 25,
-      "license": "MIT",
-      "vendored": true
     },
     {
       "id": "cloudflare",
@@ -209,7 +209,7 @@
     },
     {
       "tag": "data",
-      "count": 374
+      "count": 377
     },
     {
       "tag": "ecc",
@@ -221,7 +221,7 @@
     },
     {
       "tag": "llm",
-      "count": 275
+      "count": 279
     },
     {
       "tag": "orchestration",
@@ -229,7 +229,7 @@
     },
     {
       "tag": "cloud",
-      "count": 255
+      "count": 256
     },
     {
       "tag": "knowledge-work",
@@ -237,19 +237,19 @@
     },
     {
       "tag": "research",
-      "count": 232
+      "count": 234
     },
     {
       "tag": "gpu",
-      "count": 213
+      "count": 214
     },
     {
       "tag": "writing",
-      "count": 206
+      "count": 208
     },
     {
       "tag": "design",
-      "count": 202
+      "count": 204
     },
     {
       "tag": "microsoft",
@@ -257,15 +257,15 @@
     },
     {
       "tag": "testing",
-      "count": 173
-    },
-    {
-      "tag": "sales",
-      "count": 156
+      "count": 181
     },
     {
       "tag": "security",
-      "count": 155
+      "count": 159
+    },
+    {
+      "tag": "sales",
+      "count": 157
     },
     {
       "tag": "devops",
@@ -277,11 +277,15 @@
     },
     {
       "tag": "docker",
-      "count": 111
+      "count": 112
     },
     {
       "tag": "python",
       "count": 107
+    },
+    {
+      "tag": "dremaus",
+      "count": 102
     },
     {
       "tag": "mcp",
@@ -290,10 +294,6 @@
     {
       "tag": "legal",
       "count": 80
-    },
-    {
-      "tag": "dremaus",
-      "count": 79
     },
     {
       "tag": "product",
@@ -316,6 +316,10 @@
       "count": 59
     },
     {
+      "tag": "iot",
+      "count": 57
+    },
+    {
       "tag": "assistant",
       "count": 54
     },
@@ -336,8 +340,36 @@
       "count": 49
     },
     {
+      "tag": "ci",
+      "count": 48
+    },
+    {
+      "tag": "git",
+      "count": 48
+    },
+    {
+      "tag": "homelab",
+      "count": 48
+    },
+    {
+      "tag": "ops",
+      "count": 48
+    },
+    {
+      "tag": "privacy",
+      "count": 48
+    },
+    {
+      "tag": "reports",
+      "count": 48
+    },
+    {
       "tag": "typescript",
-      "count": 47
+      "count": 48
+    },
+    {
+      "tag": "windows",
+      "count": 48
     },
     {
       "tag": "java",
@@ -349,15 +381,11 @@
     },
     {
       "tag": "frontend",
-      "count": 39
+      "count": 40
     },
     {
       "tag": "finance",
-      "count": 36
-    },
-    {
-      "tag": "iot",
-      "count": 34
+      "count": 37
     },
     {
       "tag": "kubernetes",
@@ -366,34 +394,6 @@
     {
       "tag": "planning",
       "count": 31
-    },
-    {
-      "tag": "3d",
-      "count": 28
-    },
-    {
-      "tag": "animation",
-      "count": 28
-    },
-    {
-      "tag": "blender",
-      "count": 28
-    },
-    {
-      "tag": "game-assets",
-      "count": 28
-    },
-    {
-      "tag": "modeling",
-      "count": 28
-    },
-    {
-      "tag": "rendering",
-      "count": 28
-    },
-    {
-      "tag": "ci",
-      "count": 25
     }
   ],
   "missingSources": [],
