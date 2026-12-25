@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T22:43:55.514Z",
-  "totalSkills": 2218,
+  "generatedAt": "2026-12-25T00:28:28.535Z",
+  "totalSkills": 2344,
   "sources": [
     {
       "id": "nvidia",
@@ -16,9 +16,9 @@
       ],
       "vendored": false,
       "vendorPath": null,
-      "skillCount": 551,
-      "sizeBytes": 88427971,
-      "withScripts": 202,
+      "skillCount": 573,
+      "sizeBytes": 92200564,
+      "withScripts": 206,
       "status": "active",
       "enabled": true
     },
@@ -37,8 +37,8 @@
       ],
       "vendored": false,
       "vendorPath": null,
-      "skillCount": 536,
-      "sizeBytes": 36625117,
+      "skillCount": 552,
+      "sizeBytes": 38540359,
       "withScripts": 129,
       "status": "active",
       "enabled": true
@@ -78,8 +78,8 @@
       ],
       "vendored": false,
       "vendorPath": null,
-      "skillCount": 252,
-      "sizeBytes": 9204637,
+      "skillCount": 256,
+      "sizeBytes": 9247556,
       "withScripts": 5,
       "status": "active",
       "enabled": true
@@ -98,9 +98,9 @@
       ],
       "vendored": false,
       "vendorPath": null,
-      "skillCount": 202,
-      "sizeBytes": 12155350,
-      "withScripts": 32,
+      "skillCount": 203,
+      "sizeBytes": 12421266,
+      "withScripts": 33,
       "status": "active",
       "enabled": true
     },
@@ -150,8 +150,33 @@
       "vendored": true,
       "vendorPath": "skills/dremaus",
       "skillCount": 54,
-      "sizeBytes": 67318,
+      "sizeBytes": 64812,
       "withScripts": 0,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "marketingskills",
+      "name": "Corey Haines Marketing Skills",
+      "description": "53 marketing skills for SEO, AI SEO, CRO, copywriting, ads, analytics, onboarding, pricing, ASO and growth, with reference files.",
+      "homepage": "https://github.com/coreyhaines31/marketingskills",
+      "repo": "https://github.com/coreyhaines31/marketingskills.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/LICENSE",
+      "tags": [
+        "marketingskills",
+        "marketing",
+        "seo",
+        "cro",
+        "copywriting",
+        "aso"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 53,
+      "sizeBytes": 4958004,
+      "withScripts": 4,
       "status": "active",
       "enabled": true
     },
@@ -175,8 +200,32 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 28,
-      "sizeBytes": 736742,
-      "withScripts": 27,
+      "sizeBytes": 1208936,
+      "withScripts": 28,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "addyosmani",
+      "name": "Addy Osmani Agent Skills",
+      "description": "26 engineering skills for coding agents: planning, specs, TDD, code review, debugging, performance, accessibility, security, CI/CD, documentation and shipping.",
+      "homepage": "https://github.com/addyosmani/agent-skills",
+      "repo": "https://github.com/addyosmani/agent-skills.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/LICENSE",
+      "tags": [
+        "addyosmani",
+        "engineering",
+        "agent-skills",
+        "tdd",
+        "code-review"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 26,
+      "sizeBytes": 612791,
+      "withScripts": 3,
       "status": "active",
       "enabled": true
     },
@@ -194,8 +243,8 @@
       ],
       "vendored": false,
       "vendorPath": null,
-      "skillCount": 24,
-      "sizeBytes": 790186,
+      "skillCount": 25,
+      "sizeBytes": 804337,
       "withScripts": 1,
       "status": "active",
       "enabled": true
@@ -214,8 +263,8 @@
       ],
       "vendored": false,
       "vendorPath": null,
-      "skillCount": 20,
-      "sizeBytes": 374657,
+      "skillCount": 21,
+      "sizeBytes": 397873,
       "withScripts": 4,
       "status": "active",
       "enabled": true
@@ -236,7 +285,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 19,
-      "sizeBytes": 12798287,
+      "sizeBytes": 13260020,
       "withScripts": 11,
       "status": "active",
       "enabled": true
@@ -256,7 +305,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 18,
-      "sizeBytes": 1093328,
+      "sizeBytes": 1070583,
       "withScripts": 6,
       "status": "active",
       "enabled": true
@@ -279,7 +328,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 16,
-      "sizeBytes": 334524,
+      "sizeBytes": 350543,
       "withScripts": 3,
       "status": "active",
       "enabled": true
@@ -303,7 +352,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 15,
-      "sizeBytes": 436659,
+      "sizeBytes": 467368,
       "withScripts": 3,
       "status": "active",
       "enabled": true
@@ -326,7 +375,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 9,
-      "sizeBytes": 87802,
+      "sizeBytes": 87988,
       "withScripts": 2,
       "status": "active",
       "enabled": true
@@ -346,7 +395,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 9,
-      "sizeBytes": 1459424,
+      "sizeBytes": 1459463,
       "withScripts": 1,
       "status": "active",
       "enabled": true
@@ -366,7 +415,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 8,
-      "sizeBytes": 74738,
+      "sizeBytes": 76175,
       "withScripts": 0,
       "status": "active",
       "enabled": true
@@ -410,6 +459,28 @@
       "vendorPath": "skills/rea",
       "skillCount": 6,
       "sizeBytes": 302920,
+      "withScripts": 0,
+      "status": "active",
+      "enabled": true
+    },
+    {
+      "id": "gstack",
+      "name": "gstack careful and review",
+      "description": "Two safety and review skills from garrytan/gstack: careful (ask before destructive commands) and review (pre-landing PR review). Scripts and hooks are excluded.",
+      "homepage": "https://github.com/garrytan/gstack",
+      "repo": "https://github.com/garrytan/gstack.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/garrytan/gstack/blob/5611d0e8462d4458d7eb7e8c04a7bace20eefe23/LICENSE",
+      "tags": [
+        "gstack",
+        "review",
+        "safety"
+      ],
+      "vendored": false,
+      "vendorPath": null,
+      "skillCount": 2,
+      "sizeBytes": 70280,
       "withScripts": 0,
       "status": "active",
       "enabled": true
@@ -516,7 +587,7 @@
       "vendored": false,
       "vendorPath": null,
       "skillCount": 1,
-      "sizeBytes": 127109,
+      "sizeBytes": 161959,
       "withScripts": 1,
       "status": "active",
       "enabled": true

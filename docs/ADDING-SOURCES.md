@@ -89,6 +89,10 @@ Some repositories keep fixture skills under `test/` or `tests/`. Add:
 
 The indexer skips those directory names at any depth.
 
+## Name collisions across sources
+
+If a new source has skill names that already exist in another source, set `"prefixCollisions": true` on the source entry. The indexer keeps the earlier source's install name and prefixes colliding skills with the new source ID (for example `marketingskills-seo-audit`). Catalog IDs stay source-scoped.
+
 ## Add a vendored source
 
 Vendoring makes a source work offline and ships its files in git. Only do this for small, permissively licensed collections.

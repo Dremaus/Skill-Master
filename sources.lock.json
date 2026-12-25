@@ -188,7 +188,38 @@
       "sparse": [
         "skills/**"
       ]
+    },
+    "addyosmani": {
+      "repo": "https://github.com/addyosmani/agent-skills.git",
+      "ref": "main",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "syncedAt": "2026-12-25T00:25:02.016Z",
+      "license": "MIT",
+      "sparse": [
+        "skills/**"
+      ]
+    },
+    "marketingskills": {
+      "repo": "https://github.com/coreyhaines31/marketingskills.git",
+      "ref": "main",
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "syncedAt": "2026-12-25T00:25:11.076Z",
+      "license": "MIT",
+      "sparse": [
+        "skills/**"
+      ]
+    },
+    "gstack": {
+      "repo": "https://github.com/garrytan/gstack.git",
+      "ref": "main",
+      "commit": "5611d0e8462d4458d7eb7e8c04a7bace20eefe23",
+      "syncedAt": "2026-12-25T00:25:17.840Z",
+      "license": "MIT",
+      "sparse": [
+        "careful/SKILL.md",
+        "review/**"
+      ]
     }
   },
-  "generatedAt": "2026-12-07T17:39:51.775Z"
+  "generatedAt": "2026-12-25T00:25:17.846Z"
 }

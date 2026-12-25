@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.0 — 2026-12-25
+
+- Added `addyosmani/agent-skills` (26 skills): planning, specs, TDD, code review, debugging, performance, accessibility, security, CI/CD, documentation and shipping.
+- Added `coreyhaines31/marketingskills` (53 skills): SEO, AI SEO, CRO, copywriting, ads, analytics, onboarding, pricing, ASO and growth, including per-skill `references/` directories.
+- Added `garrytan/gstack` (2 skills: `careful` and `review`) with sparse checkout limited to `careful/SKILL.md` and `review/**`; gstack scripts and hooks are not fetched.
+- Verified the MIT `LICENSE` file for all three sources at the pinned commits and recorded them in `NOTICE.md`.
+- Added an opt-in `prefixCollisions` source option; 5 colliding install names are prefixed with their source ID (`addyosmani-test-driven-development`, `marketingskills-content-strategy`, `marketingskills-customer-research`, `marketingskills-onboarding`, `marketingskills-seo-audit`).
+- Catalog is now 2,344 skills from 28 active sources. Refreshing the catalog at the existing pinned commits also picked up 45 upstream skills added since the previous index.
+
 ## 1.3.0 — 2026-12-02
 
 - Added `el4cteo/blender-skills` (28 skills): modeling, sculpting, retopology, UVs, rigging, animation, clothing, hair, materials, lighting, rendering, geometry nodes, simulation, asset QA and game export pipelines.
