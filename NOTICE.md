@@ -40,6 +40,9 @@ These repositories are cloned into `.cache/sources/` at the commit recorded in `
 | Home Assistant Core | https://github.com/home-assistant/core | Apache-2.0 | |
 | Superpowers | https://github.com/obra/superpowers | MIT | |
 | Blender Skills | https://github.com/el4cteo/blender-skills | MIT | |
+| Addy Osmani Agent Skills | https://github.com/addyosmani/agent-skills | MIT | LICENSE verified at pinned commit `702dac3bb2282d8c88c003acb15070e21331cd08`. |
+| Corey Haines Marketing Skills | https://github.com/coreyhaines31/marketingskills | MIT | LICENSE verified at pinned commit `52e78c716af775e50b80f72025413872aa0b09b5`. Includes per-skill `references/` directories. |
+| gstack careful and review | https://github.com/garrytan/gstack | MIT | LICENSE verified at pinned commit `5611d0e8462d4458d7eb7e8c04a7bace20eefe23`. Sparse checkout is limited to `careful/SKILL.md` and `review/**`; scripts and hooks are excluded. |
 | Scraping APIs for Developers | https://github.com/cporter202/scraping-apis-for-dev | NOASSERTION | Repository no longer publicly reachable; disabled. |
 
 ## Live registry

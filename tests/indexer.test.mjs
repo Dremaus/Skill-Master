@@ -63,3 +63,54 @@ test('reports missing sources without failing the build', async (t) => {
   assert.equal(catalog.stats.totalSkills, 0);
   assert.equal(catalog.missingSources[0].id, 'demo');
 });
+
+test('prefixes cross-source install names when prefixCollisions is enabled', async (t) => {
+  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'skill-master-collisions-'));
+  t.after(() => fs.rm(root, { recursive: true, force: true }));
+  for (const source of ['first', 'second']) {
+    const dir = path.join(root, 'skills', source, 'shared');
+    await fs.mkdir(dir, { recursive: true });
+    await fs.writeFile(path.join(dir, 'SKILL.md'), [
+      '---',
+      'name: shared',
+      `description: Shared skill in ${source}.`,
+      'license: MIT',
+      '---',
+      '',
+      `# ${source}`
+    ].join('\n'));
+  }
+  await fs.writeFile(path.join(root, 'sources.json'), JSON.stringify({
+    version: 1,
+    sources: [
+      {
+        id: 'first',
+        name: 'First',
+        homepage: 'https://example.test',
+        repo: 'https://example.test/first.git',
+        ref: 'main',
+        license: 'MIT',
+        vendorPath: 'skills/first',
+        tags: ['fixture'],
+        enabled: true
+      },
+      {
+        id: 'second',
+        name: 'Second',
+        homepage: 'https://example.test',
+        repo: 'https://example.test/second.git',
+        ref: 'main',
+        license: 'MIT',
+        vendorPath: 'skills/second',
+        prefixCollisions: true,
+        tags: ['fixture'],
+        enabled: true
+      }
+    ]
+  }, null, 2));
+
+  const catalog = await buildCatalog(root);
+  const byId = new Map(catalog.skills.map((skill) => [skill.id, skill]));
+  assert.equal(byId.get('first/shared').installName, 'shared');
+  assert.equal(byId.get('second/shared').installName, 'second-shared');
+});

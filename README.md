@@ -37,31 +37,31 @@ Wszystkie zdalne źródła są przypięte do konkretnych commitów w `sources.lo
 ## What is inside
 
 <!-- STATS:START -->
-**2,218 skills** from **25 active sources**.
+**2,344 skills** from **28 active sources**.
 
 | Metric | Value |
 |---|---:|
-| Skills | 2,218 |
-| Active sources | 25 |
+| Skills | 2,344 |
+| Active sources | 28 |
 | Vendored (offline) | 499 |
-| Pinned / fetched | 1,719 |
-| Skills with scripts | 488 |
-| Skills with references | 858 |
-| Indexed size | 190 MB |
-| Catalog generated | 2026-12-07T22:43:55.514Z |
+| Pinned / fetched | 1,845 |
+| Skills with scripts | 501 |
+| Skills with references | 948 |
+| Indexed size | 203 MB |
+| Catalog generated | 2026-12-25T00:28:28.535Z |
 
 | Top sources | Skills |
 |---|---:|
-| NVIDIA Skills | 551 |
-| OpenAI Plugins | 536 |
+| NVIDIA Skills | 573 |
+| OpenAI Plugins | 552 |
 | Everything Claude Code (ECC) | 328 |
-| Anthropic Knowledge Work Plugins | 252 |
-| Microsoft Skills | 202 |
+| Anthropic Knowledge Work Plugins | 256 |
+| Microsoft Skills | 203 |
 | Dremaus ops skills | 108 |
 | Dremaus assistant skills | 54 |
+| Corey Haines Marketing Skills | 53 |
 | Blender Skills | 28 |
-| Cloudflare Skills | 24 |
-| AWS CLI Agent Orchestrator | 20 |
+| Addy Osmani Agent Skills | 26 |
 <!-- STATS:END -->
 
 ## Quick start
@@ -149,16 +149,18 @@ Every command supports `--json` for scripting.
 <!-- SOURCES:START -->
 | Source | Skills | License | Mode | Upstream |
 |---|---:|---|---|---|
-| NVIDIA Skills | 551 | Apache-2.0 | pinned fetch | [nvidia](https://github.com/NVIDIA/skills) |
-| OpenAI Plugins | 536 | NOASSERTION | pinned fetch | [openai](https://github.com/openai/plugins) |
+| NVIDIA Skills | 573 | Apache-2.0 | pinned fetch | [nvidia](https://github.com/NVIDIA/skills) |
+| OpenAI Plugins | 552 | NOASSERTION | pinned fetch | [openai](https://github.com/openai/plugins) |
 | Everything Claude Code (ECC) | 328 | MIT | vendored | [ecc](https://github.com/affaan-m/ECC) |
-| Anthropic Knowledge Work Plugins | 252 | Apache-2.0 | pinned fetch | [knowledge-work](https://github.com/anthropics/knowledge-work-plugins) |
-| Microsoft Skills | 202 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
+| Anthropic Knowledge Work Plugins | 256 | Apache-2.0 | pinned fetch | [knowledge-work](https://github.com/anthropics/knowledge-work-plugins) |
+| Microsoft Skills | 203 | MIT | pinned fetch | [microsoft](https://github.com/microsoft/skills) |
 | Dremaus ops skills | 108 | MIT | vendored | [dremaus-ops](https://github.com/Dremaus/Skill-Master) |
 | Dremaus assistant skills | 54 | MIT | vendored | [dremaus](https://github.com/Dremaus/Skill-Master) |
+| Corey Haines Marketing Skills | 53 | MIT | pinned fetch | [marketingskills](https://github.com/coreyhaines31/marketingskills) |
 | Blender Skills | 28 | MIT | pinned fetch | [blender-skills](https://github.com/el4cteo/blender-skills) |
-| Cloudflare Skills | 24 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
-| AWS CLI Agent Orchestrator | 20 | Apache-2.0 | pinned fetch | [aws-cao](https://github.com/awslabs/cli-agent-orchestrator) |
+| Addy Osmani Agent Skills | 26 | MIT | pinned fetch | [addyosmani](https://github.com/addyosmani/agent-skills) |
+| Cloudflare Skills | 25 | Apache-2.0 | pinned fetch | [cloudflare](https://github.com/cloudflare/skills) |
+| AWS CLI Agent Orchestrator | 21 | Apache-2.0 | pinned fetch | [aws-cao](https://github.com/awslabs/cli-agent-orchestrator) |
 | Anthropic Skills | 19 | NOASSERTION | pinned fetch | [anthropic-skills](https://github.com/anthropics/skills) |
 | Hugging Face Skills | 18 | Apache-2.0 | pinned fetch | [huggingface](https://github.com/huggingface/skills) |
 | Plannotator | 16 | Apache-2.0 | pinned fetch | [plannotator](https://github.com/backnotprop/plannotator) |
@@ -168,6 +170,7 @@ Every command supports `--json` for scripting.
 | Chrome DevTools MCP Skills | 8 | Apache-2.0 | pinned fetch | [chrome-devtools](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | Plannotator Effective HTML | 8 | MIT | pinned fetch | [effective-html](https://github.com/plannotator/effective-html) |
 | REA - Reverse Engineer Anything | 6 | MIT | vendored | [rea](https://github.com/morluto/rea) |
+| gstack careful and review | 2 | MIT | pinned fetch | [gstack](https://github.com/garrytan/gstack) |
 | Plannotator Write Better | 2 | MIT | pinned fetch | [write-better](https://github.com/plannotator/write-better) |
 | Anatomy | 1 | MIT | vendored | [anatomy](https://github.com/wheresryan22/anatomy) |
 | book-to-skill | 1 | MIT | vendored | [book-to-skill](https://github.com/virgiliojr94/book-to-skill) |

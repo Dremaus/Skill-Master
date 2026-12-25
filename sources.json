@@ -350,6 +350,47 @@
       "upstreamPath": "skills/dremaus-ops",
       "tags": ["dremaus", "ops", "homelab", "git", "ci", "windows", "iot", "reports", "privacy"],
       "enabled": true
+    },
+    {
+      "id": "addyosmani",
+      "name": "Addy Osmani Agent Skills",
+      "description": "26 engineering skills for coding agents: planning, specs, TDD, code review, debugging, performance, accessibility, security, CI/CD, documentation and shipping.",
+      "homepage": "https://github.com/addyosmani/agent-skills",
+      "repo": "https://github.com/addyosmani/agent-skills.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/LICENSE",
+      "sparse": ["skills/**"],
+      "prefixCollisions": true,
+      "tags": ["addyosmani", "engineering", "agent-skills", "tdd", "code-review"],
+      "enabled": true
+    },
+    {
+      "id": "marketingskills",
+      "name": "Corey Haines Marketing Skills",
+      "description": "53 marketing skills for SEO, AI SEO, CRO, copywriting, ads, analytics, onboarding, pricing, ASO and growth, with reference files.",
+      "homepage": "https://github.com/coreyhaines31/marketingskills",
+      "repo": "https://github.com/coreyhaines31/marketingskills.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/LICENSE",
+      "sparse": ["skills/**"],
+      "prefixCollisions": true,
+      "tags": ["marketingskills", "marketing", "seo", "cro", "copywriting", "aso"],
+      "enabled": true
+    },
+    {
+      "id": "gstack",
+      "name": "gstack careful and review",
+      "description": "Two safety and review skills from garrytan/gstack: careful (ask before destructive commands) and review (pre-landing PR review). Scripts and hooks are excluded.",
+      "homepage": "https://github.com/garrytan/gstack",
+      "repo": "https://github.com/garrytan/gstack.git",
+      "ref": "main",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/garrytan/gstack/blob/5611d0e8462d4458d7eb7e8c04a7bace20eefe23/LICENSE",
+      "sparse": ["careful/SKILL.md", "review/**"],
+      "tags": ["gstack", "review", "safety"],
+      "enabled": true
     }
 
   ]

@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-07T22:43:55.514Z",
+  "generatedAt": "2026-12-25T00:28:28.535Z",
   "catalogVersion": 1,
-  "totalSkills": 2218,
-  "totalSources": 25,
-  "activeSources": 25,
+  "totalSkills": 2344,
+  "totalSources": 28,
+  "activeSources": 28,
   "vendoredSkills": 499,
-  "remoteSkills": 1719,
-  "totalBytes": 199693249,
-  "withScripts": 488,
-  "withReferences": 858,
-  "duplicateSkills": 183,
+  "remoteSkills": 1845,
+  "totalBytes": 212360277,
+  "withScripts": 501,
+  "withReferences": 948,
+  "duplicateSkills": 199,
   "bySource": [
     {
       "id": "nvidia",
       "name": "NVIDIA Skills",
-      "count": 551,
+      "count": 573,
       "license": "Apache-2.0",
       "vendored": false
     },
     {
       "id": "openai",
       "name": "OpenAI Plugins",
-      "count": 536,
+      "count": 552,
       "license": "NOASSERTION",
       "vendored": false
     },
@@ -35,14 +35,14 @@
     {
       "id": "knowledge-work",
       "name": "Anthropic Knowledge Work Plugins",
-      "count": 252,
+      "count": 256,
       "license": "Apache-2.0",
       "vendored": false
     },
     {
       "id": "microsoft",
       "name": "Microsoft Skills",
-      "count": 202,
+      "count": 203,
       "license": "MIT",
       "vendored": false
     },
@@ -61,6 +61,13 @@
       "vendored": true
     },
     {
+      "id": "marketingskills",
+      "name": "Corey Haines Marketing Skills",
+      "count": 53,
+      "license": "MIT",
+      "vendored": false
+    },
+    {
       "id": "blender-skills",
       "name": "Blender Skills",
       "count": 28,
@@ -68,16 +75,23 @@
       "vendored": false
     },
     {
+      "id": "addyosmani",
+      "name": "Addy Osmani Agent Skills",
+      "count": 26,
+      "license": "MIT",
+      "vendored": false
+    },
+    {
       "id": "cloudflare",
       "name": "Cloudflare Skills",
-      "count": 24,
+      "count": 25,
       "license": "Apache-2.0",
       "vendored": false
     },
     {
       "id": "aws-cao",
       "name": "AWS CLI Agent Orchestrator",
-      "count": 20,
+      "count": 21,
       "license": "Apache-2.0",
       "vendored": false
     },
@@ -145,6 +159,13 @@
       "vendored": true
     },
     {
+      "id": "gstack",
+      "name": "gstack careful and review",
+      "count": 2,
+      "license": "MIT",
+      "vendored": false
+    },
+    {
       "id": "write-better",
       "name": "Plannotator Write Better",
       "count": 2,
@@ -197,19 +218,19 @@
   "topTags": [
     {
       "tag": "official",
-      "count": 807
+      "count": 827
     },
     {
       "tag": "nvidia",
-      "count": 551
+      "count": 573
     },
     {
       "tag": "openai",
-      "count": 536
+      "count": 552
     },
     {
       "tag": "data",
-      "count": 394
+      "count": 416
     },
     {
       "tag": "ecc",
@@ -217,11 +238,11 @@
     },
     {
       "tag": "ml",
-      "count": 300
+      "count": 309
     },
     {
       "tag": "llm",
-      "count": 295
+      "count": 303
     },
     {
       "tag": "orchestration",
@@ -229,51 +250,55 @@
     },
     {
       "tag": "cloud",
-      "count": 257
+      "count": 260
     },
     {
       "tag": "knowledge-work",
-      "count": 252
+      "count": 256
     },
     {
       "tag": "research",
-      "count": 238
+      "count": 244
     },
     {
       "tag": "writing",
-      "count": 218
+      "count": 235
     },
     {
       "tag": "gpu",
-      "count": 214
-    },
-    {
-      "tag": "design",
-      "count": 205
-    },
-    {
-      "tag": "microsoft",
-      "count": 202
+      "count": 227
     },
     {
       "tag": "testing",
-      "count": 190
+      "count": 215
+    },
+    {
+      "tag": "design",
+      "count": 212
+    },
+    {
+      "tag": "microsoft",
+      "count": 203
     },
     {
       "tag": "security",
-      "count": 163
+      "count": 186
+    },
+    {
+      "tag": "sales",
+      "count": 171
     },
     {
       "tag": "dremaus",
       "count": 162
     },
     {
-      "tag": "sales",
-      "count": 159
+      "tag": "devops",
+      "count": 157
     },
     {
-      "tag": "devops",
-      "count": 154
+      "tag": "performance",
+      "count": 123
     },
     {
       "tag": "iot",
@@ -281,15 +306,7 @@
     },
     {
       "tag": "docker",
-      "count": 116
-    },
-    {
-      "tag": "performance",
-      "count": 113
-    },
-    {
-      "tag": "python",
-      "count": 110
+      "count": 115
     },
     {
       "tag": "ci",
@@ -320,20 +337,28 @@
       "count": 108
     },
     {
-      "tag": "legal",
-      "count": 84
+      "tag": "python",
+      "count": 107
     },
     {
-      "tag": "mcp",
-      "count": 82
+      "tag": "marketing",
+      "count": 102
     },
     {
       "tag": "product",
-      "count": 81
+      "count": 91
+    },
+    {
+      "tag": "legal",
+      "count": 90
+    },
+    {
+      "tag": "mcp",
+      "count": 86
     },
     {
       "tag": "architecture",
-      "count": 77
+      "count": 78
     },
     {
       "tag": "mobile",
@@ -341,7 +366,7 @@
     },
     {
       "tag": "browser",
-      "count": 66
+      "count": 68
     },
     {
       "tag": "react",
@@ -360,40 +385,36 @@
       "count": 54
     },
     {
-      "tag": "swift",
+      "tag": "aso",
+      "count": 53
+    },
+    {
+      "tag": "copywriting",
+      "count": 53
+    },
+    {
+      "tag": "cro",
+      "count": 53
+    },
+    {
+      "tag": "marketingskills",
+      "count": 53
+    },
+    {
+      "tag": "seo",
       "count": 53
     },
     {
       "tag": "database",
-      "count": 50
+      "count": 52
+    },
+    {
+      "tag": "swift",
+      "count": 52
     },
     {
       "tag": "typescript",
-      "count": 48
-    },
-    {
-      "tag": "java",
-      "count": 46
-    },
-    {
-      "tag": "marketing",
-      "count": 43
-    },
-    {
-      "tag": "frontend",
-      "count": 41
-    },
-    {
-      "tag": "finance",
-      "count": 37
-    },
-    {
-      "tag": "kubernetes",
-      "count": 33
-    },
-    {
-      "tag": "planning",
-      "count": 31
+      "count": 49
     }
   ],
   "missingSources": [],
