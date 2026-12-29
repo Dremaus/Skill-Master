@@ -27,6 +27,8 @@ Every claim in a report needs a pointer to evidence; claims without one are rewr
 
 ## Pitfalls
 
+- An assistant says it keeps working in the background or that a workflow will publish a site. Check commit times, CI conclusions, the hosting status API and the last tool-call time; a workflow file is not a deployment, and a write logged as ok without a matching commit is a failed write.
+
 - Docs describing mechanisms that are only planned.
 - Fake test references that look plausible.
 

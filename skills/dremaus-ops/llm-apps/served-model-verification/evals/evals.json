@@ -1,0 +1,23 @@
+{
+  "skill": "served-model-verification",
+  "should_trigger": [
+    "The footer says NVIDIA even though I switched the model.",
+    "Which model is actually working on this task right now?"
+  ],
+  "should_not_trigger": [
+    "Which model is the best?",
+    "How do I switch models in my app?"
+  ],
+  "tasks": [
+    {
+      "prompt": "A user changed the model to automatic, but the chat footer still shows the old NVIDIA model, and the cost report lists it too. What do you change?",
+      "checklist": [
+        "Separates requested, routed and served model",
+        "Returns served model per response and step",
+        "UI shows the served model",
+        "Usage records use the served model",
+        "Tests a forced failover"
+      ]
+    }
+  ]
+}

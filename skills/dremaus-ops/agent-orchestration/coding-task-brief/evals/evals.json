@@ -1,0 +1,23 @@
+{
+  "skill": "coding-task-brief",
+  "should_trigger": [
+    "Write a brief for our background coding agent to fix this bug.",
+    "The agent's PR came back with 82 failing tests; rewrite the task."
+  ],
+  "should_not_trigger": [
+    "Write a Jira ticket for a designer.",
+    "What is a good pull request description?"
+  ],
+  "tasks": [
+    {
+      "prompt": "Your coding agent returned a change where the reviewer says the brief asked to delete a file that never existed. Write the corrected brief structure.",
+      "checklist": [
+        "Starts with evidence and root cause",
+        "Uses only verified paths",
+        "Lists exact test commands that must pass",
+        "Has an out-of-scope list",
+        "Mentions fixing the brief when it caused the failure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "skill": "privacy-aware-provider-routing",
+  "should_trigger": [
+    "My assistant asks for paid consent every time it reads Gmail in free mode.",
+    "Free mode works for chat but returns 409 after the calendar tool runs.",
+    "Users can choose a model for the mail assistant that is not allowed to see Gmail data.",
+    "Filter the model dropdown to providers that don't train on data."
+  ],
+  "should_not_trigger": [
+    "Pick the cheapest LLM provider for my startup.",
+    "How do I add a new provider API key?",
+    "Build a searchable dropdown component.",
+    "Which LLM provider has the best privacy policy?"
+  ],
+  "tasks": [
+    {
+      "prompt": "In free mode the assistant fails with paid_consent_required right after reading the user's mail. Free providers: two that may train on data. Privacy-allowed providers include one with a free tier. How do you diagnose and fix it?",
+      "checklist": [
+        "Computes the intersection of free and privacy-allowed sets",
+        "Verifies the account's real plan instead of assuming",
+        "Proposes a per-account flag rather than a global change",
+        "Keeps the privacy filter unchanged",
+        "Adds a regression test for both cases"
+      ]
+    }
+  ]
+}

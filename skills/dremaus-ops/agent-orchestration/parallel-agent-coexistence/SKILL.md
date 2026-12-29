@@ -28,6 +28,8 @@ Assume the other agent is right about its own files; coordinate through the user
 
 ## Pitfalls
 
+- Two sessions with the same title on the same worktree (for example one restarted by the owner in a desktop app on another model). List processes for the folder before starting; stop only your own and queue the next stage on the other session's commit.
+
 - Deleting a branch that is the only reference to the other agent's commits.
 - Fixing their failing test inside your PR without telling anyone.
 

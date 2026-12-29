@@ -1,6 +1,6 @@
 # Dremaus ops skills
 
-108 skills distilled from real Claude Code working sessions (home server,
+116 skills distilled from real Claude Code working sessions (home server,
 Cloudflare edge, git/CI, agent orchestration, Windows, web apps, reports, edge IoT,
 debugging and privacy). Every example is generalised: no hosts, addresses, names or
 customer data from the original sessions.
@@ -75,14 +75,16 @@ customer data from the original sessions.
 | [upstream-pr-from-fork](git-ci/upstream-pr-from-fork/SKILL.md) | Open pull requests to an upstream open-source project from a fork: find the right base branch, ship only the parts that apply to it, handle async fork creati... | - | routing 4/4, task 1/1 |
 | [worktree-lifecycle-windows](git-ci/worktree-lifecycle-windows/SKILL.md) | Create, bootstrap and remove git worktrees for parallel PRs, including Windows file-lock failures, deleted branches under a live worktree and missing depende... | - | routing 4/4, task 1/1 |
 
-### Agent orchestration and session hygiene (14)
+### Agent orchestration and session hygiene (17)
 
 | Skill | What it does | Scripts | Evals |
 | --- | --- | --- | --- |
 | [agent-claim-audit](agent-orchestration/agent-claim-audit/SKILL.md) | Before reporting work as done, audit your own or another agent's claims: tests that were really run, mechanisms that exist in code, numbers that still hold a... | - | routing 4/4, task 1/1 |
 | [agent-report-review-followup](agent-orchestration/agent-report-review-followup/SKILL.md) | Review a report written by another coding agent, separate verified facts from claims, check the claims that matter, and write the next prompt for that agent. | - | routing 4/4, task 1/1 |
+| [coding-task-brief](agent-orchestration/coding-task-brief/SKILL.md) | Write a task brief for an autonomous coding agent that it can finish and a reviewer can accept on the first pass: evidence, exact steps, tests to run before... | - | not run |
 | [consent-scope-tracking](agent-orchestration/consent-scope-tracking/SKILL.md) | Record exactly what the owner approved ("merge and deploy everything green", "you may write to that device") and apply it only to that scope and time, includ... | - | routing 4/4, task 1/1 |
 | [external-model-test-prompt](agent-orchestration/external-model-test-prompt/SKILL.md) | Write a prompt that asks another model or agent to run and test your change independently and report back in a fixed format, with a verdict, exact commands,... | - | routing 4/4, task 1/1 |
+| [harness-gap-diagnosis](agent-orchestration/harness-gap-diagnosis/SKILL.md) | When a delegated agent fails or produces weak work, look for the missing capability or wrong default in the agent harness (tools, limits, mode, permissions)... | - | not run |
 | [owner-status-report-nontechnical](agent-orchestration/owner-status-report-nontechnical/SKILL.md) | Report progress to a busy, non-technical owner reading on a phone: what changed, what works now, what they must click or decide, and what is not verified, in... | - | routing 4/4, task 1/1 |
 | [owning-mistakes-under-pressure](agent-orchestration/owning-mistakes-under-pressure/SKILL.md) | Recover trust after a wrong conclusion or a failed step, especially with an angry user doing physical work: state the error plainly, give the corrected fact... | - | routing 4/4, task 1/1 |
 | [parallel-agent-coexistence](agent-orchestration/parallel-agent-coexistence/SKILL.md) | Share a machine or repository with another agent working at the same time: divide files, ports and branches, detect their activity, never revert their commit... | - | routing 4/4, task 1/1 |
@@ -92,6 +94,7 @@ customer data from the original sessions.
 | [skill-catalog-selection](agent-orchestration/skill-catalog-selection/SKILL.md) | Select a useful subset of skills from a big catalog for one project: map project tasks to skills, prefer skills with tests and clear triggers, avoid overlapp... | - | routing 4/4, task 1/1 |
 | [skill-usage-evidence-audit](agent-orchestration/skill-usage-evidence-audit/SKILL.md) | Produce an honest audit of which agent skills were applied in a task, each with file and pattern evidence, instead of listing skill names to reach a quota. | - | routing 4/4, task 1/1 |
 | [sqlite-readonly-agent-monitor](agent-orchestration/sqlite-readonly-agent-monitor/SKILL.md) | Watch the progress of a local agent application (sessions, messages, status) by reading its SQLite database strictly read-only from a snapshot copy, so the r... | `ro-query.mjs` | routing 4/4, task 1/1 |
+| [subagent-capacity-fallback](agent-orchestration/subagent-capacity-fallback/SKILL.md) | Keep delegated agent sessions (OpenCode, Codex, other CLIs) moving when subscriptions, free quotas or providers run out: pick the model by task difficulty, d... | - | not run |
 | [ui-description-for-text-only-models](agent-orchestration/ui-description-for-text-only-models/SKILL.md) | Turn screens into precise text descriptions (layout, components, states, measurements, problems) so a text-only model or another agent without vision can imp... | - | routing 4/4, task 1/1 |
 
 ### Windows development pitfalls (9)
@@ -122,12 +125,13 @@ customer data from the original sessions.
 | [ssrf-ip-guard](web-apps/ssrf-ip-guard/SKILL.md) | Block server-side requests to private, loopback, link-local and metadata addresses after DNS resolution, including IPv4-mapped IPv6 addresses, redirects and... | `ip-guard.mjs` | routing 4/4, task 1/1 |
 | [website-verify-script](web-apps/website-verify-script/SKILL.md) | Write a small, deterministic verification script for a site: status codes, redirects, required text, absent text, headers and sitemap counts, with retries fo... | `verify-site.mjs` | routing 4/4, task 1/1 |
 
-### Reports, documents and data analysis (14)
+### Reports, documents and data analysis (15)
 
 | Skill | What it does | Scripts | Evals |
 | --- | --- | --- | --- |
 | [charge-cycle-stage-analysis](reports-data/charge-cycle-stage-analysis/SKILL.md) | Classify charger stages (bulk, absorption, float, discharge) from voltage and current history, detect charge cycles that never complete or stay in bulk too l... | `charge-stages.mjs` | routing 4/4, task 1/1 |
 | [chart-wheel-pinch-zoom](reports-data/chart-wheel-pinch-zoom/SKILL.md) | Implement zoom on time-series charts that behaves like map apps: mouse wheel zooms around the cursor, pinch zooms around the fingers on phones, drag pans, wi... | `zoom-math.mjs` | routing 4/4, task 1/1 |
+| [competitor-matrix-sourcing](reports-data/competitor-matrix-sourcing/SKILL.md) | Build a product-by-feature competitor matrix where every non-unknown cell has a source, at least five sources per feature, user opinions from public reviews,... | - | not run |
 | [datasheet-fact-verification](reports-data/datasheet-fact-verification/SKILL.md) | Confirm technical facts (battery chemistry, voltage limits, charge parameters, device capabilities) from manufacturer documents instead of inferring them fro... | - | routing 4/4, task 1/1 |
 | [email-paste-safe-html](reports-data/email-paste-safe-html/SKILL.md) | Format reports and tables so they stay intact when pasted into Gmail or Outlook: inline styles, simple tables, no grid/flex, no external CSS or scripts, smal... | `email-html-lint.mjs` | routing 4/4, task 1/1 |
 | [equipment-fault-report-email](reports-data/equipment-fault-report-email/SKILL.md) | Write a factual fault report or support ticket for an equipment vendor or service partner: what happened with timestamps, evidence, what was already ruled ou... | - | routing 4/4, task 1/1 |
@@ -178,3 +182,12 @@ customer data from the original sessions.
 | [masked-secret-input](security-privacy/masked-secret-input/SKILL.md) | Design steps where a user provides a secret to a script or agent without it entering chat, command lines, history or logs: masked prompts, environment variab... | - | routing 4/4, task 1/1 |
 | [public-repo-privacy-gate](security-privacy/public-repo-privacy-gate/SKILL.md) | Before pushing to a public repository, generalise examples and run an automated privacy gate: secrets, IP addresses outside documentation ranges, personal pa... | - | routing 4/4, task 1/1 |
 | [secret-free-diagnostics](security-privacy/secret-free-diagnostics/SKILL.md) | Investigate servers, containers and gateways without dumping environment variables, .env files, tokens or keys: use presence checks, hashes, counts and purpo... | - | routing 4/4, task 1/1 |
+
+### LLM apps: routing, tools and evaluation (4)
+
+| Skill | What it does | Scripts | Evals |
+| --- | --- | --- | --- |
+| [assistant-behavior-regression](llm-apps/assistant-behavior-regression/SKILL.md) | Run a regression suite of 100+ realistic prompts against a tool-using assistant, record which tools really executed, grade answers against expected tools and... | - | not run |
+| [privacy-aware-provider-routing](llm-apps/privacy-aware-provider-routing/SKILL.md) | Keep LLM provider routing and model pickers consistent with a data-privacy rule (only providers that do not train on user data may see mail, calendar or heal... | - | not run |
+| [served-model-verification](llm-apps/served-model-verification/SKILL.md) | Show and log which model and provider actually answered after automatic selection and failover, so the label in the UI matches reality and cost and quality r... | - | not run |
+| [tool-outcome-integrity](llm-apps/tool-outcome-integrity/SKILL.md) | Make an assistant's statements match what its tools really did: HTTP errors from connectors are failed tool results, not success text, and answers that repor... | - | not run |

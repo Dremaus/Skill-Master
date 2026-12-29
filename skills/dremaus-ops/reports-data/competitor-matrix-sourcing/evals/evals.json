@@ -1,0 +1,23 @@
+{
+  "skill": "competitor-matrix-sourcing",
+  "should_trigger": [
+    "Compare our product with 50 competitors, at least five sources per feature.",
+    "The matrix has 56 products but only 6 are filled; finish it properly."
+  ],
+  "should_not_trigger": [
+    "Write a blog post about our competitors.",
+    "What is a SWOT analysis?"
+  ],
+  "tasks": [
+    {
+      "prompt": "An analysis delivered a 56-product matrix where only 6 rows have data and search returned HTTP 402. How do you complete it?",
+      "checklist": [
+        "Splits into batches of about ten products",
+        "Uses direct fetches of official pages",
+        "Requires a source per non-unknown cell",
+        "Rejects padded rows and states coverage",
+        "Keeps unknown instead of guessing"
+      ]
+    }
+  ]
+}
