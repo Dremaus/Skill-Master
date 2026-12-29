@@ -1,0 +1,27 @@
+{
+  "skill": "tool-outcome-integrity",
+  "should_trigger": [
+    "The assistant told me there is no new mail but it never opened Gmail.",
+    "Add a guard so the bot cannot claim it checked the shop without calling the API.",
+    "The bot says it updated README but there is no commit and the log says ok=true.",
+    "Our GitHub tool returns 422 as text and the agent thinks it worked."
+  ],
+  "should_not_trigger": [
+    "Write a friendly empty-inbox message for my app.",
+    "How do I stream tokens from the OpenAI API?",
+    "How do I handle HTTP errors in fetch?",
+    "Explain what HTTP 409 means."
+  ],
+  "tasks": [
+    {
+      "prompt": "Logs show the assistant answered 'Shop: 0 new orders, mail: nothing new' with zero tool calls. Describe the guard you add.",
+      "checklist": [
+        "Holds the stream until verification for tool-capable turns",
+        "Detects status phrases, not only done claims",
+        "Retries once asking for the tool call",
+        "Shows an honest message instead of the invented status",
+        "Tests streaming and non-streaming"
+      ]
+    }
+  ]
+}

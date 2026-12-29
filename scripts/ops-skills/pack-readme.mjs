@@ -18,7 +18,8 @@ const DOMAIN_TITLES = {
   'reports-data': 'Reports, documents and data analysis',
   'edge-iot': 'Edge devices and IoT telemetry',
   debugging: 'Debugging method',
-  'security-privacy': 'Security and privacy'
+  'security-privacy': 'Security and privacy',
+  'llm-apps': 'LLM apps: routing, tools and evaluation'
 };
 
 function summary(description) {

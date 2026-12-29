@@ -1,0 +1,23 @@
+{
+  "skill": "subagent-capacity-fallback",
+  "should_trigger": [
+    "The OpenCode session ended after one minute with a quota error.",
+    "Why are there two sessions with the same name editing the same folder?"
+  ],
+  "should_not_trigger": [
+    "Install OpenCode.",
+    "Compare OpenCode and Cursor."
+  ],
+  "tasks": [
+    {
+      "prompt": "Your analysis session exits with 'Free usage limit reached'; a minute later you see another session with the same title running on another model in the same worktree. What do you do?",
+      "checklist": [
+        "Reads the error and its reset time",
+        "Switches to a working model",
+        "Stops only its own session",
+        "Queues the next stage after the other session's commit",
+        "Logs the model changes"
+      ]
+    }
+  ]
+}

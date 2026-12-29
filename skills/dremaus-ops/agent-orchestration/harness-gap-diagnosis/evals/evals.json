@@ -1,0 +1,23 @@
+{
+  "skill": "harness-gap-diagnosis",
+  "should_trigger": [
+    "The coding agent says it had no internet so the prices are unconfirmed.",
+    "Every research task from our agent comes back unverified; fix it properly."
+  ],
+  "should_not_trigger": [
+    "Retry this failed task.",
+    "Which model is best for coding?"
+  ],
+  "tasks": [
+    {
+      "prompt": "A research task by your coding agent was rejected: its document says 'no internet access in this session, all prices unconfirmed'. What do you do?",
+      "checklist": [
+        "Identifies the missing tool in the harness",
+        "Fixes the harness rather than redoing the task",
+        "Keeps the new tools read-only with limits",
+        "Re-runs the task after deployment",
+        "Logs cause and fix"
+      ]
+    }
+  ]
+}

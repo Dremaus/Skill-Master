@@ -1,0 +1,23 @@
+{
+  "skill": "assistant-behavior-regression",
+  "should_trigger": [
+    "Test my assistant with at least 100 prompts in different modes.",
+    "Run a big prompt suite and find where the bot hallucinates."
+  ],
+  "should_not_trigger": [
+    "Write one good system prompt.",
+    "What is prompt engineering?"
+  ],
+  "tasks": [
+    {
+      "prompt": "You start a 120-prompt test; the first 7 default-mode prompts all return 'paid consent required'. What do you do and how is the suite built?",
+      "checklist": [
+        "Stops the run on the systemic error and diagnoses it",
+        "Prompts carry expected tools and forbidden phrases",
+        "Uses executed-tool metadata for grading",
+        "Uses a narrow test token and keeps results private",
+        "Turns failure classes into fixes with tests"
+      ]
+    }
+  ]
+}

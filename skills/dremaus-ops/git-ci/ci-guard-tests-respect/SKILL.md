@@ -27,6 +27,8 @@ A guard encodes a safety decision; comply first, and add exceptions only with co
 
 ## Pitfalls
 
+- A leak or masking guard that asserts a very short string (one character, a common prefix) starts failing after you add an unrelated response field. Find the exact matching substring first; if it is not the secret, tighten the assertion to the distinctive fake secret instead of renaming your field or deleting the guard.
+
 - Editing the CI workflow to skip the guard.
 - Wrapping an assertion in a condition so it never runs.
 
